@@ -109,3 +109,4 @@ footer { text-align: center; color: var(--muted); font-size: .82rem; padding: 1r
   main { box-shadow: none; margin: 0; }
   details:not(.sec) { display: block; }
 }
+details img.facit { max-width: min(100%, 560px); margin: .8rem auto .3rem; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 4px; }
