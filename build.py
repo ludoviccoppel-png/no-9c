@@ -93,7 +93,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs=''):
     return f'''<!DOCTYPE html>
 <html lang="sv"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} – {SITE}</title>
+<title>{html.escape(title) if title == SITE else html.escape(title) + " – " + SITE}</title>
 <link rel="stylesheet" href="{prefix}style.css">
 <link rel="icon" href="{prefix}img/favicon.svg">
 </head><body style="--c:{color}">
