@@ -1324,6 +1324,190 @@ const LAX_DATA = {
    "text": "För länge sedan hamnade en grupp fåglar på en avlägsen ö, långt från fastlandet. Efter många generationer har fåglarna på ön blivit en egen art som skiljer sig från fastlandsfåglarna. Förklara hur nya arter kan uppstå på detta sätt. I ditt svar ska du föra ett naturvetenskapligt resonemang i minst tre led (steg).",
    "modelAnswer": "En del av populationen isoleras på ön och kan inte para sig med fastlandsfåglarna → mutationer och variation uppstår slumpmässigt i varje grupp → miljön på ön skiljer sig från fastlandets, så olika egenskaper gynnas och sprids genom naturligt urval → efter många generationer har grupperna blivit så olika att de inte längre kan få fertil avkomma → de har blivit olika arter."
   }
+ ],
+ "kraft7": [
+  {
+   "id": "kraft7-1",
+   "type": "open",
+   "points": 1,
+   "text": "Vad är tyngden av en 1000 kg tung bil på jorden?",
+   "modelAnswer": "Tyngdkraften på jorden är ungefär 10 gånger massan i kg. Tyngden är 10 000 N."
+  },
+  {
+   "id": "kraft7-3",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är normalkraften från vägen på en 1000 kg tung bil på jorden? Förklara varför.",
+   "modelAnswer": "Normalkraften är 10 000 N. 1 p: Tyngdkraften på bilen är 10 000 N och drar bilen nedåt. 1 p: Bilen står still och går inte genom vägen, så det måste finnas en motriktad kraft, normalkraften, som är riktad uppåt och lika stor som tyngdkraften, och därför tar ut den."
+  },
+  {
+   "id": "kraft7-4",
+   "type": "forces",
+   "points": 3,
+   "text": "Rita krafterna som verkar på lampan i de tre fallen: a) lampan hänger stilla i en tråd från taket, b) tråden har gått av och lampan faller, c) lampan står stilla på golvet.",
+   "modelAnswer": "a) Tyngdkraften verkar nedåt och en lika stor dragkraft från tråden verkar uppåt, så krafterna tar ut varandra. b) Bara tyngdkraften verkar nedåt, så lampan accelererar nedåt. c) Tyngdkraften verkar nedåt och en lika stor normalkraft från golvet verkar uppåt, så krafterna tar ut varandra."
+  },
+  {
+   "id": "kraft7-6",
+   "type": "open",
+   "points": 2,
+   "text": "På längdskidor vallar man mitten av undersidan med fästvalla som liknar klister, och fram- och bakdelen av undersidan med glidvalla. Varför är det så?",
+   "modelAnswer": "1 p: Man vill ha bra glid framåt, och för att skidorna ska glida är det glidvalla fram och bak. 1 p: För att ta sig fram måste man trycka bakåt mot snön, och då får skidan inte glida. Det krävs bra friktion, och när man trycker på skidan pressas mitten med fästvallan mot snön. När skidan glider böjs mitten upp så att så lite fästvalla som möjligt är i kontakt med snön."
+  },
+  {
+   "id": "kraft7-9",
+   "type": "open",
+   "points": 1,
+   "text": "På en gungbräda sitter en man som väger 60 kg och ett barn som väger 30 kg. Räkna mannens och barnets tyngd. Det är tyngdkraften som verkar på gungbrädan.",
+   "modelAnswer": "Tyngden är ungefär 10 gånger massan i kg. Mannen: 600 N. Barnet: 300 N."
+  },
+  {
+   "id": "kraft7-10",
+   "type": "open",
+   "points": 2,
+   "text": "På en gungbräda sitter en man som väger 60 kg (tyngd 600 N) på avståndet L från vridpunkten, och ett barn som väger 30 kg (tyngd 300 N) 2,0 m från vridpunkten på andra sidan. Visa att gungbrädan är i balans om avståndet L = 1 m. Använd relevanta begrepp.",
+   "modelAnswer": "1 p: Gungan är i jämvikt när kraftmomentet (kraft gånger avstånd) är lika på båda sidorna. Barnets kraftmoment är 300 N · 2 m = 600 Nm. 1 p: Mannens kraftmoment är 600 N · 1 m = 600 Nm. Kraftmomenten är lika stora, så gungan är i jämvikt. Godta också: mannen väger dubbelt så mycket som barnet och måste därför sitta på halva avståndet, 2 / 2 = 1 m."
+  },
+  {
+   "id": "kraft7-11",
+   "type": "open",
+   "points": 2,
+   "text": "Kan du förklara hur en så kallad kofot fungerar? (En kofot är en lång stång med en böjd ände som används för att dra upp en spik.)",
+   "modelAnswer": "1 p: En kofot fungerar som en hävstång. Avståndet mellan spiken och rotationspunkten är mycket kortare än avståndet mellan rotationspunkten och punkten där man trycker. För att få upp spiken lätt trycker man vid kofotens ände, så att avståndet blir så stort som möjligt. 1 p: Kraftmoment är kraft gånger avstånd, så en liten kraft med långt avstånd ger ett stort kraftmoment. Det motsvarar en stor dragkraft på spiken (kort avstånd) som får upp den."
+  },
+  {
+   "id": "kraft7-12",
+   "type": "open",
+   "points": 1,
+   "text": "Beräkna farten för ett tåg som kör 450 km på 3 timmar.",
+   "modelAnswer": "Fart = sträcka / tid = 450 km / 3 h = 150 km/h."
+  },
+  {
+   "id": "kraft7-13",
+   "type": "open",
+   "points": 1,
+   "text": "Beräkna farten för en tennisboll som tar en sekund att färdas 60 meter.",
+   "modelAnswer": "Bollen färdas 60 m på 1 s, så farten är 60 m/s."
+  },
+  {
+   "id": "kraft7-14",
+   "type": "open",
+   "points": 1,
+   "text": "Ljusets hastighet är 300 000 km/s. Hur långt färdas ljuset på en minut?",
+   "modelAnswer": "En minut är 60 s. Sträckan är 300 000 km/s · 60 s = 18 000 000 km, alltså 18 miljoner km."
+  },
+  {
+   "id": "kraft7-15",
+   "type": "open",
+   "points": 1,
+   "text": "Kevin bor 2 km från skolan. Det tar 20 minuter för honom att gå från hemmet till skolan. Med vilken fart går han?",
+   "modelAnswer": "20 minuter är en tredjedel av en timme. På en timme går han tre gånger så långt: 2 km · 3 = 6 km/h."
+  },
+  {
+   "id": "kraft7-16",
+   "type": "open",
+   "points": 1,
+   "text": "En bil ökar hastighet från 0 till 100 m/s på 10 sekunder. Vilken är dess medelacceleration?",
+   "modelAnswer": "Hastigheten ökar med 100 m/s på 10 s, alltså 100 / 10 = 10 m/s varje sekund. Accelerationen är 10 m/s²."
+  },
+  {
+   "id": "kraft7-17",
+   "type": "open",
+   "points": 3,
+   "text": "Beskriv vad som händer om du åker pulka i hög fart och kommer på en grusväg där pulkan tvärstannar.",
+   "modelAnswer": "1 p: Din kropp har en hastighet och en massa. På grund av tröghet fortsätter din kropp framåt trots att pulkan stannar (Newtons 1:a lag: det krävs en kraft för att ändra hastigheten). Om du inte bromsar med ben eller händer flyger du iväg. 1 p: Tyngdkraften drar dig nedåt tills du landar på marken. 1 p: Friktionskraften från grusvägen sänker din hastighet till noll, och du står stilla med en normalkraft från vägen som tar ut din tyngd."
+  },
+  {
+   "id": "kraft7-18",
+   "type": "open",
+   "points": 3,
+   "text": "Beskriv vad som händer med en astronaut i rymden som kastar ett verktyg framåt.",
+   "modelAnswer": "1 p: Astronauten utövar en kraft på verktyget så att det accelererar framåt. 1 p: Enligt kraft och motkraft (Newtons 3:e lag) utövar verktyget en lika stor kraft på astronauten, men åt motsatt håll. Astronauten åker därför baklänges, bort från rymdskeppet. 1 p: Astronautens massa är större än verktygets, så astronautens fart blir lägre än verktygets."
+  },
+  {
+   "id": "kraft7-c1",
+   "type": "open",
+   "points": 2,
+   "text": "En släggkastare snurrar släggan i en cirkel och släpper sedan vajern. Åt vilket håll far släggan iväg, och varför?",
+   "modelAnswer": "1 p: Släggan far rakt fram i en rak linje, i tangentens riktning (inte utåt från mitten), åt det håll den rörde sig i just det ögonblicket. 1 p: Förklaring: Tröghet. Ett föremål fortsätter med samma fart och riktning om ingen kraft ändrar det. Så länge vajern höll i drog den släggan inåt (centripetalkraft) och böjde banan, och när vajern släpps finns ingen sådan kraft kvar."
+  },
+  {
+   "id": "kraft7-c2",
+   "type": "open",
+   "points": 2,
+   "text": "I en karusell känns det som att du trycks utåt. Förklara varför det känns så. Är centrifugalkraften en riktig kraft?",
+   "modelAnswer": "1 p: Kroppen vill fortsätta rakt fram på grund av tröghet, men karusellen tvingar den att svänga hela tiden. Det är därför det känns som att något trycker dig utåt. 1 p: Centrifugalkraften är ingen riktig kraft utan en skenkraft, en effekt av tröghet. Den enda riktiga kraften i centralrörelsen är centripetalkraften, som är riktad inåt mot mitten."
+  },
+  {
+   "id": "kraft7-c3",
+   "type": "open",
+   "points": 2,
+   "text": "En sten faller fritt (räkna med g = 10 m/s², bortse från luftmotståndet). Vilken fart har stenen efter 3 sekunder, och hur långt har den fallit då?",
+   "modelAnswer": "1 p: Farten ökar med 10 m/s varje sekund, så efter 3 s är farten 10 m/s · 3 = 30 m/s. 1 p: Medelfarten är (0 + 30) / 2 = 15 m/s, och sträckan är 15 m/s · 3 s = 45 m. (Samma resultat med sträcka = 5 · t² = 5 · 9 = 45 m.)"
+  },
+  {
+   "id": "kraft7-c4",
+   "type": "open",
+   "points": 3,
+   "text": "Ett klot av papper och ett klot av järn har exakt samma form och storlek och släpps samtidigt i luft. Vilket når marken först, och varför? Vad händer om försöket görs i vakuum?",
+   "modelAnswer": "1 p: Järnklotet når marken först. 1 p: Luftmotståndet är ungefär lika stort på båda eftersom formen är lika, men tyngdkraften på pappersklotet är mycket mindre, så luftmotståndet bromsar pappersklotet mycket mer. Järnklotet har så stor tyngdkraft att luftmotståndet knappt märks. 1 p: I vakuum finns inget luftmotstånd, så båda faller lika snabbt (bara tyngdkraften verkar, samma tyngdacceleration) och landar samtidigt."
+  },
+  {
+   "id": "kraft7-c5",
+   "type": "open",
+   "points": 2,
+   "text": "En boll hålls i ett snöre och snurras i en cirkel. Åt vilket håll verkar kraften från snöret på bollen, och vad kallas den kraften?",
+   "modelAnswer": "1 p: Kraften verkar inåt, mot cirkelns mittpunkt (snöret drar bollen mot handen). 1 p: Den kallas centripetalkraft (kraften mot centrum). Den gör att bollen hela tiden byter riktning i stället för att fortsätta rakt fram."
+  },
+  {
+   "id": "kraft7-c6",
+   "type": "open",
+   "points": 2,
+   "text": "En bil kör med konstant fart 20 m/s genom en rundkörning. Har bilen acceleration? Förklara.",
+   "modelAnswer": "1 p: Ja, bilen har acceleration. 1 p: Acceleration betyder ändrad hastighet, och hastighet har både storlek och riktning. Riktningen ändras hela tiden i kurvan, även om farten är konstant, så hastigheten ändras. Accelerationen pekar mot cirkelns mitt."
+  },
+  {
+   "id": "kraft7-c7",
+   "type": "open",
+   "points": 3,
+   "text": "Du snurrar en boll i ett snöre allt snabbare. Vad händer med snörets dragkraft, och vad händer om snöret går av? Beskriv bollens rörelse efter det.",
+   "modelAnswer": "1 p: Dragkraften i snöret måste bli större ju snabbare bollen snurrar (det krävs mer centripetalkraft). 1 p: Om snöret går av försvinner kraften mot mitten. 1 p: Bollen flyger då iväg rakt fram längs cirkelns tangent i den riktning den hade i ögonblicket, inte utåt från mitten."
+  },
+  {
+   "id": "kraft7-c8",
+   "type": "open",
+   "points": 2,
+   "text": "Vilken kraft håller månen i sin bana runt jorden, och vad skulle hända med månen om den kraften försvann?",
+   "modelAnswer": "1 p: Gravitationskraften (tyngdkraften) från jorden verkar som centripetalkraft mot jordens mitt. 1 p: Utan den skulle månen fortsätta rakt fram i sin rörelseriktning och lämna jorden (längs tangenten)."
+  },
+  {
+   "id": "kraft7-c9",
+   "type": "open",
+   "points": 3,
+   "text": "En sten släpps från ett högt torn. Bortse från luftmotståndet och använd g = 10 m/s². Beräkna stenens fart och hur långt den fallit efter 2 s.",
+   "modelAnswer": "1 p: Fritt fall ger konstant acceleration g = 10 m/s². 1 p: Farten v = g·t = 10·2 = 20 m/s. 1 p: Sträckan s = ½·g·t² = ½·10·2² = 20 m."
+  },
+  {
+   "id": "kraft7-c10",
+   "type": "open",
+   "points": 3,
+   "text": "En boll tappas från 80 m höjd (g = 10 m/s², inget luftmotstånd). Hur lång tid tar det innan den når marken, och med vilken fart slår den i?",
+   "modelAnswer": "1 p: s = ½·g·t² ger 80 = 5·t², så t² = 16. 1 p: t = 4 s. 1 p: v = g·t = 10·4 = 40 m/s."
+  },
+  {
+   "id": "kraft7-c11",
+   "type": "open",
+   "points": 2,
+   "text": "En tung och en lätt sten släpps samtidigt från samma höjd, utan luftmotstånd. Vilken landar först? Förklara varför trots att tyngdkraften är större på den tunga.",
+   "modelAnswer": "1 p: De landar samtidigt. 1 p: Den tunga stenen har större tyngdkraft, men också större massa (tröghet). Accelerationen a = F/m = g blir lika för båda, 10 m/s²."
+  },
+  {
+   "id": "kraft7-c12",
+   "type": "open",
+   "points": 3,
+   "text": "En fallskärmshoppare faller först snabbare och snabbare men når sedan en konstant fart. Förklara med krafter varför, och vad är nettokraften när farten är konstant?",
+   "modelAnswer": "1 p: Först är tyngdkraften större än luftmotståndet, så hopparen accelererar nedåt. 1 p: Luftmotståndet ökar med farten tills det är lika stort som tyngdkraften. 1 p: Då är nettokraften noll, accelerationen noll och farten konstant (Newtons första lag)."
+  }
  ]
 };
 window.LAX_API_URL = "https://biologi-lgc.vercel.app/api/chat";

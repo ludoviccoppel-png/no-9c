@@ -1,0 +1,28 @@
+---
+title: Centralrörelse
+---
+En **centralrörelse** är när ett föremål rör sig i en cirkelbana runt en mittpunkt – t.ex. en slägga som snurras, en karusell eller månen runt jorden.
+
+Hela tiden verkar en kraft **in mot mitten** av cirkeln. Den kallas **centripetalkraft**. Utan den skulle föremålet inte svänga utan fortsätta rakt fram.
+
+![Centralrörelse sedd ovanifrån](../img/fys_central.svg)
+
+## Varför far föremålet rakt fram när snöret släpps?
+
+Ett föremål fortsätter alltid i samma riktning med samma fart om ingen kraft påverkar det (**tröghetslagen**, Newtons första lag). Snöret tvingar hela tiden in bollen i en kurva. När snöret släpps finns ingen kraft kvar som böjer banan, och bollen far iväg i en **rak linje** – längs **tangenten**, alltså åt det håll den rörde sig just i det ögonblicket.
+
+## Vad är centripetalkraften i olika situationer?
+
+| Situation | Kraften som håller föremålet i banan |
+|---|---|
+| Släggkastning | Dragkraften i vajern |
+| Bil i en kurva | Friktionen mellan däck och väg |
+| Karusell | Sätet eller kedjan som drar dig inåt |
+| Månen runt jorden | Gravitationen (jordens dragningskraft) |
+| Centrifugen i tvättmaskinen | Trummans vägg trycker tvätten inåt – vattnet slungas ut genom hålen |
+
+## Centrifugalkraft – en känsla, inte en riktig kraft
+
+I en karusell eller en snabb kurva känns det som om något trycker dig **utåt**. Det kallas **centrifugalkraft**, men den finns egentligen inte. Din kropp vill fortsätta rakt fram (tröghet), medan karusellen eller bilen tvingar den att svänga. I fysiken kallas centrifugalkraften därför en **skenkraft** – en effekt av trögheten. Den enda riktiga kraften i centralrörelsen är centripetalkraften inåt.
+
+**Vanligt misstag:** bollen far inte rakt ut från mitten när du släpper snöret – den far rakt fram längs tangenten.

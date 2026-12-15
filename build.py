@@ -25,9 +25,12 @@ SECTIONS = {
     'b2-evolution':  ('Evolution', '#2f8f5b', 'bio'),
     'b3-ekologi':    ('Ekologi', '#5b9a2a', 'bio'),
     'b4-manniskokroppen': ('Människokroppen', '#c2455a', 'bio'),
+    'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
+    'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
 }
 SUBJ = {'kemi': ('KA 9C Kemi', 'KA 9C – Kemi', 'index.html'),
-        'bio':  ('KA 9C Biologi', 'KA 9C – Biologi', 'biologi.html')}
+        'bio':  ('KA 9C Biologi', 'KA 9C – Biologi', 'biologi.html'),
+        'fys':  ('KA 7B Fysik', 'KA 7B – Fysik', 'fysik.html')}
 SITE = 'KA 9C – Kemi'
 
 # Interaktiva läxförhör (biologi-lgc): <!--LAX ämne1 ämne2-->
@@ -41,6 +44,7 @@ LAX_CARDS = {
     'ekologi7': ('🌳', 'Ekologi', False),
     'manniska8': ('🫀', 'Människokroppen', False),
     'resonera9': ('🧠', 'Resonera åk 9', True),
+    'kraft7': ('🚀', 'Kraft och rörelse åk 7', False),
 }
 def lax_block(topics):
     cards = ''.join(
@@ -144,9 +148,11 @@ def nav(secs, cur_dir=None, cur_file=None, prefix='../'):
 
 
 def switcher(prefix):
-    return ('<div class="subj-switch" role="tablist" aria-label="Välj ämne">'
-            f'<a class="sw-kemi" href="{prefix}index.html" onclick="try{{localStorage.setItem(\'no9c-subj\',\'kemi\')}}catch(e){{}}">KA 9C Kemi</a>'
-            f'<a class="sw-bio" href="{prefix}biologi.html" onclick="try{{localStorage.setItem(\'no9c-subj\',\'bio\')}}catch(e){{}}">KA 9C Biologi</a></div>')
+    h = '<div class="subj-switch" role="tablist" aria-label="Välj ämne">'
+    for k, (label, _, fname) in SUBJ.items():
+        h += (f'<a class="sw-{k}" href="{prefix}{fname}" '
+              f'onclick="try{{localStorage.setItem(\'no9c-subj\',\'{k}\')}}catch(e){{}}">{label}</a>')
+    return h + '</div>'
 
 
 def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj='gem'):
@@ -155,7 +161,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj='g
         js = f"try{{localStorage.setItem('no9c-subj','{subj}')}}catch(e){{}}"
         attr = f' data-subj="{subj}"'
     else:  # gemensam sida: visa menyn för det ämne man senast valde
-        js = "var s='kemi';try{s=localStorage.getItem('no9c-subj')||'kemi'}catch(e){};document.documentElement.setAttribute('data-subj',s)"
+        js = "var s='kemi';try{s=localStorage.getItem('no9c-subj')||'kemi'}catch(e){};if(s==='fys')s='kemi';document.documentElement.setAttribute('data-subj',s)"
         attr = ''
     return f'''<!DOCTYPE html>
 <html lang="sv"{attr}><head><meta charset="utf-8">
@@ -170,7 +176,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj='g
 <main>{crumbs}<h1>{html.escape(title)}</h1>
 {body}
 </main></div>
-<footer>Egen sammanställning för KA 9C, läsåret 2026/27. Texter och bilder är skrivna och ritade för den här sidan; läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.</footer>
+<footer>Egen sammanställning för {'KA 7B' if subj == 'fys' else 'KA 9C'}, läsåret 2026/27. Texter och bilder är skrivna och ritade för den här sidan; läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.</footer>
 </body></html>'''
 
 
@@ -218,19 +224,23 @@ def build():
     for subj, (label, site, fname) in SUBJ.items():
         cards = ''
         for s in secs:
-            if s['subj'] not in ('gem', subj):
+            if s['subj'] != subj and not (s['subj'] == 'gem' and subj != 'fys'):
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
             cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{html.escape(s["name"])}</a></h2><ul>{lis}</ul></section>'
-        amne = 'kemiavsnitten' if subj == 'kemi' else 'biologiavsnitten'
-        other = ('biologi.html', 'KA 9C Biologi') if subj == 'kemi' else ('index.html', 'KA 9C Kemi')
-        intro = (f'<p class="lead">Här finns {amne} från klassens digitala anteckningsbok i OneNote, samlade som en webbplats. '
-                 f'Välj ett avsnitt nedan eller i menyn. Byt ämne uppe till vänster (<a href="{other[0]}">{other[1]}</a>). '
-                 'Planering, RESONERA och UNDERSÖKA är gemensamma för kemi och biologi.</p>'
-                 '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
-                 '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week">Laddar veckans planering …</div>'
-                 '<a href="0-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
-                 '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
+        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten'}[subj]
+        if subj == 'fys':
+            intro = ('<p class="lead">Här finns fysikavsnitten från KA 7B:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
+                     'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster.</p>'
+                     '<p class="note">Filmerna från Begreppa kräver inloggning via skolan.</p>')
+        else:
+            intro = (f'<p class="lead">Här finns {amne} från klassens digitala anteckningsbok i OneNote, samlade som en webbplats. '
+                     'Välj ett avsnitt nedan eller i menyn. Byt ämne uppe till vänster. '
+                     'Planering, RESONERA och UNDERSÖKA är gemensamma för kemi och biologi.</p>'
+                     '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
+                     '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week">Laddar veckans planering …</div>'
+                     '<a href="0-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                     '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         open(os.path.join(OUT, fname), 'w', encoding='utf-8').write(
             page(site, intro + f'<div class="cards">{cards}</div>', nav(secs, prefix=''), prefix='', subj=subj).replace('<h1>', '<h1 class="hero">'))
     total = sum(len(s['pages']) for s in secs)
