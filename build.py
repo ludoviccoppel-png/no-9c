@@ -2,6 +2,7 @@
 """Bygger den statiska webbplatsen från content/ till docs/."""
 import os, re, shutil, html
 import markdown
+from markdown.extensions.toc import slugify_unicode
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, 'content')
@@ -126,7 +127,8 @@ def md(text):
     text = fix_lists(text)
     text = re.sub(r'<details>', '<details markdown="1">', text)
     text = text.replace('](img/', '](../img/')
-    out = markdown.markdown(text, extensions=['tables', 'md_in_html', 'sane_lists', 'attr_list'])
+    out = markdown.markdown(text, extensions=['tables', 'md_in_html', 'sane_lists', 'attr_list', 'toc'],
+                           extension_configs={'toc': {'slugify': slugify_unicode, 'toc_depth': '2-3'}})
     # öppna externa länkar i ny flik
     out = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', out)
     # bilder: lat inladdning
@@ -201,7 +203,10 @@ def build():
     for k, v in keep.items():
         open(os.path.join(OUT, 'data', k), 'w', encoding='utf-8').write(v)
     import json as _json
-    _json.dump([{'dir': s['dir'], 'file': p['file'], 'title': p['title'], 'subj': s['subj']} for s in secs for p in s['pages']],
+    def heads(body):
+        return [[slugify_unicode(re.sub(r'[*_`]', '', h).strip(), '-'), re.sub(r'[*_`]', '', h).strip()]
+                for h in re.findall(r'^#{2,3} +(.+?)\s*$', body, re.M)]
+    _json.dump([{'dir': s['dir'], 'file': p['file'], 'title': p['title'], 'subj': s['subj'], 'h': heads(p['body'])} for s in secs for p in s['pages']],
                open(os.path.join(OUT, 'data', 'pages.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     open(os.path.join(OUT, '.nojekyll'), 'w').close()
     for s in secs:

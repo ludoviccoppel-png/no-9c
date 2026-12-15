@@ -84,6 +84,28 @@
         if (r.url) { a.href = r.url; a.classList.add("site"); return; }
         const s = document.createElement("span"); s.className = "onenote-only"; s.title = "Finns i OneNote-anteckningsboken"; s.innerHTML = a.innerHTML; a.replaceWith(s);
       });
+      // Rader utan länk i OneNote: länka om texten motsvarar en sidtitel eller rubrik på webbplatsen
+      const book = el.dataset.book === "7b" ? "7b" : "9c";
+      const okDir = d => book === "7b" ? d.startsWith("f") : !d.startsWith("f");
+      const targets = [];
+      pages.filter(p => okDir(p.dir)).forEach(p => {
+        targets.push([norm(p.title), prefix + p.dir + "/" + p.file]);
+        (p.h || []).forEach(([id, t]) => targets.push([norm(t), prefix + p.dir + "/" + p.file + "#" + encodeURIComponent(id)]));
+      });
+      const lookup = txt => {
+        const n = norm(txt); if (n.length < 4 || /^(uppgift(er)?|exempel|svar|rep|repetition|labb|film)$/.test(n)) return null;
+        const hit = targets.find(([t]) => t === n) || targets.find(([t]) => t.startsWith(n + " ") && n.split(" ").length >= 2);
+        return hit ? hit[1] : null;
+      };
+      tbl.querySelectorAll("td").forEach(td => {
+        [...td.childNodes].forEach(nd => {
+          if (nd.nodeType !== 3 || !nd.textContent.trim()) return;
+          const url = lookup(nd.textContent.trim());
+          if (!url) return;
+          const a = document.createElement("a"); a.href = url; a.className = "site auto"; a.textContent = nd.textContent.trim();
+          nd.replaceWith(a);
+        });
+      });
       tbl.querySelectorAll("td[data-bg]").forEach(td => { td.style.background = td.dataset.bg; });
       const rows = [...tbl.querySelectorAll("tr")];
       const head = rows[0]; head.classList.add("vp-head");
