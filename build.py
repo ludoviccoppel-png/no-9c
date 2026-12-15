@@ -119,13 +119,20 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs=''):
 
 def build():
     secs = collect()
+    # docs/data/veckoplanering.html uppdateras dagligen direkt på GitHub (från OneNote) – behåll den
+    keep = {}
+    vp = os.path.join(OUT, 'data', 'veckoplanering.html')
+    if os.path.exists(vp):
+        keep['veckoplanering.html'] = open(vp, encoding='utf-8').read()
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, 'img'), os.path.join(OUT, 'img'))
     shutil.copy(os.path.join(ROOT, 'style.css'), os.path.join(OUT, 'style.css'))
     shutil.copytree(os.path.join(ROOT, 'assets'), os.path.join(OUT, 'assets'))
-    shutil.copytree(os.path.join(ROOT, 'data'), os.path.join(OUT, 'data'))
+    os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
+    for k, v in keep.items():
+        open(os.path.join(OUT, 'data', k), 'w', encoding='utf-8').write(v)
     import json as _json
     _json.dump([{'dir': s['dir'], 'file': p['file'], 'title': p['title']} for s in secs for p in s['pages']],
                open(os.path.join(OUT, 'data', 'pages.json'), 'w', encoding='utf-8'), ensure_ascii=False)
