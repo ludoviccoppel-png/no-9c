@@ -10,6 +10,8 @@ OUT = os.path.join(ROOT, 'docs')
 SECTIONS = {
     '0-planering': ('Planering', '#e0b43a'),
     '00-oversikt':   ('Översikt', '#c9a227'),
+    '00a-resonera':  ('RESONERA', '#b0428f'),
+    '00b-undersoka': ('UNDERSÖKA', '#c99a12'),
     '01-periodiska': ('1) Periodiska systemet och kemisk bindning', '#2b7bb9'),
     '02-reaktioner': ('2) Kemiska reaktioner', '#7b3fb5'),
     '03-syror':      ('3) Syror och baser', '#c0392b'),
@@ -17,8 +19,6 @@ SECTIONS = {
     '05-vatten':     ('5) Rep. Vatten och organisk kemi', '#178f9e'),
     '06-salter':     ('6) Salter', '#d4762c'),
     '07-grundkemi':  ('Grundkemi (åk 7)', '#5a6b7b'),
-    '08-resonera':   ('Resonera', '#b0428f'),
-    '09-undersoka':  ('Undersöka', '#c99a12'),
 }
 SITE = 'KA 9C – Kemi'
 
