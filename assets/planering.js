@@ -51,7 +51,7 @@
     return Math.ceil(((t - y) / 864e5 + 1) / 7);
   }
   async function render(el) {
-    const prefix = el.dataset.prefix || "../";
+    const prefix = el.dataset.prefix ?? "../";
     const onlyWeek = el.dataset.mode === "week";
     try {
       const [tblHtml, pages] = await Promise.all([

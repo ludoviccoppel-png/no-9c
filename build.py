@@ -228,7 +228,7 @@ def build():
                  f'Välj ett avsnitt nedan eller i menyn. Byt ämne uppe till vänster (<a href="{other[0]}">{other[1]}</a>). '
                  'Planering, RESONERA och UNDERSÖKA är gemensamma för kemi och biologi.</p>'
                  '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
-                 '<div class="week-box"><div class="veckoplanering" data-prefix="" data-mode="week">Laddar veckans planering …</div>'
+                 '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week">Laddar veckans planering …</div>'
                  '<a href="0-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
                  '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         open(os.path.join(OUT, fname), 'w', encoding='utf-8').write(
