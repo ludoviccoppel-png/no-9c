@@ -160,3 +160,15 @@ table.vp a.site { font-weight: 600; }
 .vp-title { font-weight: 700; margin: .3rem 0 .4rem; }
 .vp-upd { font-size: .8rem; color: var(--muted); margin-top: .4rem; }
 .week-box { border: 1px solid var(--line); border-left: 6px solid #e0b43a; border-radius: 10px; padding: .6rem 1rem; margin: 1rem 0; background: #fffdf6; }
+
+/* Ämnesväljare Kemi / Biologi (uppe till vänster) */
+.subj-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--bg); }
+.subj-switch a { padding: .28rem .85rem; font-weight: 700; font-size: .95rem !important; text-decoration: none; color: var(--muted) !important; white-space: nowrap; }
+.subj-switch a + a { border-left: 1px solid var(--line); }
+html[data-subj="kemi"] .subj-switch .sw-kemi { background: #2b7bb9; color: #fff !important; }
+html[data-subj="bio"] .subj-switch .sw-bio { background: #2f8f5b; color: #fff !important; }
+nav.side .subj-switch { display: none; }
+html[data-subj="kemi"] nav.side .s-bio, html[data-subj="bio"] nav.side .s-kemi { display: none; }
+@media (max-width: 860px) {
+  .subj-switch a { padding: .25rem .6rem; font-size: .85rem !important; }
+}

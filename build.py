@@ -7,20 +7,59 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, 'content')
 OUT = os.path.join(ROOT, 'docs')
 
+# (namn, färg, ämne) – ämne: 'gem' = gemensamt, 'kemi' eller 'bio'. Ordningen här = ordningen i menyn.
 SECTIONS = {
-    '0-planering': ('Planering', '#e0b43a'),
-    '00-oversikt':   ('Översikt', '#c9a227'),
-    '00a-resonera':  ('RESONERA', '#b0428f'),
-    '00b-undersoka': ('UNDERSÖKA', '#c99a12'),
-    '01-periodiska': ('1) Periodiska systemet och kemisk bindning', '#2b7bb9'),
-    '02-reaktioner': ('2) Kemiska reaktioner', '#7b3fb5'),
-    '03-syror':      ('3) Syror och baser', '#c0392b'),
-    '04-miljo':      ('4) Miljökemi', '#2e9e5b'),
-    '05-vatten':     ('5) Rep. Vatten och organisk kemi', '#178f9e'),
-    '06-salter':     ('6) Salter', '#d4762c'),
-    '07-grundkemi':  ('Grundkemi (åk 7)', '#5a6b7b'),
+    '0-planering':   ('Planering', '#e0b43a', 'gem'),
+    '00-oversikt':   ('Översikt', '#c9a227', 'kemi'),
+    'b0-oversikt':   ('Översikt', '#c9a227', 'bio'),
+    '00a-resonera':  ('RESONERA', '#b0428f', 'gem'),
+    '00b-undersoka': ('UNDERSÖKA', '#c99a12', 'gem'),
+    '01-periodiska': ('1) Periodiska systemet och kemisk bindning', '#2b7bb9', 'kemi'),
+    '02-reaktioner': ('2) Kemiska reaktioner', '#7b3fb5', 'kemi'),
+    '03-syror':      ('3) Syror och baser', '#c0392b', 'kemi'),
+    '04-miljo':      ('4) Miljökemi', '#2e9e5b', 'kemi'),
+    '05-vatten':     ('5) Rep. Vatten och organisk kemi', '#178f9e', 'kemi'),
+    '06-salter':     ('6) Salter', '#d4762c', 'kemi'),
+    '07-grundkemi':  ('Grundkemi (åk 7)', '#5a6b7b', 'kemi'),
+    'b1-genetik':    ('Genetik', '#7a4fc0', 'bio'),
+    'b2-evolution':  ('Evolution', '#2f8f5b', 'bio'),
+    'b3-ekologi':    ('Ekologi', '#5b9a2a', 'bio'),
+    'b4-manniskokroppen': ('Människokroppen', '#c2455a', 'bio'),
 }
+SUBJ = {'kemi': ('KA 9C Kemi', 'KA 9C – Kemi', 'index.html'),
+        'bio':  ('KA 9C Biologi', 'KA 9C – Biologi', 'biologi.html')}
 SITE = 'KA 9C – Kemi'
+
+# Interaktiva läxförhör (biologi-lgc): <!--LAX ämne1 ämne2-->
+LAX_CARDS = {
+    'periodiska9': ('⚛️', 'Periodiska systemet åk 7–9', False),
+    'salter9': ('🧂', 'Salter och kemisk bindning åk 9', True),
+    'genetik': ('🧬', 'Genetik åk 9', False),
+    'biologi9': ('🔬', 'Biologi åk 9 – blandade frågor', False),
+    'evolution': ('🦋', 'Evolution åk 9', True),
+    'evolution7': ('🦎', 'Evolution åk 7', False),
+    'ekologi7': ('🌳', 'Ekologi', False),
+    'manniska8': ('🫀', 'Människokroppen', False),
+    'resonera9': ('🧠', 'Resonera åk 9', True),
+}
+def lax_block(topics):
+    cards = ''.join(
+        f'<div class="lax-card" data-topic="{t}"{" data-ordered=\"true\"" if LAX_CARDS[t][2] else ""}>'
+        f'<div class="lax-icon">{LAX_CARDS[t][0]}</div><div class="lax-name">{LAX_CARDS[t][1]}</div><div class="lax-status">Kommer snart</div></div>'
+        for t in topics)
+    return ('<link rel="stylesheet" href="../assets/bio-lax.css">\n<div class="bio-lax">\n'
+            '<aside id="lax-pt" class="pt-box" hidden aria-label="Periodiska systemet"></aside>\n'
+            '<div class="section-header"><div class="section-label-tag">Läxförhör</div><div class="section-desc">Klicka på ett kort för att starta. Svara, få ditt svar bedömt, be om tips och ställ följdfrågor.</div></div>\n'
+            f'<div class="lax-grid">{cards}</div>\n'
+            '<div id="lax-panel" style="display:none;margin-top:20px">\n<div class="scorebar">\n'
+            '<div class="score-info"><span>Fråga <strong id="lax-q-num">0</strong></span><span>Rätt: <strong id="lax-score">0</strong><span class="muted"> / </span><strong id="lax-max">0</strong></span></div>\n'
+            '<div class="pips" id="lax-pips"></div>\n'
+            '<button class="btn-ghost" id="lax-pt-btn" hidden onclick="Lax.togglePT()">🧪 Periodiska systemet</button>\n'
+            '<button class="btn-ghost" onclick="closeLax()">✕ Stäng</button>\n</div>\n'
+            '<div class="q-card" id="lax-q-card">\n<div class="q-meta"><span class="q-type-tag" id="lax-type-tag"></span><span class="q-area-tag" id="lax-area-tag"></span></div>\n'
+            '<div class="q-text" id="lax-q-text"></div>\n<div id="lax-q-body"></div>\n'
+            '<div class="feedback-box" id="lax-feedback" style="display:none"></div>\n<div class="q-actions" id="lax-actions"></div>\n</div>\n</div>\n</div>\n'
+            '<script src="../assets/bio-lax-data.js"></script>\n<script src="../assets/bio-lax.js"></script>')
 
 
 def read_page(path):
@@ -37,15 +76,16 @@ def read_page(path):
 
 def collect():
     secs = []
-    for d in sorted(os.listdir(SRC)):
-        if d not in SECTIONS:
+    present = set(os.listdir(SRC))
+    for d in SECTIONS:
+        if d not in present:
             continue
         pages = []
         for f in sorted(os.listdir(os.path.join(SRC, d))):
             if f.endswith('.md'):
                 title, body = read_page(os.path.join(SRC, d, f))
                 pages.append({'file': f[:-3] + '.html', 'title': title, 'body': body})
-        secs.append({'dir': d, 'name': SECTIONS[d][0], 'color': SECTIONS[d][1], 'pages': pages})
+        secs.append({'dir': d, 'name': SECTIONS[d][0], 'color': SECTIONS[d][1], 'subj': SECTIONS[d][2], 'pages': pages})
     return secs
 
 
@@ -74,6 +114,7 @@ ASSET_V=_asset_v()
 
 
 def md(text):
+    text = re.sub(r'<!--LAX ([\w ]+)-->', lambda m: lax_block(m.group(1).split()), text)
     text = re.sub(r'(\.\./assets/[\w.-]+\.(?:js|css))', r'\1?v='+ASSET_V, text)
     text = fix_lists(text)
     text = re.sub(r'<details>', '<details markdown="1">', text)
@@ -90,10 +131,10 @@ CSS = open(os.path.join(ROOT, 'style.css'), encoding='utf-8').read() if os.path.
 
 
 def nav(secs, cur_dir=None, cur_file=None, prefix='../'):
-    h = ['<nav class="side"><a class="home" href="%sindex.html">%s</a>' % (prefix, SITE)]
+    h = ['<nav class="side">' + switcher(prefix)]
     for s in secs:
         open_ = ' open' if s['dir'] == cur_dir else ''
-        h.append(f'<details class="sec"{open_} style="--c:{s["color"]}"><summary>{html.escape(s["name"])}</summary><ul>')
+        h.append(f'<details class="sec s-{s["subj"]}"{open_} style="--c:{s["color"]}"><summary>{html.escape(s["name"])}</summary><ul>')
         for p in s['pages']:
             cls = ' class="cur"' if (s['dir'] == cur_dir and p['file'] == cur_file) else ''
             h.append(f'<li><a{cls} href="{prefix}{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>')
@@ -102,15 +143,29 @@ def nav(secs, cur_dir=None, cur_file=None, prefix='../'):
     return '\n'.join(h)
 
 
-def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs=''):
+def switcher(prefix):
+    return ('<div class="subj-switch" role="tablist" aria-label="Välj ämne">'
+            f'<a class="sw-kemi" href="{prefix}index.html" onclick="try{{localStorage.setItem(\'no9c-subj\',\'kemi\')}}catch(e){{}}">KA 9C Kemi</a>'
+            f'<a class="sw-bio" href="{prefix}biologi.html" onclick="try{{localStorage.setItem(\'no9c-subj\',\'bio\')}}catch(e){{}}">KA 9C Biologi</a></div>')
+
+
+def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj='gem'):
+    site = SUBJ[subj][1] if subj in SUBJ else 'KA 9C – NO'
+    if subj in SUBJ:
+        js = f"try{{localStorage.setItem('no9c-subj','{subj}')}}catch(e){{}}"
+        attr = f' data-subj="{subj}"'
+    else:  # gemensam sida: visa menyn för det ämne man senast valde
+        js = "var s='kemi';try{s=localStorage.getItem('no9c-subj')||'kemi'}catch(e){};document.documentElement.setAttribute('data-subj',s)"
+        attr = ''
     return f'''<!DOCTYPE html>
-<html lang="sv"><head><meta charset="utf-8">
+<html lang="sv"{attr}><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title) if title == SITE else html.escape(title) + " – " + SITE}</title>
+<title>{html.escape(title) if title == site else html.escape(title) + " – " + site}</title>
 <link rel="stylesheet" href="{prefix}style.css">
 <link rel="icon" href="{prefix}img/favicon.svg">
+<script>{js}</script>
 </head><body style="--c:{color}">
-<header class="top"><button class="menu" onclick="document.body.classList.toggle('navopen')" aria-label="Meny">☰</button><a href="{prefix}index.html">{SITE}</a></header>
+<header class="top"><button class="menu" onclick="document.body.classList.toggle('navopen')" aria-label="Meny">☰</button>{switcher(prefix)}</header>
 <div class="wrap">{navhtml}
 <main>{crumbs}<h1>{html.escape(title)}</h1>
 {body}
@@ -136,7 +191,7 @@ def build():
     for k, v in keep.items():
         open(os.path.join(OUT, 'data', k), 'w', encoding='utf-8').write(v)
     import json as _json
-    _json.dump([{'dir': s['dir'], 'file': p['file'], 'title': p['title']} for s in secs for p in s['pages']],
+    _json.dump([{'dir': s['dir'], 'file': p['file'], 'title': p['title'], 'subj': s['subj']} for s in secs for p in s['pages']],
                open(os.path.join(OUT, 'data', 'pages.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     open(os.path.join(OUT, '.nojekyll'), 'w').close()
     for s in secs:
@@ -154,24 +209,30 @@ def build():
             body += '<div class="pn">' + ''.join(pn) + '</div>'
             crumbs = f'<div class="crumb"><a href="index.html">{html.escape(s["name"])}</a></div>'
             open(os.path.join(OUT, s['dir'], p['file']), 'w', encoding='utf-8').write(
-                page(p['title'], body, nav(secs, s['dir'], p['file']), color=s['color'], crumbs=crumbs))
+                page(p['title'], body, nav(secs, s['dir'], p['file']), color=s['color'], crumbs=crumbs, subj=s['subj']))
         # avsnittets startsida
         lis = ''.join(f'<li><a href="{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
         open(os.path.join(OUT, s['dir'], 'index.html'), 'w', encoding='utf-8').write(
-            page(s['name'], f'<ol class="toc">{lis}</ol>', nav(secs, s['dir']), color=s['color']))
-    # startsida
-    cards = ''
-    for s in secs:
-        lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
-        cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{html.escape(s["name"])}</a></h2><ul>{lis}</ul></section>'
-    intro = ('<p class="lead">Här finns kemiavsnitten från klassens digitala anteckningsbok i OneNote, samlade som en webbplats. '
-             'Välj ett avsnitt nedan eller i menyn.</p>'
-             '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
-             '<div class="week-box"><div class="veckoplanering" data-prefix="" data-mode="week">Laddar veckans planering …</div>'
-             '<a href="0-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
-             '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
-    open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(
-        page(SITE, intro + f'<div class="cards">{cards}</div>', nav(secs, prefix=''), prefix='').replace('<h1>', '<h1 class="hero">'))
+            page(s['name'], f'<ol class="toc">{lis}</ol>', nav(secs, s['dir']), color=s['color'], subj=s['subj']))
+    # startsidor: index.html (kemi) och biologi.html (biologi)
+    for subj, (label, site, fname) in SUBJ.items():
+        cards = ''
+        for s in secs:
+            if s['subj'] not in ('gem', subj):
+                continue
+            lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
+            cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{html.escape(s["name"])}</a></h2><ul>{lis}</ul></section>'
+        amne = 'kemiavsnitten' if subj == 'kemi' else 'biologiavsnitten'
+        other = ('biologi.html', 'KA 9C Biologi') if subj == 'kemi' else ('index.html', 'KA 9C Kemi')
+        intro = (f'<p class="lead">Här finns {amne} från klassens digitala anteckningsbok i OneNote, samlade som en webbplats. '
+                 f'Välj ett avsnitt nedan eller i menyn. Byt ämne uppe till vänster (<a href="{other[0]}">{other[1]}</a>). '
+                 'Planering, RESONERA och UNDERSÖKA är gemensamma för kemi och biologi.</p>'
+                 '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
+                 '<div class="week-box"><div class="veckoplanering" data-prefix="" data-mode="week">Laddar veckans planering …</div>'
+                 '<a href="0-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                 '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
+        open(os.path.join(OUT, fname), 'w', encoding='utf-8').write(
+            page(site, intro + f'<div class="cards">{cards}</div>', nav(secs, prefix=''), prefix='', subj=subj).replace('<h1>', '<h1 class="hero">'))
     total = sum(len(s['pages']) for s in secs)
     print(f'Byggt: {total} sidor i {len(secs)} avsnitt -> {OUT}')
 

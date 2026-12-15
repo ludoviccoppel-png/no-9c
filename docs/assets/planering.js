@@ -11,6 +11,13 @@
     "Grundkemi (ak7)": "07-grundkemi",
     "OVERSIKT": "00-oversikt"
   };
+  const BIO = {
+    "OVERSIKT": "b0-oversikt",
+    "Genetik": "b1-genetik",
+    "Evolution": "b2-evolution",
+    "Ekologi": "b3-ekologi",
+    "Manniskokroppen": "b4-manniskokroppen"
+  };
   const norm = s => s.toLowerCase().normalize("NFC").replace(/[–—\-,.()]/g, " ").replace(/\b(och|mm)\b/g, " ").replace(/\s+/g, " ").trim();
   const words = s => new Set(norm(s).split(" ").filter(w => w.length > 1));
   function findPage(pages, dir, title) {
@@ -32,8 +39,9 @@
     if (/\\_RESONERA\\/.test(href)) dir = "00a-resonera";
     else if (/\\_UNDERSOKA\\/.test(href)) dir = "00b-undersoka";
     else if (/\\KEMI\\/.test(href)) dir = SECTIONS[section];
+    else if (/\\BIOLOGI\\|\/BIOLOGI($|[&#])/.test(href)) dir = BIO[section];
     else return { none: true, page };
-    const p = findPage(pages, dir, page) || findPage(pages, null, page);
+    const p = findPage(pages, dir, page) || (dir && dir.startsWith("b") ? null : findPage(pages, null, page));
     return p ? { url: prefix + p.dir + "/" + p.file } : { none: true, page };
   }
   function isoWeek(d) {

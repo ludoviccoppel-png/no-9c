@@ -1,445 +1,1329 @@
 // Läxförhörsfrågor (från biologi-lgc.vercel.app, src/lax-data.js)
 const LAX_DATA = {
-  periodiska9: [
- {
-  "id": "periodiska9-1a",
-  "type": "open",
-  "text": "Vilka partiklar är en atom byggd av och var i atomen finns de?",
-  "modelAnswer": "En atom består av protoner (+) och neutroner (neutrala) i atomkärnan, samt elektroner (-) som rör sig i skal runt kärnan."
- },
- {
-  "id": "periodiska9-1b",
-  "type": "open",
-  "text": "Vad är skillnaden mellan olika atomslag?",
-  "modelAnswer": "Antalet protoner i kärnan."
- },
- {
-  "id": "periodiska9-1c",
-  "type": "open",
-  "text": "Vilka elektriska laddningar har partiklarna i en atom?",
-  "modelAnswer": "Protoner är positiva, elektroner är negativa och neutroner är oladdade."
- },
- {
-  "id": "periodiska9-1d",
-  "type": "open",
-  "text": "Varför är en atom oladdad?",
-  "modelAnswer": "Atomen är oladdad eftersom den innehåller lika många protoner som elektroner, vilket gör att laddningarna tar ut varandra."
- },
- {
-  "id": "periodiska9-1e",
-  "type": "open",
-  "text": "Varför far elektronerna inte iväg från atomkärnan och varför dras de inte in till den?",
-  "modelAnswer": "Elektriska krafter håller kvar elektronerna, medan deras höga hastighet hindrar dem från att dras in i kärnan."
- },
- {
-  "id": "periodiska9-1f",
-  "type": "open",
-  "text": "Ibland brukar man jämföra atomen med solsystemet. Vad kan du se för likheter och skillnader?",
-  "modelAnswer": "Likheten är att partiklar kretsar kring ett centrum. Skillnaden är att atomen styrs av elektrisk kraft medan solsystemet styrs av gravitation."
- },
- {
-  "id": "periodiska9-1g",
-  "type": "open",
-  "text": "Vad vet man om atomen om man känner till atomnumret?",
-  "modelAnswer": "Det anger hur många protoner (och därmed elektroner) atomen har."
- },
- {
-  "id": "periodiska9-1h",
-  "type": "open",
-  "text": "Vad menas med isotoper? Hur betecknar man olika isotoper av helium?",
-  "modelAnswer": "Isotoper är varianter av ett grundämne med samma antal protoner men olika antal neutroner. Olika heliumisotoper betecknas genom att skriva masstalet (t.ex. 3 eller 4) snett ovanför He, alltså 3He och 4He."
- },
- {
-  "id": "periodiska9-1i",
-  "type": "open",
-  "text": "Vilken uppgift har neutronerna i atomkärnan?",
-  "modelAnswer": "Neutronerna fungerar som ett ”klister” i kärnan: tillsammans med protonerna håller de ihop kärnan med den starka kärnkraften, trots att protonerna stöter bort varandra."
- },
- {
-  "id": "periodiska9-2a",
-  "type": "open",
-  "text": "Vad menas med elektronskal, valensskal och valenselektroner?",
-  "modelAnswer": "Elektronskal är banorna där elektronerna rör sig. Valensskalet är det yttersta skalet och valenselektroner är elektronerna som finns där."
- },
- {
-  "id": "periodiska9-2b",
-  "type": "open",
-  "text": "Vad heter de tre första elektronskalen?",
-  "modelAnswer": "De tre första skalen heter K, L och M."
- },
- {
-  "id": "periodiska9-2c-kol",
-  "type": "shells",
-  "z": 6,
-  "sym": "C",
-  "name": "kol",
-  "text": "Rita elektronerna i skalen för kol (atomnummer 6): lägg till elektroner i skalen K, L och M.",
-  "modelAnswer": "Kol: 2 elektroner i K-skalet och 4 i L-skalet (2, 4)."
- },
- {
-  "id": "periodiska9-2c-syre",
-  "type": "shells",
-  "z": 8,
-  "sym": "O",
-  "name": "syre",
-  "text": "Rita elektronerna i skalen för syre (atomnummer 8): lägg till elektroner i skalen K, L och M.",
-  "modelAnswer": "Syre: 2 elektroner i K-skalet och 6 i L-skalet (2, 6)."
- },
- {
-  "id": "periodiska9-2c-natrium",
-  "type": "shells",
-  "z": 11,
-  "sym": "Na",
-  "name": "natrium",
-  "text": "Rita elektronerna i skalen för natrium (atomnummer 11): lägg till elektroner i skalen K, L och M.",
-  "modelAnswer": "Natrium: 2 elektroner i K-skalet, 8 i L-skalet och 1 i M-skalet (2, 8, 1)."
- },
- {
-  "id": "periodiska9-3a",
-  "type": "open",
-  "text": "Vem upptäckte det periodiska systemet?",
-  "modelAnswer": "Den ryske kemisten Mendelejev."
- },
- {
-  "id": "periodiska9-3b",
-  "type": "open",
-  "text": "Vad kallas de vågräta och de lodräta raderna i systemet?",
-  "modelAnswer": "Vågräta rader kallas perioder och lodräta kolumner kallas grupper."
- },
- {
-  "id": "periodiska9-3c",
-  "type": "open",
-  "text": "Förklara varför ämnen som är i samma grupp har liknande egenskaper.",
-  "modelAnswer": "De har lika många valenselektroner, vilket ger dem liknande kemiska egenskaper."
- },
- {
-  "id": "periodiska9-3d",
-  "type": "open",
-  "text": "Vad har atomslagen i en period gemensamt?",
-  "modelAnswer": "De har lika många elektronskal."
- },
- {
-  "id": "periodiska9-3e",
-  "type": "open",
-  "text": "Ge tre exempel på ädelgaser och vad som är specifikt för atomer i den gruppen.",
-  "modelAnswer": "Exempel: helium, neon och argon. De har fulla elektronskal, vilket gör dem stabila och oreaktiva."
- },
- {
-  "id": "periodiska9-3f",
-  "type": "open",
-  "text": "Förklara varför man sällan hittar alkalimetaller i metallform ute i naturen.",
-  "modelAnswer": "De är mycket reaktiva och vill gärna lämna ifrån sig sin enda valenselektron för att få fullt skal; därför finns de oftast bara som joner i föreningar."
- },
- {
-  "id": "periodiska9-3g",
-  "type": "open",
-  "text": "Förklara med en kemisk reaktionsformel hur litium reagerar med vatten. Vilka ämnen bildas?",
-  "modelAnswer": "Reaktionen behöver inte vara balanserad, så man kan bortse från tvåorna framför de kemiska beteckningarna: Li + H2O -> Li+ + OH- + H2. Balanserad: 2Li + 2H2O -> 2Li+ + 2OH- + H2. Det bildas litiumjoner (Li+), hydroxidjoner (OH-) och vätgas (H2). Med ord: litium + vatten -> litiumjoner + hydroxidjoner + vätgas."
- },
- {
-  "id": "periodiska9-4a",
-  "type": "open",
-  "text": "Vad är en jon?",
-  "modelAnswer": "En jon är en atom som har lämnat ifrån sig eller tagit upp elektroner så att den blivit elektriskt laddad."
- },
- {
-  "id": "periodiska9-4b-h2",
-  "type": "molecule",
-  "name": "vätgas",
-  "formula": "H₂",
-  "atoms": [
-   [
-    "H",
-    130,
-    150
+ "periodiska9": [
+  {
+   "id": "periodiska9-1a",
+   "type": "open",
+   "text": "Vilka partiklar är en atom byggd av och var i atomen finns de?",
+   "modelAnswer": "En atom består av protoner (+) och neutroner (neutrala) i atomkärnan, samt elektroner (-) som rör sig i skal runt kärnan."
+  },
+  {
+   "id": "periodiska9-1b",
+   "type": "open",
+   "text": "Vad är skillnaden mellan olika atomslag?",
+   "modelAnswer": "Antalet protoner i kärnan."
+  },
+  {
+   "id": "periodiska9-1c",
+   "type": "open",
+   "text": "Vilka elektriska laddningar har partiklarna i en atom?",
+   "modelAnswer": "Protoner är positiva, elektroner är negativa och neutroner är oladdade."
+  },
+  {
+   "id": "periodiska9-1d",
+   "type": "open",
+   "text": "Varför är en atom oladdad?",
+   "modelAnswer": "Atomen är oladdad eftersom den innehåller lika många protoner som elektroner, vilket gör att laddningarna tar ut varandra."
+  },
+  {
+   "id": "periodiska9-1e",
+   "type": "open",
+   "text": "Varför far elektronerna inte iväg från atomkärnan och varför dras de inte in till den?",
+   "modelAnswer": "Elektriska krafter håller kvar elektronerna, medan deras höga hastighet hindrar dem från att dras in i kärnan."
+  },
+  {
+   "id": "periodiska9-1f",
+   "type": "open",
+   "text": "Ibland brukar man jämföra atomen med solsystemet. Vad kan du se för likheter och skillnader?",
+   "modelAnswer": "Likheten är att partiklar kretsar kring ett centrum. Skillnaden är att atomen styrs av elektrisk kraft medan solsystemet styrs av gravitation."
+  },
+  {
+   "id": "periodiska9-1g",
+   "type": "open",
+   "text": "Vad vet man om atomen om man känner till atomnumret?",
+   "modelAnswer": "Det anger hur många protoner (och därmed elektroner) atomen har."
+  },
+  {
+   "id": "periodiska9-1h",
+   "type": "open",
+   "text": "Vad menas med isotoper? Hur betecknar man olika isotoper av helium?",
+   "modelAnswer": "Isotoper är varianter av ett grundämne med samma antal protoner men olika antal neutroner. Olika heliumisotoper betecknas genom att skriva masstalet (t.ex. 3 eller 4) snett ovanför He, alltså 3He och 4He."
+  },
+  {
+   "id": "periodiska9-1i",
+   "type": "open",
+   "text": "Vilken uppgift har neutronerna i atomkärnan?",
+   "modelAnswer": "Neutronerna fungerar som ett \"klister\" som neutraliserar de positiva protonerna så att de inte stöter bort varandra."
+  },
+  {
+   "id": "periodiska9-2a",
+   "type": "open",
+   "text": "Vad menas med elektronskal, valensskal och valenselektroner?",
+   "modelAnswer": "Elektronskal är banorna där elektronerna rör sig. Valensskalet är det yttersta skalet och valenselektroner är elektronerna som finns där."
+  },
+  {
+   "id": "periodiska9-2b",
+   "type": "open",
+   "text": "Vad heter de tre första elektronskalen?",
+   "modelAnswer": "De tre första skalen heter K, L och M."
+  },
+  {
+   "id": "periodiska9-2c-kol",
+   "type": "shells",
+   "z": 6,
+   "sym": "C",
+   "name": "kol",
+   "text": "Rita elektronerna i skalen för kol (atomnummer 6): lägg till elektroner i skalen K, L och M.",
+   "modelAnswer": "Kol: 2 elektroner i K-skalet och 4 i L-skalet (2, 4)."
+  },
+  {
+   "id": "periodiska9-2c-syre",
+   "type": "shells",
+   "z": 8,
+   "sym": "O",
+   "name": "syre",
+   "text": "Rita elektronerna i skalen för syre (atomnummer 8): lägg till elektroner i skalen K, L och M.",
+   "modelAnswer": "Syre: 2 elektroner i K-skalet och 6 i L-skalet (2, 6)."
+  },
+  {
+   "id": "periodiska9-2c-natrium",
+   "type": "shells",
+   "z": 11,
+   "sym": "Na",
+   "name": "natrium",
+   "text": "Rita elektronerna i skalen för natrium (atomnummer 11): lägg till elektroner i skalen K, L och M.",
+   "modelAnswer": "Natrium: 2 elektroner i K-skalet, 8 i L-skalet och 1 i M-skalet (2, 8, 1)."
+  },
+  {
+   "id": "periodiska9-3a",
+   "type": "open",
+   "text": "Vem upptäckte det periodiska systemet?",
+   "modelAnswer": "Den ryske kemisten Mendelejev."
+  },
+  {
+   "id": "periodiska9-3b",
+   "type": "open",
+   "text": "Vad kallas de vågräta och de lodräta raderna i systemet?",
+   "modelAnswer": "Vågräta rader kallas perioder och lodräta kolumner kallas grupper."
+  },
+  {
+   "id": "periodiska9-3c",
+   "type": "open",
+   "text": "Förklara varför ämnen som är i samma grupp har liknande egenskaper.",
+   "modelAnswer": "De har lika många valenselektroner, vilket ger dem liknande kemiska egenskaper."
+  },
+  {
+   "id": "periodiska9-3d",
+   "type": "open",
+   "text": "Vad har atomslagen i en period gemensamt?",
+   "modelAnswer": "De har lika många elektronskal."
+  },
+  {
+   "id": "periodiska9-3e",
+   "type": "open",
+   "text": "Ge tre exempel på ädelgaser och vad som är specifikt för atomer i den gruppen.",
+   "modelAnswer": "Exempel: helium, neon och argon. De har fulla elektronskal, vilket gör dem stabila och oreaktiva."
+  },
+  {
+   "id": "periodiska9-3f",
+   "type": "open",
+   "text": "Förklara varför man sällan hittar alkalimetaller i metallform ute i naturen.",
+   "modelAnswer": "De är mycket reaktiva och vill gärna lämna ifrån sig sin enda valenselektron för att få fullt skal; därför finns de oftast bara som joner i föreningar."
+  },
+  {
+   "id": "periodiska9-3g",
+   "type": "open",
+   "text": "Förklara med en kemisk reaktionsformel hur litium reagerar med vatten. Vilka ämnen bildas?",
+   "modelAnswer": "Reaktionen behöver inte vara balanserad, så man kan bortse från tvåorna framför de kemiska beteckningarna: Li + H2O -> Li+ + OH- + H2. Balanserad: 2Li + 2H2O -> 2Li+ + 2OH- + H2. Det bildas litiumjoner (Li+), hydroxidjoner (OH-) och vätgas (H2). Med ord: litium + vatten -> litiumjoner + hydroxidjoner + vätgas."
+  },
+  {
+   "id": "periodiska9-4a",
+   "type": "open",
+   "text": "Vad är en jon?",
+   "modelAnswer": "En jon är en atom som har lämnat ifrån sig eller tagit upp elektroner så att den blivit elektriskt laddad."
+  },
+  {
+   "id": "periodiska9-4b-h2",
+   "type": "molecule",
+   "name": "vätgas",
+   "formula": "H₂",
+   "atoms": [
+    [
+     "H",
+     130,
+     150
+    ],
+    [
+     "H",
+     270,
+     150
+    ]
    ],
-   [
-    "H",
-    270,
-    150
-   ]
-  ],
-  "bonds": [
-   [
-    0,
-    1,
-    1
-   ]
-  ],
-  "text": "Bygg molekylen vätgas (H₂): dra valenselektronerna till mitten mellan atomerna så att de bildar delade elektronpar. Varje atom ska få fullt yttre skal (väte 2 elektroner, övriga 8).",
-  "modelAnswer": "Atomerna delar på ett elektronpar (en enkelbindning) så att båda väteatomerna får fullt skal med 2 elektroner."
- },
- {
-  "id": "periodiska9-4b-h2o",
-  "type": "molecule",
-  "name": "vatten",
-  "formula": "H₂O",
-  "atoms": [
-   [
-    "O",
-    200,
-    100
+   "bonds": [
+    [
+     0,
+     1,
+     1
+    ]
    ],
-   [
-    "H",
-    110,
-    205
+   "text": "Bygg molekylen vätgas (H₂): dra valenselektronerna till mitten mellan atomerna så att de bildar delade elektronpar. Varje atom ska få fullt yttre skal (väte 2 elektroner, övriga 8).",
+   "modelAnswer": "Atomerna delar på ett elektronpar (en enkelbindning) så att båda väteatomerna får fullt skal med 2 elektroner."
+  },
+  {
+   "id": "periodiska9-4b-h2o",
+   "type": "molecule",
+   "name": "vatten",
+   "formula": "H₂O",
+   "atoms": [
+    [
+     "O",
+     200,
+     100
+    ],
+    [
+     "H",
+     110,
+     205
+    ],
+    [
+     "H",
+     290,
+     205
+    ]
    ],
-   [
-    "H",
-    290,
-    205
-   ]
-  ],
-  "bonds": [
-   [
-    0,
-    1,
-    1
+   "bonds": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ]
    ],
-   [
-    0,
-    2,
-    1
+   "text": "Bygg molekylen vatten (H₂O): dra valenselektronerna till mitten mellan atomerna så att de bildar delade elektronpar. Varje atom ska få fullt yttre skal (väte 2 elektroner, övriga 8).",
+   "modelAnswer": "Syreatomen delar ett elektronpar med var och en av väteatomerna (två enkelbindningar). Då får syre 8 elektroner i yttre skalet och varje väte 2."
+  },
+  {
+   "id": "periodiska9-4b-ch4",
+   "type": "molecule",
+   "name": "metan",
+   "formula": "CH₄",
+   "atoms": [
+    [
+     "C",
+     200,
+     150
+    ],
+    [
+     "H",
+     200,
+     38
+    ],
+    [
+     "H",
+     200,
+     262
+    ],
+    [
+     "H",
+     88,
+     150
+    ],
+    [
+     "H",
+     312,
+     150
+    ]
+   ],
+   "bonds": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     4,
+     1
+    ]
+   ],
+   "text": "Bygg molekylen metan (CH₄): dra valenselektronerna till mitten mellan atomerna så att de bildar delade elektronpar. Varje atom ska få fullt yttre skal (väte 2 elektroner, övriga 8).",
+   "modelAnswer": "Kolatomen delar ett elektronpar med var och en av de fyra väteatomerna (fyra enkelbindningar). Då får kol 8 elektroner i yttre skalet och varje väte 2."
+  },
+  {
+   "id": "periodiska9-4c",
+   "type": "open",
+   "text": "I en syremolekyl (O2) hålls syreatomerna ihop av en dubbelbindning. Förklara vad det betyder och varför atomerna är ”nöjda” då.",
+   "modelAnswer": "Det betyder att atomerna delar på två elektronpar. De blir nöjda för att de då får fulla yttersta skal."
+  },
+  {
+   "id": "periodiska9-4d",
+   "type": "open",
+   "text": "Förklara hur kol och väte håller samman i en metanmolekyl.",
+   "modelAnswer": "Kolatomen delar sina fyra valenselektroner med fyra väteatomer i gemensamma elektronpar."
+  },
+  {
+   "id": "periodiska9-4e",
+   "type": "open",
+   "text": "Beskriv metanmolekylen med hjälp av molekylbindningar.",
+   "modelAnswer": "Metan (CH4) består av en kolatom och fyra väteatomer. Kolatomen delar ett elektronpar med varje väteatom, alltså fyra enkelbindningar. Då får kol 8 elektroner i sitt yttersta skal och varje väte 2, så alla atomerna får fulla skal."
+  },
+  {
+   "id": "periodiska9-4f",
+   "type": "open",
+   "text": "Hur fungerar metallbindning?",
+   "modelAnswer": "Atomerna ligger inbäddade i ett gemensamt moln av fria elektroner som håller ihop hela metallbiten."
+  },
+  {
+   "id": "periodiska9-4g",
+   "type": "open",
+   "points": 1,
+   "text": "En järnatom kan lämna bort tre elektroner. Hur skriver man med kemiskt tecken den järnjon som bildas?",
+   "modelAnswer": "Fe3+ (Fe med 3+ som upphöjd text)."
+  },
+  {
+   "id": "periodiska9-4h",
+   "type": "open",
+   "text": "Vilka ämnen bildar lättast positiva joner och vilka ämnen bildar lättast negativa joner?",
+   "modelAnswer": "Metaller bildar lättast positiva joner, medan icke-metaller lättast bildar negativa joner."
+  }
+ ],
+ "salter9": [
+  {
+   "id": "salter9-1",
+   "type": "open",
+   "text": "Vad är ett salt?",
+   "modelAnswer": "En jonförening. Den består av positiva och negativa joner som hålls ihop av den elektriska kraften mellan positivt och negativt laddade partiklar."
+  },
+  {
+   "id": "salter9-2",
+   "type": "open",
+   "text": "Metaller och icke-metaller reagerar ofta lätt med varandra. Förklara varför det är så.",
+   "modelAnswer": "Metaller vill gärna ge bort sina valenselektroner medan icke-metaller vill gärna ta emot fler. Då kan metallatomen ge elektroner till icke-metallatomen, så att båda får fullt yttersta skal."
+  },
+  {
+   "id": "salter9-3",
+   "type": "open",
+   "text": "Vilket salt bildas när ångor av saltsyra och ammoniak reagerar med varandra?",
+   "modelAnswer": "Titta i tabellerna: HCl och NH3 reagerar. Det som bildas är NH4Cl, ammoniumklorid. Ammoniak NH3 är inte en sammansatt jon, så jonen som ingår i saltet måste vara NH4⁺.\n\nNH3 + HCl → NH4Cl"
+  },
+  {
+   "id": "salter9-4",
+   "type": "open",
+   "text": "Titta i periodiska systemet och tabellerna över joner och bestäm formlerna för jonföreningarna aluminiumklorid, magnesiumoxid och magnesiumklorid.",
+   "modelAnswer": "Aluminiumklorid: Al³⁺ + Cl⁻ → AlCl3 (det behövs 3 Cl⁻, eftersom var och en tar emot en elektron och aluminium ger bort 3).\nMagnesiumoxid: Mg²⁺ + O²⁻ → MgO (O tar emot båda elektronerna från Mg).\nMagnesiumklorid: Mg²⁺ + Cl⁻ → MgCl2 (det behövs 2 Cl⁻ för varje Mg).\nPoängen är inte att lära sig formlerna utantill, utan att med hjälp av jonernas laddning bestämma formeln. På läxförhöret kan det vara andra salter."
+  },
+  {
+   "id": "salter9-5",
+   "type": "open",
+   "text": "Hur skiljer sig en jonbindning från en molekylbindning (kovalent bindning)?",
+   "modelAnswer": "En jonbindning är en bindning mellan en positiv och en negativ jon (elektrisk kraft). En molekylbindning uppstår när två atomer delar elektroner i ett elektronpar som svävar runt båda kärnorna och håller ihop atomerna. Den största skillnaden är att elektroner byter plats helt i en jonbindning (den positiva jonen ger sina valenselektroner till den negativa), medan atomerna delar på elektroner i en kovalent bindning."
+  },
+  {
+   "id": "salter9-6",
+   "type": "open",
+   "text": "Visa med en kemisk reaktion vad som händer när magnesiumnitrat löses i vatten.",
+   "modelAnswer": "Från tabellen: Mg²⁺ och NO3⁻, alltså Mg(NO3)2.\nMg(NO3)2 → Mg²⁺ + 2 NO3⁻\nNär saltet löser sig delas det i sina joner, en positiv och en negativ. Här blir det dubbelt så många nitratjoner som magnesiumjoner. På läxförhöret kan det vara ett annat salt."
+  },
+  {
+   "id": "salter9-7",
+   "type": "open",
+   "text": "Ange namn och formler för de ämnen som bildas när zink reagerar med svavelsyra.",
+   "modelAnswer": "Zn reagerar med H2SO4. Saltet är en förening av Zn²⁺ och sulfatjonen SO4²⁻ från syran. Det bildas ZnSO4 (zinksulfat) och H2 (vätgas).\nZn + H2SO4 → ZnSO4 + H2 (eller Zn + H2SO4 → Zn²⁺ + SO4²⁻ + H2).\nReaktionsformeln är balanserad: det finns lika många atomer av varje slag före och efter. På läxförhöret kan det vara en annan metall och en annan syra. Kom ihåg: när en (oädel) metall reagerar med en syra bildas vätgas."
+  },
+  {
+   "id": "salter9-8",
+   "type": "open",
+   "text": "Skriv kemisk formel för magnesiumnitrat, järnoxid, järnsulfat och natriumkarbonat.",
+   "modelAnswer": "Bestäm formeln med hjälp av jonernas laddning (se tabellerna): magnesiumnitrat Mg(NO3)2, järn(III)oxid Fe2O3 (eller järn(II)oxid FeO), järn(II)sulfat FeSO4 (eller järn(III)sulfat Fe2(SO4)3), natriumkarbonat Na2CO3. Laddningarna ska ta ut varandra."
+  },
+  {
+   "id": "salter9-9",
+   "type": "open",
+   "text": "Vad händer om man lägger en bit magnesium i saltsyra? Skriv en reaktionsformel. Vilket salt bildas?",
+   "modelAnswer": "Magnesium reagerar med saltsyran och det bildas vätgas och saltet magnesiumklorid.\nMg + 2 HCl → MgCl2 + H2"
+  },
+  {
+   "id": "salter9-10",
+   "type": "open",
+   "text": "Vilket salt bildas när man blandar saltsyra (HCl) och natriumhydroxid (NaOH)? Skriv en reaktionsformel.",
+   "modelAnswer": "Det är en neutralisation mellan en syra och en bas, som bildar vatten och ett salt, här natriumklorid.\nHCl + NaOH → NaCl + H2O\n(i jonform: H⁺ + Cl⁻ + Na⁺ + OH⁻ → Na⁺ + Cl⁻ + H2O)"
+  },
+  {
+   "id": "salter9-11",
+   "type": "open",
+   "text": "Hur kan man framställa salter? Ge tre exempel med en reaktionsformel.",
+   "modelAnswer": "Exempel (tre av fyra sätt):\n1. Syra + ammoniak: NH3 + HCl → NH4Cl\n2. Oädel metall + syra (saltet + vätgas): Zn + H2SO4 → ZnSO4 + H2\n3. Syra + bas (salt + vatten): HCl + NaOH → NaCl + H2O\n4. Metalloxid + syra (salt + vatten): CuO + H2SO4 → CuSO4 + H2O"
+  },
+  {
+   "id": "salter9-12",
+   "type": "open",
+   "text": "Vilken syra och vilken bas ska du använda för att tillverka kalciumkarbonat?",
+   "modelAnswer": "Använd tabellerna: kalcium finns i basen kalciumhydroxid, Ca(OH)2, och karbonat finns i kolsyra, H2CO3.\nCa(OH)2 + H2CO3 → CaCO3 + 2 H2O\nPå läxförhöret kan det vara ett annat salt."
+  },
+  {
+   "id": "salter9-13",
+   "type": "open",
+   "text": "Hur kan man tillverka kopparsulfat med hjälp av svavelsyra? Beskriv också med en reaktionsformel.",
+   "modelAnswer": "Svavelsyra innehåller sulfatjoner. Man behöver koppar, men koppar reagerar inte med syror i metallform (koppar är en ädelmetall). Därför använder man en metalloxid, kopparoxid, CuO.\nCuO + H2SO4 → CuSO4 + H2O\nNär en metalloxid reagerar med en syra bildas vatten, till skillnad från när en oädel metall reagerar med en syra och bildar vätgas."
+  },
+  {
+   "id": "salter9-14",
+   "type": "open",
+   "text": "Saltet natriumsulfat används vid tillverkning av glas och i solfångare. Ange namn och formel för den syra och den bas som används för att framställa saltet och skriv reaktionsformeln.",
+   "modelAnswer": "Syra: svavelsyra, H2SO4. Bas: natriumhydroxid, NaOH.\nH2SO4 + 2 NaOH → Na2SO4 + 2 H2O"
+  },
+  {
+   "id": "salter9-15",
+   "type": "open",
+   "text": "Vad kännetecknar de positiva jonerna i ett salt? Hur kan man ta reda på vilken positiv jon som ingår i ett visst salt?",
+   "modelAnswer": "Olika positiva joner ger olika färg i en låga (flamfärg). Man kan därför ta reda på vilken metalljon som ingår genom ett flamprov. Till exempel ger strontium röd låga, koppar grön låga och natrium gul låga."
+  },
+  {
+   "id": "salter9-16",
+   "type": "open",
+   "text": "Vad menas med isotoper av ett grundämne?",
+   "modelAnswer": "Isotoper är atomer av samma grundämne. De har lika många protoner men olika många neutroner."
+  },
+  {
+   "id": "salter9-17",
+   "type": "open",
+   "text": "Hur skiljer sig en uppslamning från en lösning?",
+   "modelAnswer": "En uppslamning är en vätska som innehåller fasta partiklar som bara tillfälligt hålls svävande i vätskan. De är instabila och separerar efter en tid (partiklarna sjunker). Uppslamningar och suspensioner är heterogena blandningar, där det går att urskilja områden med bara fasta partiklar och områden med bara vätska. I en lösning går det inte att urskilja de ingående delarna: när NaCl löser sig i vatten sker det på jonnivå."
+  },
+  {
+   "id": "salter9-18",
+   "type": "open",
+   "text": "Varför löser sig vissa salter i vatten medan andra inte gör det?",
+   "modelAnswer": "Vatten löser de flesta salter och delar upp dem i de ingående positiva och negativa jonerna. Vissa salter håller dock starkt ihop (stark jonbindning) och delas inte upp av vattnet. Ett salt där jonerna binder mycket hårt till varandra löser sig inte i någon större utsträckning, så det är bindningsstyrkan som avgör hur lättlösligt saltet är."
+  },
+  {
+   "id": "salter9-19",
+   "type": "open",
+   "text": "Vad är en fällning?",
+   "modelAnswer": "Om man blandar två saltlösningar (där vardera salt är helt upplöst) kan jonerna bilda ett svårlösligt salt som ”faller ut” och blir ett fast salt i lösningen. Man ser det som en grumling eller dimma som sedan sjunker och samlas på botten av kärlet."
+  },
+  {
+   "id": "salter9-20",
+   "type": "open",
+   "text": "Vilket salt bildas när man blandar en lösning av silvernitrat med en lösning av kopparklorid?",
+   "modelAnswer": "Det bildas silverklorid och kopparnitrat. Kopparnitrat är lösligt men silverklorid löser sig inte i vatten och fälls ut (det blir en fällning).\n2 AgNO3 + CuCl2 → 2 AgCl + Cu(NO3)2"
+  },
+  {
+   "id": "salter9-21",
+   "type": "open",
+   "text": "I en syremolekyl (O2) hålls syreatomerna ihop av en dubbelbindning. Förklara vad det betyder och varför atomerna är ”nöjda” då. Rita elektronkonfigurationen för O2.",
+   "modelAnswer": "Två syreatomer delar två elektronpar. Varje syreatom har 6 valenselektroner och delar 2 med den andra atomen, så varje syreatom får 6 + 2 = 8 elektroner i sitt yttersta skal, vilket är fullt (oktettregeln). Ritning: O=O, med två delade elektronpar mellan atomerna och dessutom två fria elektronpar på varje syreatom."
+  },
+  {
+   "id": "salter9-22",
+   "type": "open",
+   "text": "Hur fungerar metallbindning?",
+   "modelAnswer": "I en metallbindning delar atomerna på valenselektroner. Metallatomerna (positiva joner) hålls samman av att de ligger inbäddade i ett moln av fria elektroner som rör sig mellan dem."
+  },
+  {
+   "id": "salter9-23",
+   "type": "open",
+   "text": "Ju längre ner i gruppen alkalimetaller man kommer i periodiska systemet, desto häftigare reagerar ämnet. Förklara varför.",
+   "modelAnswer": "Alkalimetaller vill gärna bli av med sin enda valenselektron. Ju längre ner i gruppen, desto fler elektronskal och desto större atom. Då är valenselektronen längre från kärnan och hålls svagare fast, så den lämnas lättare ifrån sig och reaktionen blir häftigare."
+  }
+ ],
+ "genetik": [
+  {
+   "id": "genetik-1",
+   "type": "open",
+   "text": "Hur får celler sin energi?",
+   "modelAnswer": "Celler får energi genom cellandning i mitokondrier: socker + syre → koldioxid + vatten + energi."
+  },
+  {
+   "id": "genetik-2",
+   "type": "open",
+   "text": "Förklara hur begreppen cell, vävnad, organ och organsystem hänger ihop.",
+   "modelAnswer": "Cellen är kroppens minsta levande enhet och kan specialiseras (t.ex. nervceller, muskelceller, hudceller). Flera liknande celler som samarbetar bildar en vävnad. Olika vävnader tillsammans bildar ett organ, som har en specifik funktion. Flera organ som arbetar tillsammans för en komplex funktion bildar ett organsystem (t.ex. hjärtat, blodkärlen och blodet bildar tillsammans cirkulationssystemet)."
+  },
+  {
+   "id": "genetik-3",
+   "type": "open",
+   "text": "Vilka huvuduppgifter har våra gener? Vad består en gen av?",
+   "modelAnswer": "Gener innehåller instruktioner för att bygga proteiner. En gen består av DNA och är en viss sekvens av kvävebaser som bär instruktioner för att tillverka ett visst protein."
+  },
+  {
+   "id": "genetik-4",
+   "type": "open",
+   "text": "Beskriv hur begreppen kromosom, DNA och gen hänger ihop. Hur många kromosomer har vanligtvis en människa? Hur många kromosomer har våra könsceller?",
+   "modelAnswer": "DNA är en lång, spiralformad molekyl som bär den genetiska koden, uppbyggd av baserna A, T, C och G. En gen är en specifik sekvens av DNA som innehåller instruktioner för att tillverka ett protein. En kromosom är en struktur av tätt packat DNA. Människan har 23 par (46) kromosomer, och könsceller har 23 kromosomer efter reduktionsdelning (meios)."
+  },
+  {
+   "id": "genetik-5",
+   "type": "open",
+   "text": "Varför har vi en dubbeluppsättning av våra gener? Hur fungerar dominanta och vikande (recessiva) anlag?",
+   "modelAnswer": "Vi får en kromosomuppsättning från varje förälder, vilket ger två kopior av varje gen. Det ger genetisk variation och gör att en frisk genkopia kan kompensera om den andra är skadad. Ett dominant anlag uttrycks om det finns, oavsett vad den andra allelen är, och betecknas ofta med stor bokstav (t.ex. 'A'). Ett recessivt anlag uttrycks bara om båda allelerna är recessiva, dvs. individen har ärvt samma recessiva allel från båda föräldrarna."
+  },
+  {
+   "id": "genetik-6",
+   "type": "open",
+   "text": "Ge två exempel på egenskaper som enbart styrs av det biologiska arvet.",
+   "modelAnswer": "Exempel: ögonfärg, blodgrupp, hårfärg, naturlig kroppslängd, vissa sjukdomar/funktionsnedsättningar (t.ex. färgblindhet), hudfärg."
+  },
+  {
+   "id": "genetik-7",
+   "type": "open",
+   "text": "Förklara varför enäggstvillingar är mer lika än tvåäggstvillingar.",
+   "modelAnswer": "Enäggstvillingar bildas när ett enda befruktat ägg delas i två delar tidigt i utvecklingen, och har därför identiska gener. Tvåäggstvillingar bildas när två separata ägg befruktas av två olika spermier samtidigt, och delar bara ungefär hälften av sitt genetiska material, precis som vanliga syskon."
+  },
+  {
+   "id": "genetik-8",
+   "type": "open",
+   "text": "Förklara varför det är vanligare bland män än kvinnor att vara färgblind.",
+   "modelAnswer": "Färgblindhet orsakas oftast av en X-kromosombunden recessiv mutation. Män har bara en X-kromosom, så en defekt gen där räcker för att de ska bli färgblinda. Kvinnor har två X-kromosomer och måste ha den defekta genen på båda för att bli färgblinda — har de bara en defekt kopia blir de symptomfria bärare eftersom den andra, fungerande X-kromosomen kompenserar."
+  },
+  {
+   "id": "genetik-9",
+   "type": "open",
+   "text": "En brunögd pappa och en blåögd mamma skaffar barn (brun ögonfärg är dominant över blå). Rita/beskriv ett korsningsschema och motivera vilken ögonfärg barnen bör få. Skulle föräldrarna kunna ha andra anlag än de du angav men ändå oförändrad ögonfärg hos sig själva — och skulle det i så fall kunna påverka barnens ögonfärg?",
+   "modelAnswer": "Blå ögonfärg är recessiv (bb), så en blåögd förälder har alltid genotypen bb. Om den brunögda pappan är homozygot dominant (BB) blir alla barn Bb (bruna). Om pappan istället är heterozygot (Bb) — vilket ger samma bruna ögonfärg hos honom men ett dolt recessivt anlag — blir korsningen Bb × bb, vilket ger 50 % Bb (bruna) och 50 % bb (blå) barn. Föräldrarnas egen ögonfärg avslöjar alltså inte säkert deras fullständiga genotyp, och ett dolt recessivt anlag hos den brunögda föräldern kan ge blåögda barn."
+  },
+  {
+   "id": "genetik-10",
+   "type": "open",
+   "text": "Hur är DNA uppbyggd?",
+   "modelAnswer": "DNA är en dubbelspiral (dubbelhelix) av två långa kedjor som hålls samman av kvävebaser (A-T och C-G). Sekvensen av kvävebaser utgör den genetiska koden som styr kroppens funktioner och egenskaper. Baserna binder alltid parvis, två och två."
+  },
+  {
+   "id": "genetik-11",
+   "type": "open",
+   "text": "Innan en cell delar sig kopieras cellens DNA-molekyler så att de båda dottercellerna kan få varsin komplett uppsättning DNA. Förklara hur denna DNA-kopiering går till.",
+   "modelAnswer": "Dubbelhelixen öppnar sig som ett blixtlås. Varje sträng fungerar som mall för att bygga en komplementär sträng, eftersom varje kvävebas binder till en specifik motpart: A binder till ett nytt T (och T till A), C binder till ett nytt G (och G till C)."
+  },
+  {
+   "id": "genetik-12",
+   "type": "open",
+   "text": "Vad är vanlig celldelning och reduktionsdelning? Var i kroppen sker den ena och den andra?",
+   "modelAnswer": "Vanlig celldelning (mitos) är processen där kroppsceller (somatiska celler) delas till två identiska dotterceller, där varje dottercell får en fullständig uppsättning DNA — antalet kromosomer bevaras. Reduktionsdelning (meios) är den celldelning som sker för att bilda könsceller, som får hälften så många kromosomer som vanliga celler. Det är viktigt för sexuell reproduktion, eftersom ägg och spermie tillsammans då ger en komplett uppsättning kromosomer."
+  },
+  {
+   "id": "genetik-13",
+   "type": "open",
+   "text": "Beskriv kortfattat hur ett protein bildas. Varför tillverkar inte alla celler samma proteiner?",
+   "modelAnswer": "DNA finns i cellkärnan. En del av DNA kopieras till en enkelsträngad RNA-molekyl med samma information som den ena DNA-strängen. RNA:t transporteras till ribosomerna, där varje kombination av tre baser (en triplett) motsvarar en aminosyra, och aminosyrorna läggs ihop i rätt ordning enligt RNA:t. Celler specialiserar sig (t.ex. till hud- eller muskelceller) genom att stänga av vissa gener — detta kallas genreglering, och förklarar varför olika celler tillverkar olika proteiner trots att alla har samma DNA."
+  },
+  {
+   "id": "genetik-14",
+   "type": "open",
+   "text": "Vad är bioteknik? Ge tre exempel på tillämpningar.",
+   "modelAnswer": "Bioteknik är teknik som utnyttjar biologiska system, organismer eller delar av dem för att utveckla produkter eller lösa problem. Exempel: genmodifierade grödor (GMO), insulinproduktion med hjälp av bakterier, fosterdiagnostik/DNA-tester, antibiotikaframställning, kloning av djur."
+  },
+  {
+   "id": "genetik-15",
+   "type": "open",
+   "text": "Vad kan man göra med genteknik? Diskutera (i flera led) möjligheter och risker med a) GMO och b) fosterdiagnostik.",
+   "modelAnswer": "GMO — möjligheter: högre skördar, sjukdoms- och skadedjursresistenta grödor, mer näringsrik mat. Risker: minskad biologisk mångfald, oförutsedda ekologiska effekter, etiska/ekonomiska frågor kring patent och stora företags kontroll över utsäde. Fosterdiagnostik — möjligheter: tidig upptäckt av genetiska sjukdomar, möjlighet att förbereda vård eller behandling i tid. Risker: etiska dilemman kring abort och selektering av foster, frågor om integritet och vem som ska ha tillgång till informationen."
+  }
+ ],
+ "evolution": [
+  {
+   "id": "evolution-k1",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Begrepp i evolutionen: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Variation betyder att individer i en art skiljer sig något åt i sina egenskaper.",
+    "B": "Mutationer är slumpmässiga förändringar i arvsmassan.",
+    "C": "Mutationer uppstår för att individen behöver en ny egenskap.",
+    "D": "Naturligt urval innebär att individer med fördelaktiga egenskaper oftare överlever och får fler ungar.",
+    "E": "Egenskaper som en individ lär sig under sitt liv ärvs av ungarna."
+   },
+   "correct": [
+    "A",
+    "B",
+    "D"
    ]
-  ],
-  "text": "Bygg molekylen vatten (H₂O): dra valenselektronerna till mitten mellan atomerna så att de bildar delade elektronpar. Varje atom ska få fullt yttre skal (väte 2 elektroner, övriga 8).",
-  "modelAnswer": "Syreatomen delar ett elektronpar med var och en av väteatomerna (två enkelbindningar). Då får syre 8 elektroner i yttre skalet och varje väte 2."
- },
- {
-  "id": "periodiska9-4b-ch4",
-  "type": "molecule",
-  "name": "metan",
-  "formula": "CH₄",
-  "atoms": [
-   [
+  },
+  {
+   "id": "evolution-k2",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Naturligt urval: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Naturligt urval kräver att det finns variation inom arten.",
+    "B": "Naturligt urval fungerar bara om egenskaperna går i arv.",
+    "C": "Individer kan bestämma sig för att få en ny egenskap som passar miljön.",
+    "D": "Naturligt urval bestämmer vilka mutationer som uppstår.",
+    "E": "Naturligt urval gör alltid att arten blir starkare och större."
+   },
+   "correct": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "evolution-k3",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Anpassning: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "En art är anpassad när den har egenskaper som passar miljön den lever i.",
+    "B": "Anpassningar uppstår under många generationer.",
+    "C": "Fjällharen blev vit på vintern för att den ville vara osynlig.",
+    "D": "Om miljön förändras kan en tidigare fördel bli en nackdel.",
+    "E": "Anpassning betyder att varje individ ändrar sina gener när miljön förändras."
+   },
+   "correct": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": "evolution-k4",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Antibiotikaresistens: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Resistenta bakterier har fått sin egenskap genom en slumpmässig mutation.",
+    "B": "Antibiotikan gör att bakterierna muterar för att kunna överleva.",
+    "C": "Vid behandling med antibiotika överlever de resistenta bakterierna oftare än de känsliga.",
+    "D": "Ju mer antibiotika som används, desto större andel av bakteriepopulationen kan bli resistent.",
+    "E": "De resistenta bakterierna för sin egenskap vidare till sina avkomlingar."
+   },
+   "correct": [
+    "A",
     "C",
-    200,
-    150
-   ],
-   [
-    "H",
-    200,
-    38
-   ],
-   [
-    "H",
-    200,
-    262
-   ],
-   [
-    "H",
-    88,
-    150
-   ],
-   [
-    "H",
-    312,
-    150
+    "D",
+    "E"
    ]
-  ],
-  "bonds": [
-   [
-    0,
-    1,
-    1
-   ],
-   [
-    0,
-    2,
-    1
-   ],
-   [
-    0,
-    3,
-    1
-   ],
-   [
-    0,
-    4,
-    1
+  },
+  {
+   "id": "evolution-k5",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Bevis för evolution: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Fossil visar hur arter har förändrats under lång tid.",
+    "B": "Likheter i DNA mellan arter tyder på att de har en gemensam förfader.",
+    "C": "Fossil finns bara av arter som lever idag.",
+    "D": "Antibiotikaresistens hos bakterier är ett exempel på evolution som vi kan se hända.",
+    "E": "Ju fler likheter i DNA två arter har, desto längre tillbaka delade de förfader."
+   },
+   "correct": [
+    "A",
+    "B",
+    "D"
    ]
-  ],
-  "text": "Bygg molekylen metan (CH₄): dra valenselektronerna till mitten mellan atomerna så att de bildar delade elektronpar. Varje atom ska få fullt yttre skal (väte 2 elektroner, övriga 8).",
-  "modelAnswer": "Kolatomen delar ett elektronpar med var och en av de fyra väteatomerna (fyra enkelbindningar). Då får kol 8 elektroner i yttre skalet och varje väte 2."
- },
- {
-  "id": "periodiska9-4c",
-  "type": "open",
-  "text": "I en syremolekyl (O2) hålls syreatomerna ihop av en dubbelbindning. Förklara vad det betyder och varför atomerna är ”nöjda” då.",
-  "modelAnswer": "Det betyder att atomerna delar på två elektronpar. De blir nöjda för att de då får fulla yttersta skal."
- },
- {
-  "id": "periodiska9-4d",
-  "type": "open",
-  "text": "Förklara hur kol och väte håller samman i en metanmolekyl.",
-  "modelAnswer": "Kolatomen delar sina fyra valenselektroner med fyra väteatomer i gemensamma elektronpar."
- },
- {
-  "id": "periodiska9-4e",
-  "type": "open",
-  "text": "Beskriv metanmolekylen med hjälp av molekylbindningar.",
-  "modelAnswer": "Metan (CH4) består av en kolatom och fyra väteatomer. Kolatomen delar ett elektronpar med varje väteatom, alltså fyra enkelbindningar. Då får kol 8 elektroner i sitt yttersta skal och varje väte 2, så alla atomerna får fulla skal."
- },
- {
-  "id": "periodiska9-4f",
-  "type": "open",
-  "text": "Hur fungerar metallbindning?",
-  "modelAnswer": "Atomerna ligger inbäddade i ett gemensamt moln av fria elektroner som håller ihop hela metallbiten."
- },
- {
-  "id": "periodiska9-4g",
-  "type": "open",
-  "points": 1,
-  "text": "En järnatom kan lämna bort tre elektroner. Hur skriver man med kemiskt tecken den järnjon som bildas?",
-  "modelAnswer": "Fe3+ (Fe med 3+ som upphöjd text)."
- },
- {
-  "id": "periodiska9-4h",
-  "type": "open",
-  "text": "Vilka ämnen bildar lättast positiva joner och vilka ämnen bildar lättast negativa joner?",
-  "modelAnswer": "Metaller bildar lättast positiva joner, medan icke-metaller lättast bildar negativa joner."
- }
-],
-  salter9: [
- {
-  "id": "salter9-1",
-  "type": "open",
-  "text": "Vad är ett salt?",
-  "modelAnswer": "En jonförening. Den består av positiva och negativa joner som hålls ihop av den elektriska kraften mellan positivt och negativt laddade partiklar."
- },
- {
-  "id": "salter9-2",
-  "type": "open",
-  "text": "Metaller och icke-metaller reagerar ofta lätt med varandra. Förklara varför det är så.",
-  "modelAnswer": "Metaller vill gärna ge bort sina valenselektroner medan icke-metaller vill gärna ta emot fler. Då kan metallatomen ge elektroner till icke-metallatomen, så att båda får fullt yttersta skal."
- },
- {
-  "id": "salter9-3",
-  "type": "open",
-  "text": "Vilket salt bildas när ångor av saltsyra och ammoniak reagerar med varandra?",
-  "modelAnswer": "Titta i tabellerna: HCl och NH3 reagerar. Det som bildas är NH4Cl, ammoniumklorid. Ammoniak NH3 är inte en sammansatt jon, så jonen som ingår i saltet måste vara NH4⁺.\n\nNH3 + HCl → NH4Cl"
- },
- {
-  "id": "salter9-4",
-  "type": "open",
-  "text": "Titta i periodiska systemet och tabellerna över joner och bestäm formlerna för jonföreningarna aluminiumklorid, magnesiumoxid och magnesiumklorid.",
-  "modelAnswer": "Aluminiumklorid: Al³⁺ + Cl⁻ → AlCl3 (det behövs 3 Cl⁻, eftersom var och en tar emot en elektron och aluminium ger bort 3).\nMagnesiumoxid: Mg²⁺ + O²⁻ → MgO (O tar emot båda elektronerna från Mg).\nMagnesiumklorid: Mg²⁺ + Cl⁻ → MgCl2 (det behövs 2 Cl⁻ för varje Mg).\nPoängen är inte att lära sig formlerna utantill, utan att med hjälp av jonernas laddning bestämma formeln. På läxförhöret kan det vara andra salter."
- },
- {
-  "id": "salter9-5",
-  "type": "open",
-  "text": "Hur skiljer sig en jonbindning från en molekylbindning (kovalent bindning)?",
-  "modelAnswer": "En jonbindning är en bindning mellan en positiv och en negativ jon (elektrisk kraft). En molekylbindning uppstår när två atomer delar elektroner i ett elektronpar som svävar runt båda kärnorna och håller ihop atomerna. Den största skillnaden är att elektroner byter plats helt i en jonbindning (den positiva jonen ger sina valenselektroner till den negativa), medan atomerna delar på elektroner i en kovalent bindning."
- },
- {
-  "id": "salter9-6",
-  "type": "open",
-  "text": "Visa med en kemisk reaktion vad som händer när magnesiumnitrat löses i vatten.",
-  "modelAnswer": "Från tabellen: Mg²⁺ och NO3⁻, alltså Mg(NO3)2.\nMg(NO3)2 → Mg²⁺ + 2 NO3⁻\nNär saltet löser sig delas det i sina joner, en positiv och en negativ. Här blir det dubbelt så många nitratjoner som magnesiumjoner. På läxförhöret kan det vara ett annat salt."
- },
- {
-  "id": "salter9-7",
-  "type": "open",
-  "text": "Ange namn och formler för de ämnen som bildas när zink reagerar med svavelsyra.",
-  "modelAnswer": "Zn reagerar med H2SO4. Saltet är en förening av Zn²⁺ och sulfatjonen SO4²⁻ från syran. Det bildas ZnSO4 (zinksulfat) och H2 (vätgas).\nZn + H2SO4 → ZnSO4 + H2 (eller Zn + H2SO4 → Zn²⁺ + SO4²⁻ + H2).\nReaktionsformeln är balanserad: det finns lika många atomer av varje slag före och efter. På läxförhöret kan det vara en annan metall och en annan syra. Kom ihåg: när en (oädel) metall reagerar med en syra bildas vätgas."
- },
- {
-  "id": "salter9-8",
-  "type": "open",
-  "text": "Skriv kemisk formel för magnesiumnitrat, järnoxid, järnsulfat och natriumkarbonat.",
-  "modelAnswer": "Bestäm formeln med hjälp av jonernas laddning (se tabellerna): magnesiumnitrat Mg(NO3)2, järn(III)oxid Fe2O3 (eller järn(II)oxid FeO), järn(II)sulfat FeSO4 (eller järn(III)sulfat Fe2(SO4)3), natriumkarbonat Na2CO3. Laddningarna ska ta ut varandra."
- },
- {
-  "id": "salter9-9",
-  "type": "open",
-  "text": "Vad händer om man lägger en bit magnesium i saltsyra? Skriv en reaktionsformel. Vilket salt bildas?",
-  "modelAnswer": "Magnesium reagerar med saltsyran och det bildas vätgas och saltet magnesiumklorid.\nMg + 2 HCl → MgCl2 + H2"
- },
- {
-  "id": "salter9-10",
-  "type": "open",
-  "text": "Vilket salt bildas när man blandar saltsyra (HCl) och natriumhydroxid (NaOH)? Skriv en reaktionsformel.",
-  "modelAnswer": "Det är en neutralisation mellan en syra och en bas, som bildar vatten och ett salt, här natriumklorid.\nHCl + NaOH → NaCl + H2O\n(i jonform: H⁺ + Cl⁻ + Na⁺ + OH⁻ → Na⁺ + Cl⁻ + H2O)"
- },
- {
-  "id": "salter9-11",
-  "type": "open",
-  "text": "Hur kan man framställa salter? Ge tre exempel med en reaktionsformel.",
-  "modelAnswer": "Exempel (tre av fyra sätt):\n1. Syra + ammoniak: NH3 + HCl → NH4Cl\n2. Oädel metall + syra (saltet + vätgas): Zn + H2SO4 → ZnSO4 + H2\n3. Syra + bas (salt + vatten): HCl + NaOH → NaCl + H2O\n4. Metalloxid + syra (salt + vatten): CuO + H2SO4 → CuSO4 + H2O"
- },
- {
-  "id": "salter9-12",
-  "type": "open",
-  "text": "Vilken syra och vilken bas ska du använda för att tillverka kalciumkarbonat?",
-  "modelAnswer": "Använd tabellerna: kalcium finns i basen kalciumhydroxid, Ca(OH)2, och karbonat finns i kolsyra, H2CO3.\nCa(OH)2 + H2CO3 → CaCO3 + 2 H2O\nPå läxförhöret kan det vara ett annat salt."
- },
- {
-  "id": "salter9-13",
-  "type": "open",
-  "text": "Hur kan man tillverka kopparsulfat med hjälp av svavelsyra? Beskriv också med en reaktionsformel.",
-  "modelAnswer": "Svavelsyra innehåller sulfatjoner. Man behöver koppar, men koppar reagerar inte med syror i metallform (koppar är en ädelmetall). Därför använder man en metalloxid, kopparoxid, CuO.\nCuO + H2SO4 → CuSO4 + H2O\nNär en metalloxid reagerar med en syra bildas vatten, till skillnad från när en oädel metall reagerar med en syra och bildar vätgas."
- },
- {
-  "id": "salter9-14",
-  "type": "open",
-  "text": "Saltet natriumsulfat används vid tillverkning av glas och i solfångare. Ange namn och formel för den syra och den bas som används för att framställa saltet och skriv reaktionsformeln.",
-  "modelAnswer": "Syra: svavelsyra, H2SO4. Bas: natriumhydroxid, NaOH.\nH2SO4 + 2 NaOH → Na2SO4 + 2 H2O"
- },
- {
-  "id": "salter9-15",
-  "type": "open",
-  "text": "Vad kännetecknar de positiva jonerna i ett salt? Hur kan man ta reda på vilken positiv jon som ingår i ett visst salt?",
-  "modelAnswer": "Olika positiva joner ger olika färg i en låga (flamfärg). Man kan därför ta reda på vilken metalljon som ingår genom ett flamprov. Till exempel ger strontium röd låga, koppar grön låga och natrium gul låga."
- },
- {
-  "id": "salter9-16",
-  "type": "open",
-  "text": "Vad menas med isotoper av ett grundämne?",
-  "modelAnswer": "Isotoper är atomer av samma grundämne. De har lika många protoner men olika många neutroner."
- },
- {
-  "id": "salter9-17",
-  "type": "open",
-  "text": "Hur skiljer sig en uppslamning från en lösning?",
-  "modelAnswer": "En uppslamning är en vätska som innehåller fasta partiklar som bara tillfälligt hålls svävande i vätskan. De är instabila och separerar efter en tid (partiklarna sjunker). Uppslamningar och suspensioner är heterogena blandningar, där det går att urskilja områden med bara fasta partiklar och områden med bara vätska. I en lösning går det inte att urskilja de ingående delarna: när NaCl löser sig i vatten sker det på jonnivå."
- },
- {
-  "id": "salter9-18",
-  "type": "open",
-  "text": "Varför löser sig vissa salter i vatten medan andra inte gör det?",
-  "modelAnswer": "Vatten löser de flesta salter och delar upp dem i de ingående positiva och negativa jonerna. Vissa salter håller dock starkt ihop (stark jonbindning) och delas inte upp av vattnet. Ett salt där jonerna binder mycket hårt till varandra löser sig inte i någon större utsträckning, så det är bindningsstyrkan som avgör hur lättlösligt saltet är."
- },
- {
-  "id": "salter9-19",
-  "type": "open",
-  "text": "Vad är en fällning?",
-  "modelAnswer": "Om man blandar två saltlösningar (där vardera salt är helt upplöst) kan jonerna bilda ett svårlösligt salt som ”faller ut” och blir ett fast salt i lösningen. Man ser det som en grumling eller dimma som sedan sjunker och samlas på botten av kärlet."
- },
- {
-  "id": "salter9-20",
-  "type": "open",
-  "text": "Vilket salt bildas när man blandar en lösning av silvernitrat med en lösning av kopparklorid?",
-  "modelAnswer": "Det bildas silverklorid och kopparnitrat. Kopparnitrat är lösligt men silverklorid löser sig inte i vatten och fälls ut (det blir en fällning).\n2 AgNO3 + CuCl2 → 2 AgCl + Cu(NO3)2"
- },
- {
-  "id": "salter9-21",
-  "type": "open",
-  "text": "I en syremolekyl (O2) hålls syreatomerna ihop av en dubbelbindning. Förklara vad det betyder och varför atomerna är ”nöjda” då. Rita elektronkonfigurationen för O2.",
-  "modelAnswer": "Två syreatomer delar två elektronpar. Varje syreatom har 6 valenselektroner och delar 2 med den andra atomen, så varje syreatom får 6 + 2 = 8 elektroner i sitt yttersta skal, vilket är fullt (oktettregeln). Ritning: O=O, med två delade elektronpar mellan atomerna och dessutom två fria elektronpar på varje syreatom."
- },
- {
-  "id": "salter9-22",
-  "type": "open",
-  "text": "Hur fungerar metallbindning?",
-  "modelAnswer": "I en metallbindning delar atomerna på valenselektroner. Metallatomerna (positiva joner) hålls samman av att de ligger inbäddade i ett moln av fria elektroner som rör sig mellan dem."
- },
- {
-  "id": "salter9-23",
-  "type": "open",
-  "text": "Ju längre ner i gruppen alkalimetaller man kommer i periodiska systemet, desto häftigare reagerar ämnet. Förklara varför.",
-  "modelAnswer": "Alkalimetaller vill gärna bli av med sin enda valenselektron. Ju längre ner i gruppen, desto fler elektronskal och desto större atom. Då är valenselektronen längre från kärnan och hålls svagare fast, så den lämnas lättare ifrån sig och reaktionen blir häftigare."
- }
-]
+  },
+  {
+   "id": "evolution-1",
+   "type": "open",
+   "points": 4,
+   "text": "Fjällharen har brun päls på sommaren och vit päls på vintern. Förklara hur det kan ha gått till när fjällharen under många generationer fick vit vinterpäls. Använd begreppen variation, mutation, naturligt urval och anpassning. Beskriv också vad som kan hända med fjällharen om snön kommer allt senare på hösten på grund av ett varmare klimat.",
+   "modelAnswer": "1 p: Det finns variation i pälsfärg, och den uppstår bland annat genom mutationer. 1 p: Ljusa harar syntes sämre i snön och togs mer sällan av rovdjur (naturligt urval). 1 p: De överlevde, fick fler ungar och förde generna vidare. Efter många generationer blev arten anpassad med vit vinterpäls. 1 p: Om snön kommer senare syns de vita hararna på den bruna marken och blir lättare byten. Arten kan minska, eller så gynnas harar som byter päls senare, om den variationen finns."
+  },
+  {
+   "id": "evolution-3",
+   "type": "open",
+   "points": 3,
+   "text": "När antibiotika används mycket, till exempel när det skrivs ut i onödan eller ges till friska djur, blir allt fler bakterier resistenta. Det betyder att antibiotikan inte längre dödar dem. Förklara med hjälp av evolutionsteorin hur en bakteriepopulation kan bli resistent. Använd begreppen mutation, variation, naturligt urval och arv.",
+   "modelAnswer": "1 p: Det finns variation mellan bakterierna. Genom slumpmässiga mutationer får några få bakterier en egenskap som gör dem motståndskraftiga mot antibiotikan. 1 p: När antibiotika används dör de känsliga bakterierna, medan de resistenta överlever. Det är naturligt urval. 1 p: De resistenta bakterierna förökar sig och för anlaget vidare till sina avkommor (arv). Ju mer antibiotika som används, desto större andel av populationen blir resistent."
+  },
+  {
+   "id": "evolution-4",
+   "type": "open",
+   "points": 3,
+   "text": "Björkmätaren är en fjäril som vilar på trädstammar under dagen. Förr var nästan alla björkmätare i England ljusa, och de syntes dåligt mot de ljusa björkstammarna. När fabrikerna under 1800-talet gjorde trädstammarna svarta av sot blev de mörka björkmätarna allt vanligare. Förklara med hjälp av evolutionsteorin varför de mörka björkmätarna blev vanligare. Använd begreppen mutation, variation, naturligt urval och arv.",
+   "modelAnswer": "1 p: Det finns variation, och den uppstår genom mutationer (mörka björkmätare har uppstått genom mutationer). 1 p: När stammarna blev svarta av sot syntes de ljusa fjärilarna tydligt och åts upp av fåglar, medan de mörka var kamouflerade. De mörka överlevde oftare och fick fler ungar (naturligt urval). 1 p: Den mörka färgen sitter i generna och förs vidare till ungarna (arv). Efter många generationer blev de mörka björkmätarna vanligast."
+  }
+ ],
+ "evolution7": [
+  {
+   "id": "evolution7-1",
+   "type": "open",
+   "text": "Vad är biologi?",
+   "modelAnswer": "Biologi är läran om allt levande."
+  },
+  {
+   "id": "evolution7-2",
+   "type": "open",
+   "text": "Redogör kort för de grundläggande egenskaperna för det som är levande.",
+   "modelAnswer": "Levande organismer får i sig energi och näring, förändras över flera generationer så att nya arter kan bildas, kan föröka sig (fortplanta sig, få avkomma) och är uppbyggda av celler."
+  },
+  {
+   "id": "evolution7-3",
+   "type": "open",
+   "text": "Beskriv kortfattat hur jorden och senare livet blev till.",
+   "modelAnswer": "Universum bildades för ca 14 miljarder år sedan genom en kraftig expansion. Solsystemet och jorden bildades för knappt 5 miljarder år sedan av partiklar som slogs samman på grund av gravitationskraften. Jorden var först ett glödande klot som träffades av kometer med is, vilket blev till vattenånga. När temperaturen sjönk kondenserade vattnet och bildade hav. En teori är att enkla kemiska ämnen i vattnet, med hjälp av mycket energi (t.ex. blixtar), kunde bygga den första självkopierande molekylen — och livet var igång."
+  },
+  {
+   "id": "evolution7-4",
+   "type": "open",
+   "text": "Beskriv fotosyntes och cellandning. Redogör för energiomvandlingar inom fotosyntes och cellandning samt för kolets kretslopp.",
+   "modelAnswer": "Fotosyntes: koldioxid + vatten + solenergi → socker + syre. Cellandning: socker + syre → energi + koldioxid + vatten. Energiomvandling: solenergin lagras som kemisk energi i sockermolekyler vid fotosyntesen, och frigörs sedan vid cellandningen när sockret bränns med syre och omvandlas till t.ex. rörelseenergi eller värmeenergi. Kolets kretslopp: i fotosyntesen tas kolatomer från koldioxid i atmosfären upp och bygger sockermolekyler; i cellandningen avges kolatomerna tillbaka som koldioxid till atmosfären."
+  },
+  {
+   "id": "evolution7-5",
+   "type": "open",
+   "text": "Redogör kortfattat för evolutionsteorin.",
+   "modelAnswer": "Evolution är en process där alla organismer förändras över generationer, vilket ger upphov till nya arter. Förändringarna drivs bland annat av mutationer samt naturligt och sexuellt urval — de individer som har egenskaper som är bäst anpassade för sin miljö har större chans att överleva och föra vidare sina egenskaper till kommande generationer."
+  },
+  {
+   "id": "evolution7-6",
+   "type": "open",
+   "text": "Förklara kort följande begrepp: naturligt urval, sexuellt urval, mutationer, anpassning.",
+   "modelAnswer": "Naturligt urval: individer med egenskaper som är bäst anpassade för den miljö de lever i har större chans att överleva och föra vidare sina egenskaper. Sexuellt urval: avgör vilka individer som får avkomma — vissa egenskaper ökar chansen att hitta en partner och sprida sina egenskaper vidare. Mutation: en felkopiering som sker när en cell delas; sker felet i en könscell förändras egenskaperna hos avkomman, vilket kan ge en nackdel eller en fördel. Anpassning: förmågan att klara sig i en viss miljö, t.ex. att skaffa föda, skydd eller partner."
+  },
+  {
+   "id": "evolution7-7",
+   "type": "open",
+   "text": "Beskriv två observationer som stärker (bevisar) evolutionsteorin.",
+   "modelAnswer": "Exempel på bevis: (1) Fossil — avtryck från döda växter och djur; ju äldre fossil, desto enklare organismer, vilket visar att organismer utvecklats till mer komplicerade strukturer över tid. (2) Likheter i anatomi — stora likheter i kroppskonstruktion inom djurgrupper visar på gemensamt ursprung, t.ex. har alla däggdjur tydliga likheter i skelettet. Andra godtagbara exempel: likheter i fosterutveckling (tidiga foster hos fisk, höna, gris, kanin och människa är svåra att skilja åt) och likheter i DNA (visar hur nära släkt olika organismer är)."
+  }
+ ],
+ "ekologi7": [
+  {
+   "id": "ekologi7-1",
+   "type": "open",
+   "text": "Vad skiljer en biotop från ett habitat?",
+   "modelAnswer": "En biotop är i princip en viss naturtyp, t.ex. en äng, med typiska växt- och djursamhällen. Ett habitat är den livsmiljö en viss organism behöver för att kunna utvecklas. Biotopen och habitatet kan ofta sammanfalla, men en art kan behöva olika habitat under olika tider (t.ex. ålen eller flyttfåglar)."
+  },
+  {
+   "id": "ekologi7-2",
+   "type": "open",
+   "text": "Varför råder det ständig konkurrens i ett ekosystem?",
+   "modelAnswer": "Det råder ständig konkurrens eftersom alla organismer vill föröka sig och därmed ta så mycket resurser som möjligt i anspråk, och resurserna är begränsade."
+  },
+  {
+   "id": "ekologi7-3",
+   "type": "open",
+   "text": "Varför kan två arter inte dela samma ekologiska nisch någon längre tid?",
+   "modelAnswer": "Om två arter delade samma ekologiska nisch skulle de ha exakt samma krav på sin omgivning, och till slut skulle den ena arten konkurrera ut den andra."
+  },
+  {
+   "id": "ekologi7-4",
+   "type": "open",
+   "text": "Varför växer tallen oftare på hällmarker och myrar än på bördigare mark?",
+   "modelAnswer": "Tallen växer helst på magra hällmarker och myrar. Den skulle gärna växa på näringsrika sluttningar också, men där konkurreras den ut av granen."
+  },
+  {
+   "id": "ekologi7-5",
+   "type": "open",
+   "text": "Vilka fördelar finns det med att vara opportunist, specialist respektive pionjär?",
+   "modelAnswer": "Opportunisten kan dra fördel av okända miljöer (t.ex. kråkfåglar som lätt anpassar sig till ett liv i städer). Specialisten är stark i den miljö arten är anpassad för och tränger undan konkurrenterna där. Pionjären är mästare på att utnyttja tillfälliga störningar som skogsbränder eller jordskred. Ingen av strategierna är generellt bättre än de andra."
+  },
+  {
+   "id": "ekologi7-6",
+   "type": "open",
+   "text": "Hur bidrar konkurrensen till att evolutionen ständigt pågår?",
+   "modelAnswer": "Konkurrensen gynnar alltid de individer som utvecklar nya egenskaper som ökar deras konkurrenskraft. På så vis förändras arterna ständigt under evolutionen, och på lång sikt bildas nya arter medan andra går under."
+  },
+  {
+   "id": "ekologi7-7",
+   "type": "open",
+   "text": "Varför är fotosyntesen basen för näringsförsörjningen i nästan alla ekosystem?",
+   "modelAnswer": "Fotosyntesen är basen för näringsförsörjningen eftersom de gröna växterna är födan för alla växtätare, som i sin tur är födan för alla rovdjur."
+  },
+  {
+   "id": "ekologi7-8",
+   "type": "open",
+   "text": "Hur samspelar producenter och konsumenter i ett ekosystem?",
+   "modelAnswer": "Ju mer producenterna (de gröna växterna) kan tillverka föda, desto fler blir konsumenterna. Då kan de beta växterna så hårt att produktionen minskar igen. På så sätt samspelar producenter och konsumenter hela tiden i ett ekosystem."
+  },
+  {
+   "id": "ekologi7-9",
+   "type": "open",
+   "text": "Vilken roll spelar nedbrytarna i en näringskedja?",
+   "modelAnswer": "Nedbrytarna bryter ner spillning och döda djur- och växtdelar till ämnen som de gröna växterna kan ta upp och använda igen, till exempel vid sin fotosyntes."
+  },
+  {
+   "id": "ekologi7-10",
+   "type": "open",
+   "text": "Varför förlorar näringskedjan nästan 90 % av energin och näringen mellan trofinivåerna?",
+   "modelAnswer": "Näringskedjan förlorar nästan 90 % av energin och näringen mellan två trofinivåer eftersom merparten av energin och näringen behövs för att organismen själv ska kunna leva och röra på sig."
+  },
+  {
+   "id": "ekologi7-11",
+   "type": "open",
+   "text": "Varför riskerar toppkonsumenter att drabbas av miljögifter?",
+   "modelAnswer": "Toppkonsumenter drabbas hårdast eftersom miljögifter inte försvinner ur kroppen, utan lagras i djurens fett. När ett djur äter många mindre djur tar det över allt gift som de mindre djuren har samlat på sig under sina liv. Giftet förs på så sätt vidare uppåt i näringskedjan och lagras i allt större mängder för varje steg. Eftersom toppkonsumenten äter väldigt mycket mat från ledet under sig, hamnar till slut gigantiska mängder gift i dess kropp, vilket kan göra djuret sjukt."
+  }
+ ],
+ "manniska8": [
+  {
+   "id": "cellen-1",
+   "type": "open",
+   "text": "Redogör för olika organellers funktion (cellkärna, ribosom, kloroplaster, mitokondrier) samt cellvägg och cellmembran.",
+   "modelAnswer": "Cellkärna: styr cellens funktioner, innehåller DNA. Ribosom: cellens proteinfabriker. Mitokondrie: cellens kraftverk, energi ur socker och syre genom cellandning. Kloroplast: finns i växtceller, innehåller klorofyll, här sker fotosyntesen. Cellvägg: hårt yttre skikt hos växtceller som ger stabilitet och form. Cellmembran: skyddande hud runt cellen som reglerar vilka ämnen som släpps in och ut."
+  },
+  {
+   "id": "cellen-2",
+   "type": "open",
+   "text": "Beskriv fotosyntes och cellandning.",
+   "modelAnswer": "Fotosyntes (kloroplaster): vatten + koldioxid + solenergi → glukos + syre. Cellandning (mitokondrier): glukos + syre → koldioxid + vatten + energi."
+  },
+  {
+   "id": "cellen-3",
+   "type": "open",
+   "text": "Redogör för skillnader mellan en djur- och en växtcell.",
+   "modelAnswer": "Växtceller har cellvägg, stor vattenfylld vakuol och kloroplaster med klorofyll. Djurceller saknar cellvägg, kloroplaster och stor vakuol."
+  },
+  {
+   "id": "skelett-1",
+   "type": "open",
+   "text": "Vilken funktion har skelettet?",
+   "modelAnswer": "Ger kroppen stadga, skyddar inre organ (kranium, bröstkorg), tillverkar blodkroppar i röda benmärgen, fungerar som mineralförråd (kalcium/fosfat)."
+  },
+  {
+   "id": "skelett-2",
+   "type": "open",
+   "text": "Vilken funktion har lederna?",
+   "modelAnswer": "Kopplar ihop ben och gör att kroppen kan röra sig utan friktion tack vare ledbrosk, ledvätska och ledband."
+  },
+  {
+   "id": "skelett-3",
+   "type": "open",
+   "text": "Vilken funktion har musklerna?",
+   "modelAnswer": "Drar ihop sig för att skapa rörelse (skelettmuskler), pumpa blod (hjärtat) eller styra inre organ och blodkärl (glatta muskler)."
+  },
+  {
+   "id": "hud-1",
+   "type": "open",
+   "text": "Vilken funktion har huden?",
+   "modelAnswer": "Skyddande barriär mot skador och bakterier, reglerar kroppstemperatur (blodkärl, svettning), förhindrar avdunstning, ger känsel."
+  },
+  {
+   "id": "andning-1",
+   "type": "open",
+   "text": "Vilka är våra andningsorgan?",
+   "modelAnswer": "Munhåla, näshåla, bihålor, svalg, struphuvud (stämband), luftstrupe, luftrör (bronker), lungor (lungblåsor/alveoler), mellangärdet (diafragman)."
+  },
+  {
+   "id": "andning-2",
+   "type": "open",
+   "text": "Vad händer i lungblåsorna?",
+   "modelAnswer": "Gasutbyte mellan luft och blod i kapillärerna: blodet tar upp syre och avger koldioxid som andas ut."
+  },
+  {
+   "id": "andning-3",
+   "type": "open",
+   "text": "Beskriv hur in- och utandning går till.",
+   "modelAnswer": "Diafragman och muskler mellan revbenen styr andningen. Diafragman spänns och dras nedåt, brösthålan förstoras, luft sugs in. Diafragman slappnar av, volymen minskar, luft pressas ut."
+  },
+  {
+   "id": "blodlopp-1",
+   "type": "open",
+   "text": "Beskriv blodets väg i de båda kretsloppen.",
+   "modelAnswer": "Lilla kretsloppet: höger förmak → höger kammare → lungor (syresätts, avger koldioxid) → vänster förmak. Stora kretsloppet: vänster förmak → vänster kammare → aorta → artärer/kapillärer till kroppens celler → vener → höger förmak."
+  },
+  {
+   "id": "blodlopp-2",
+   "type": "open",
+   "text": "Ge exempel på hur blodet kan fördelas mellan olika organ.",
+   "modelAnswer": "I vila ca 25% till tarmarna, 20% till njurarna, 20% till hjärnan. Efter matintag mer blod till tarmarna, vid tänkande till hjärnan, vid ansträngning mest blod till musklerna."
+  },
+  {
+   "id": "blodlopp-3",
+   "type": "open",
+   "text": "Vad kallas hjärtats fyra hålrum?",
+   "modelAnswer": "Höger förmak, höger kammare, vänster förmak, vänster kammare."
+  },
+  {
+   "id": "blodlopp-4",
+   "type": "open",
+   "text": "Vad menas med att hjärtat är en dubbelpump?",
+   "modelAnswer": "Hjärtats två halvor arbetar samtidigt: höger kammare pumpar till lilla kretsloppet (lungorna) samtidigt som vänster kammare pumpar till stora kretsloppet (kroppen)."
+  },
+  {
+   "id": "blodlopp-5",
+   "type": "open",
+   "text": "Vilken uppgift har hjärtats kranskärl?",
+   "modelAnswer": "Omger hjärtmuskeln och förser hjärtat med syre och näringsämnen för dess oavbrutna arbete."
+  },
+  {
+   "id": "blodlopp-6",
+   "type": "open",
+   "text": "Hur kan blodet ta sig från benen tillbaka till hjärtat?",
+   "modelAnswer": "Skelettmuskler pressar blodet uppåt i venerna (muskelpumpen), venklaffar hindrar blodet från att rinna tillbaka nedåt."
+  },
+  {
+   "id": "blod-1",
+   "type": "open",
+   "text": "Vilka funktioner har blodet?",
+   "modelAnswer": "Transporterar syre, näring, koldioxid och avfall; sprider hormoner; försvarar mot infektioner (vita blodkroppar); koagulerar och stoppar blödningar (blodplättar); hjälper till med temperaturreglering."
+  },
+  {
+   "id": "blod-2",
+   "type": "open",
+   "text": "Vilka delar finns det i blodet?",
+   "modelAnswer": "Ca 55% blodplasma (vatten, salter, socker, proteiner) och ca 45% blodkroppar: röda blodkroppar (hemoglobin, syretransport), vita blodkroppar (immunförsvar), blodplättar (koagulering)."
+  },
+  {
+   "id": "blod-3",
+   "type": "open",
+   "text": "Varför kan man inte alltid ge blod till en person med annan blodgrupp?",
+   "modelAnswer": "Röda blodkroppar har antigener (A, B, Rh) på ytan, plasman har antikroppar mot antigener personen saknar. Olämpligt blod gör att mottagarens antikroppar angriper och klumpar ihop (agglutinerar) givarens blodkroppar."
+  },
+  {
+   "id": "forsvar-1",
+   "type": "open",
+   "text": "Hur bekämpar din munhåla och magsäck bakterier?",
+   "modelAnswer": "Saliven innehåller ämnen och enzymer som skadar bakterier. Magsäckens saltsyra dödar de flesta mikroorganismer i maten."
+  },
+  {
+   "id": "forsvar-2",
+   "type": "open",
+   "text": "Beskriv hur din näsa och dina luftvägar kan rena den luft du andas in.",
+   "modelAnswer": "Näshålans slemhinna har hår och slem som fångar partiklar. Luftstrupen/luftrören har flimmerhår som transporterar slem och smuts uppåt mot svalget där de sväljs eller hostas ut."
+  },
+  {
+   "id": "forsvar-3",
+   "type": "open",
+   "text": "Nämn några organ som ingår i immunförsvaret.",
+   "modelAnswer": "Benmärgen (vita blodkroppar bildas), lymfkörtlarna (vita blodkroppar förökas/specialiseras), mjälten (tillverkar vita blodkroppar), huden, slemhinnorna, magsäcken."
+  },
+  {
+   "id": "forsvar-4",
+   "type": "open",
+   "text": "Vad menas med att bli immun efter en infektion?",
+   "modelAnswer": "T- och B-celler skapar minnesceller som kommer ihåg smittämnet. Vid ny smitta produceras snabbt rätt antikroppar innan man blir sjuk."
+  },
+  {
+   "id": "forsvar-5",
+   "type": "open",
+   "text": "Beskriv hur olika typer av vita blodkroppar samarbetar för att bekämpa en bakterieinfektion.",
+   "modelAnswer": "Fagocyter äter upp bakterier direkt. T-celler upptäcker inkräktare och larmar B-celler. B-celler tillverkar antikroppar som binder till och oskadliggör bakterierna."
+  },
+  {
+   "id": "forsvar-6",
+   "type": "open",
+   "text": "Hur fungerar en vaccination?",
+   "modelAnswer": "Ett försvagat eller dött smittämne (eller delar av det) sprutas in. Immunförsvaret lär sig tillverka antikroppar och minnesceller utan att man blir sjuk på riktigt."
+  },
+  {
+   "id": "forsvar-7",
+   "type": "open",
+   "text": "Vad är skillnaden mellan en bakterie och ett virus?",
+   "modelAnswer": "Bakterier är encelliga levande organismer med egen ämnesomsättning, kan bekämpas med antibiotika. Virus är inte levande, saknar cellstruktur, förökar sig bara genom att infektera en värdcell."
+  },
+  {
+   "id": "forsvar-8",
+   "type": "open",
+   "text": "Vilka uppgifter har njurarna och levern?",
+   "modelAnswer": "Levern: lagrar näringsämnen, avgiftar skadliga ämnen, tillverkar galla. Njurarna: renar blodet från avfall och överskottsvätska, bildar urin."
+  },
+  {
+   "id": "matspjalk-1",
+   "type": "open",
+   "text": "Vilka är de näringsämnen vi behöver för att må bra?",
+   "modelAnswer": "Kolhydrater, fetter, proteiner, vitaminer, mineralämnen (t.ex. järn, kalcium), vatten."
+  },
+  {
+   "id": "matspjalk-2",
+   "type": "open",
+   "text": "Hur bearbetas maten i magsäcken?",
+   "modelAnswer": "Mekaniskt: glatta muskulaturen knådar innehållet. Kemiskt: magsaft med saltsyra (dödar bakterier) och enzymet pepsin (sönderdelar proteiner)."
+  },
+  {
+   "id": "matspjalk-3",
+   "type": "open",
+   "text": "Var sugs näringsämnena från maten upp av blodet?",
+   "modelAnswer": "I tunntarmen, via tarmludd med rikligt med blodkärl/kapillärer som tar upp näringsmolekylerna."
+  },
+  {
+   "id": "matspjalk-4",
+   "type": "open",
+   "text": "Var i matspjälkningskanalen sugs det mesta av vattnet upp?",
+   "modelAnswer": "I tjocktarmen sugs vatten och salter upp så att tarminnehållet blir fastare."
+  },
+  {
+   "id": "matspjalk-5",
+   "type": "open",
+   "text": "Beskriv översiktligt matens väg från munnen till ändtarmen.",
+   "modelAnswer": "Munhåla → svalg → matstrupe → magsäck → tolvfingertarm → tunntarm → tjocktarm → ändtarm."
+  },
+  {
+   "id": "matspjalk-6",
+   "type": "open",
+   "text": "Förklara var och hur kolhydrater, proteiner och fetter sönderdelas till mindre molekyler under färden genom matsmältningskanalen.",
+   "modelAnswer": "Kolhydrater: enzymer i saliven (munnen) och bukspottet (tolvfingertarmen/tunntarmen) bryter ner till glukos. Proteiner: pepsin i magsäcken börjar nedbrytningen, spjälkas i tunntarmen till aminosyror. Fetter: galla från levern finfördelar i tolvfingertarmen, bukspottets enzymer klipper ner till glycerol och fettsyror."
+  },
+  {
+   "id": "matspjalk-7",
+   "type": "open",
+   "text": "Hur sönderdelas fett?",
+   "modelAnswer": "Galla från levern finfördelar fettet i tolvfingertarmen (ökar ytan), enzymer bryter ner till glycerol och fettsyror."
+  },
+  {
+   "id": "matspjalk-8",
+   "type": "open",
+   "text": "Hur sönderdelas kolhydrater?",
+   "modelAnswer": "Enzymer i saliven (munhålan) och bukspottet (tolvfingertarmen) klipper ner komplexa kedjor till enkla sockerarter som glukos."
+  },
+  {
+   "id": "matspjalk-9",
+   "type": "open",
+   "text": "Hur sönderdelas proteiner?",
+   "modelAnswer": "Först i magsäcken av enzymet pepsin tillsammans med saltsyra, sedan i tunntarmen till aminosyror."
+  },
+  {
+   "id": "matspjalk-10",
+   "type": "open",
+   "text": "Hur ser kroppen till att maten inte går till luftstrupen?",
+   "modelAnswer": "Vid sväljning höjs gommen och struplocket (epiglottis) läggs som ett lock över luftstrupen så maten leds ner i matstrupen."
+  }
+ ],
+ "biologi9": [
+  {
+   "id": "biologi9-k1",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "DNA, gener och kromosomer: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "En gen är en del av en DNA-molekyl som innehåller instruktioner för att tillverka ett visst protein.",
+    "B": "I DNA kan alla kvävebaser binda till varandra.",
+    "C": "En kromosom består av tätt packat DNA.",
+    "D": "En människas könsceller innehåller 46 kromosomer.",
+    "E": "En gen är uppbyggd av aminosyror."
+   },
+   "correct": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": "biologi9-k2",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Celldelning: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Vid vanlig celldelning (mitos) får de två dottercellerna samma genetiska information som ursprungscellen.",
+    "B": "Reduktionsdelning (meios) sker när kroppen växer och när sår läker.",
+    "C": "Vid reduktionsdelning halveras antalet kromosomer.",
+    "D": "Innan en cell delar sig öppnas DNA-molekylen som ett blixtlås, och varje sträng används som mall för en ny sträng.",
+    "E": "En mutation i en hudcell förs vidare till personens barn."
+   },
+   "correct": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": "biologi9-k3",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Dominanta och recessiva anlag: Brun ögonfärg (B) dominerar över blå (b). Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "En person med anlagen Bb har bruna ögon.",
+    "B": "Två blåögda föräldrar kan få ett brunögt barn.",
+    "C": "Två brunögda föräldrar kan få ett blåögt barn.",
+    "D": "En person med blå ögon har anlagen bb.",
+    "E": "Ett recessivt anlag syns alltid, även om personen bara har det i enkel uppsättning."
+   },
+   "correct": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": "biologi9-k4",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Könsbundet arv: Kryssa i alla påståenden som stämmer om röd-grön färgblindhet.",
+   "opts": {
+    "A": "Anlaget för färgblindhet sitter på X-kromosomen.",
+    "B": "Färgblindhet är vanligare hos män, eftersom män bara har en X-kromosom.",
+    "C": "En kvinna som har anlaget på en av sina X-kromosomer är alltid färgblind.",
+    "D": "En son ärver alltid sin X-kromosom från sin pappa.",
+    "E": "En färgblind pappa för alltid över färgblindhet till sina söner."
+   },
+   "correct": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "biologi9-k5",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Proteinsyntesen: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "En kopia av genen i form av RNA förs ut från cellkärnan till ribosomerna.",
+    "B": "Två kvävebaser i rad motsvarar en aminosyra.",
+    "C": "Proteiner tillverkas inne i mitokondrierna.",
+    "D": "Alla celler i kroppen tillverkar exakt samma proteiner hela tiden.",
+    "E": "Proteinets form avgör vilken uppgift det får i kroppen, till exempel som enzym eller hormon."
+   },
+   "correct": [
+    "A",
+    "E"
+   ]
+  },
+  {
+   "id": "biologi9-k6",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Genteknik och epigenetik: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "En GMO är en organism vars DNA har förändrats med genteknik.",
+    "B": "Bakterier kan med genteknik fås att tillverka mänskligt insulin.",
+    "C": "Epigenetik innebär att ordningen på kvävebaserna i DNA ändras.",
+    "D": "Livsstil som kost, rökning och stress kan påverka vilka gener som är påslagna.",
+    "E": "Enäggstvillingar har olika DNA."
+   },
+   "correct": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": "biologi9-k7",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Evolutionens drivkrafter: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Naturligt urval innebär att de individer som är bäst anpassade till miljön har störst chans att överleva och få ungar.",
+    "B": "En individ kan få nya egenskaper som går i arv genom att anstränga sig mycket.",
+    "C": "Genetisk variation uppstår genom mutationer och sexuell förökning.",
+    "D": "Evolutionen har ett mål och strävar mot mer komplicerade varelser.",
+    "E": "Sexuellt urval kan förklara egenskaper som inte hjälper individen att överleva, som påfågelns stora stjärt."
+   },
+   "correct": [
+    "A",
+    "C",
+    "E"
+   ]
+  },
+  {
+   "id": "biologi9-k8",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Bevis för evolution och artbildning: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Människans arm, valens fena och fågelns vinge har liknande skelett, vilket tyder på ett gemensamt ursprung.",
+    "B": "Ju mer lika två arters DNA är, desto närmare släkt är de.",
+    "C": "En ny art bildas oftast när två populationer av samma art lever tillsammans och parar sig med varandra.",
+    "D": "Svanskotan hos människan är en rest av en kroppsdel som hade en funktion hos våra förfäder.",
+    "E": "Yngre fossil ligger oftast djupare i marken än äldre fossil."
+   },
+   "correct": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": "biologi9-k9",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Fotosyntes och cellandning: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Fotosyntesen sker i kloroplasterna, och cellandningen sker i mitokondrierna.",
+    "B": "Växter har bara fotosyntes, inte cellandning.",
+    "C": "Ämnena som bildas vid fotosyntesen används vid cellandningen, och tvärtom.",
+    "D": "Vid cellandningen omvandlas solenergi direkt till rörelseenergi.",
+    "E": "Djur hade inte kunnat finnas på jorden innan det fanns organismer med fotosyntes."
+   },
+   "correct": [
+    "A",
+    "C",
+    "E"
+   ]
+  },
+  {
+   "id": "biologi9-k10",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Människokroppens organsystem: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Flera liknande celler som samarbetar bildar en vävnad, och flera vävnader kan bilda ett organ.",
+    "B": "De röda blodkropparna transporterar syre till kroppens celler.",
+    "C": "Gasutbytet mellan luft och blod sker i lungblåsorna.",
+    "D": "Hjärtmuskeln styrs med viljan, precis som skelettmusklerna.",
+    "E": "Näringsämnena från maten tas främst upp i tjocktarmen."
+   },
+   "correct": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": "biologi9-k11",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Näringspyramiden: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Ungefär 90 % av energin går förlorad mellan varje nivå i näringspyramiden.",
+    "B": "Energin går främst förlorad som värme och rörelse.",
+    "C": "Det finns oftast fler toppkonsumenter än växtätare i ett ekosystem.",
+    "D": "Det krävs mycket växter för att försörja ett litet antal rovdjur.",
+    "E": "Toppkonsumenterna får mest energi av alla nivåer i näringspyramiden."
+   },
+   "correct": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": "biologi9-k12",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Miljögifter och bioackumulering: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Stabila miljögifter bryts inte ner, utan lagras i djurens fettvävnad.",
+    "B": "Halten av miljögifter är högst hos producenterna.",
+    "C": "Toppkonsumenter får högst halt, eftersom de äter många byten som redan innehåller gift.",
+    "D": "Miljögifter försvinner som värme mellan nivåerna i näringskedjan, precis som energi.",
+    "E": "Människor som ofta äter rovfisk kan få i sig mer miljögifter än människor som mest äter växter."
+   },
+   "correct": [
+    "A",
+    "C",
+    "E"
+   ]
+  },
+  {
+   "id": "biologi9-13a",
+   "type": "open",
+   "points": 2,
+   "text": "Genetik – albinism (2 p): Albinism innebär att kroppen inte kan tillverka färgpigment, så att hud, hår och ögon blir mycket ljusa. Anlaget för albinism (a) är recessivt, och anlaget för normalt pigment (A) är dominant. Emma och Jonas har båda normalt pigment. De får en son som har albinism. Vilka anlag måste Emma och Jonas ha? Förklara hur du vet det.",
+   "modelAnswer": "1 p: Båda är Aa (bärare). 1 p: Förklaringen: de har normalt pigment, så de har minst ett A. Sonen är aa och har fått ett a från var och en av dem, så båda måste bära på a."
+  },
+  {
+   "id": "biologi9-13b",
+   "type": "open",
+   "points": 2,
+   "text": "Genetik – albinism (2 p): Albinism innebär att kroppen inte kan tillverka färgpigment, så att hud, hår och ögon blir mycket ljusa. Anlaget för albinism (a) är recessivt, och anlaget för normalt pigment (A) är dominant. Emma och Jonas har båda normalt pigment. De får en son som har albinism. Beskriv i text hur ett korsningsschema för deras barn ser ut och hur stor sannolikheten är att deras nästa barn också får albinism.",
+   "modelAnswer": "1 p: Korsningsschema Aa × Aa med utfallen AA, Aa, Aa och aa. 1 p: Sannolikheten för albinism är 1 av 4, alltså 25 %, vid varje graviditet. (Anpassad för appen: originalet ber eleven rita korsningsschemat.)"
+  },
+  {
+   "id": "biologi9-13c",
+   "type": "open",
+   "points": 1,
+   "text": "Genetik – albinism (1 p): Albinism innebär att kroppen inte kan tillverka färgpigment, så att hud, hår och ögon blir mycket ljusa. Anlaget för albinism (a) är recessivt, och anlaget för normalt pigment (A) är dominant. Emma och Jonas har båda normalt pigment. De får en son som har albinism. Emma och Jonas får också en dotter som har normalt pigment. Vilka anlag kan hon ha? Hur stor är sannolikheten för vart och ett av alternativen?",
+   "modelAnswer": "1 p: Dottern kan vara AA eller Aa. Bland barnen utan albinism är sannolikheten 1 av 3 för AA och 2 av 3 för Aa (bärare). Godta även svaret 25 % AA och 50 % Aa, räknat på alla fyra rutorna i korsningsschemat, om eleven förklarar det."
+  },
+  {
+   "id": "biologi9-14",
+   "type": "open",
+   "points": 3,
+   "text": "Evolution – antibiotikaresistens (3 p): När antibiotika används mycket, till exempel när det skrivs ut i onödan eller ges till friska djur, blir allt fler bakterier resistenta. Det betyder att antibiotikan inte längre dödar dem. Förklara med hjälp av evolutionsteorin hur en bakteriepopulation kan bli resistent. Använd begreppen mutation, variation, naturligt urval och arv.",
+   "modelAnswer": "1 p: Det finns variation mellan bakterierna. Genom slumpmässiga mutationer får några få bakterier en egenskap som gör dem motståndskraftiga mot antibiotikan. 1 p: När antibiotika används dör de känsliga bakterierna, medan de resistenta överlever. Det är naturligt urval. 1 p: De resistenta bakterierna förökar sig och för anlaget vidare till sina avkommor (arv). Ju mer antibiotika som används, desto större andel av populationen blir resistent. Svar som säger att bakterierna \"vänjer sig\" eller \"lär sig tåla\" antibiotikan ger inte poäng. Det är samma missförstånd som Lamarcks giraff."
+  },
+  {
+   "id": "biologi9-15a",
+   "type": "open",
+   "points": 2,
+   "text": "Organsystemens samarbete vid muskelarbete (2 p): I labben om muskelarbete mätte tre elever sin puls och hur länge det tog för BTB-lösningen att byta färg när de blåste i den. BTB byter färg från blå till grön/gul när det kommer koldioxid i lösningen. Resultat – i vila: puls 70, 72 och 94 slag/min, tid för färgbyte 16, 11 och 9 s (elev 1, 2, 3). Efter dynamiskt arbete (springa i trappan): puls 128, 180 och 151 slag/min, tid för färgbyte 13, 7 och 8 s. Förklara varför pulsen och mängden koldioxid i utandningsluften ökar vid muskelarbete. Koppla din förklaring till cellandningen.",
+   "modelAnswer": "1 p: Musklerna behöver mer energi vid arbete och får den genom cellandning i muskelcellernas mitokondrier: druvsocker + syre → koldioxid + vatten + energi. Mer cellandning ger större behov av syre och mer koldioxid. 1 p: Hjärtat slår snabbare så att blodet hinner transportera mer syre och druvsocker till musklerna och föra bort mer koldioxid till lungorna, där den andas ut."
+  },
+  {
+   "id": "biologi9-15b",
+   "type": "open",
+   "points": 3,
+   "text": "Organsystemens samarbete vid muskelarbete (3 p): Beskriv hur minst fyra av kroppens organsystem samarbetar när musklerna arbetar. Berätta vad varje organsystem gör. Följ sedan vägen för syre och druvsocker fram till muskelcellerna, och vägen för koldioxiden ut ur kroppen.",
+   "modelAnswer": "1 p: Eleven beskriver minst fyra organsystem med korrekt uppgift, till exempel: Rörelseorganen: skelettmusklerna drar ihop sig och rör skelettet i lederna. Nervsystemet: hjärnan skickar signaler till musklerna och ökar puls och andning, utan att vi behöver tänka på det. Andningsorganen: vi andas snabbare och djupare, så att mer syre tas upp och mer koldioxid vädras ut i lungblåsorna. Blodomloppet: hjärtat pumpar blodet, och de röda blodkropparna transporterar syre till muskelcellerna. Matspjälkningsorganen: bryter ner maten till druvsocker, som är bränslet i cellandningen. Levern lagrar socker. Huden: svettas och vidgar blodkärlen så att kroppen kyls ner, eftersom muskelarbetet ger värme. 1 p: Vägen för syre och druvsocker: syre tas upp i lungblåsorna och druvsocker i tunntarmen, och blodet transporterar båda till muskelcellerna där de används i cellandningen. 1 p: Vägen för koldioxiden: den bildas i muskelcellerna, förs med blodet tillbaka till lungorna och andas ut."
+  },
+  {
+   "id": "biologi9-16a",
+   "type": "open",
+   "points": 1,
+   "text": "Näringspyramid och bioackumulering (1 p): I Östersjön finns en näringskedja: växtplankton → djurplankton → strömming → gråsäl. På 1970-talet hade sälarna så höga halter av miljögiftet PCB att många honor inte kunde få ungar, trots att halten i vattnet var mycket låg. Förklara med hjälp av näringspyramiden varför det finns mycket färre sälar än strömmingar i Östersjön.",
+   "modelAnswer": "1 p: Ungefär 90 % av energin går förlorad mellan varje nivå, främst som värme och rörelse. Högst upp finns så lite energi kvar att den bara räcker till få sälar, och varje säl måste äta många strömmingar."
+  },
+  {
+   "id": "biologi9-16b",
+   "type": "open",
+   "points": 2,
+   "text": "Näringspyramid och bioackumulering (2 p): I Östersjön finns en näringskedja: växtplankton → djurplankton → strömming → gråsäl. På 1970-talet hade sälarna så höga halter av miljögiftet PCB att många honor inte kunde få ungar, trots att halten i vattnet var mycket låg. Förklara varför sälarna hade så mycket högre halt av PCB än vattnet och planktonen.",
+   "modelAnswer": "1 p: PCB är ett stabilt miljögift som inte bryts ner eller utsöndras, utan lagras i fettvävnaden. 1 p: Varje djur äter många byten och samlar på sig allt gift som de innehöll. Halten ökar för varje steg i näringskedjan (anrikning/bioackumulering), så sälen som toppkonsument får högst halt."
+  },
+  {
+   "id": "biologi9-16c",
+   "type": "open",
+   "points": 1,
+   "text": "Näringspyramid och bioackumulering (1 p): Jämför hur energi och miljögifter förflyttas genom näringskedjan. Vad är skillnaden, och varför?",
+   "modelAnswer": "1 p: Energin minskar för varje steg, eftersom den används och försvinner som värme. Miljögiftet försvinner inte utan stannar kvar i kroppen, så det koncentreras i stället. Energin minskar uppåt medan halten gift ökar uppåt."
+  }
+ ],
+ "resonera9": [
+  {
+   "id": "resonera9-1",
+   "type": "open",
+   "points": 3,
+   "text": "Många bönder använder konstgödsel för att deras grödor ska växa bättre, men detta kan få stora konsekvenser för miljön i närliggande sjöar och hav. Förklara hur användningen av konstgödsel på land kan leda till att fiskar och andra djur dör på havets botten. I ditt svar ska du föra ett naturvetenskapligt resonemang i minst tre led (steg) som visar på sambanden mellan mänsklig aktivitet och miljöpåverkan.",
+   "modelAnswer": "Konstgödsel med kväve- och fosforföreningar sprids på åkrar → växter tar inte upp allt, det andra följer med vattnet via regn ut i närliggande vattendrag och hav → mycket näring i havet leder till algblomning → döda alger sjunker till botten och bryts ner av bakterier, vilket förbrukar syret → det konkurrerar ut fiskar som inte får tillräckligt mycket syre och dör."
+  },
+  {
+   "id": "resonera9-2",
+   "type": "open",
+   "points": 3,
+   "text": "Havsörnen är en toppkonsument som under lång tid har varit hotad av miljögifter som PCB och DDT. Trots att halterna av dessa gifter kan vara mycket låga i havsvattnet, kan de bli livsfarliga för havsörnen högst upp i näringskedjan. Förklara varför halten av miljögifter ökar ju högre upp i en näringskedja man kommer, och vilka konsekvenser detta får för en toppkonsument som havsörnen. I ditt svar ska du föra ett naturvetenskapligt resonemang i minst tre led (steg).",
+   "modelAnswer": "Organiska miljögifter som PCB och DDT är opolära och mycket svåra för naturen att bryta ner → lagras i fettväven hos organismer istället för att försvinna som energi eller kissas ut → rovdjur samlar på sig alla gifter från de tusentals bytesdjur den äter under sin livstid → halten gift anrikas till livsfarliga nivåer hos havsörnen → skador på DNA eller att de får svårt att få ungar."
+  },
+  {
+   "id": "resonera9-3",
+   "type": "open",
+   "points": 3,
+   "text": "Människans användning av fossila bränslen, som kol och olja, påverkar inte bara klimatet utan förändrar även kemin i världshaven. Detta beskrivs ofta som ett stort hot mot korallreven. Förklara hur förbränning av fossila bränslen leder till att koraller får svårt att bygga sina skelett. I ditt svar ska du föra ett naturvetenskapligt resonemang i minst tre led (steg) som visar på de kemiska och biologiska sambanden.",
+   "modelAnswer": "Människan förbränner fossila bränslen som frigör stora mängder koldioxid till atmosfären → tas upp av världshaven → koldioxiden reagerar med vatten och bildar kolsyra → sänker havets pH-värde → gör att karbonatjoner reagerar och försvinner → koralldjur får svårt att bygga sina skelett och skal eftersom de saknar de karbonatjoner de behöver → vilket leder till att korallreven skadas."
+  },
+  {
+   "id": "resonera9-4",
+   "type": "open",
+   "points": 3,
+   "text": "Vårt moderna samhälle är helt beroende av metaller för allt från smartphones till elbilar och vindkraftverk. Förklara varför det är bättre för miljön och klimatet att återvinna metaller framför att bryta ny malm. I ditt svar ska du föra ett naturvetenskapligt resonemang i minst tre led (steg) som visar på sambanden mellan resursanvändning och miljöpåverkan.",
+   "modelAnswer": "Människan bryter ny metallmalm ur berggrunden med tunga maskiner → kräver enorma mängder energi och kemikalier → leder till stora utsläpp av koldioxid → påverkar klimatet (+ giftigt läckage från gruvorna → förstör lokala ekosystem + tungmetaller).\n\nÅtervinning av metaller i en cirkulär ekonomi minskar behovet av gruvdrift och skyddar miljön → sparar på jordens ändliga resurser och minskar den enorma energiåtgången och de koldioxidutsläpp som krävs för att bryta och förädla ny malm → förhindrar att farliga tungmetaller läcker ut och sprids i luft och vatten via kemikalier och gruvavfall från gruvindustrin → stoppar gifterna från att ackumuleras och anrikas i näringskedjan, vilket förhindrar att toppkonsumenter får i sig livsfarliga koncentrationer av miljögifter."
+  },
+  {
+   "id": "resonera9-5",
+   "type": "open",
+   "points": 3,
+   "text": "Forskning visar att ungdomar bör motionera cirka en timme varje dag för att må bra. Exempel på aktiviteter kan vara att promenera eller att cykla till skolan. Argumentera kring varför det är viktigt att motionera cirka en timme varje dag. Utgå från dina kunskaper om två av människokroppens organsystem och resonera i två led.",
+   "modelAnswer": "Cirkulationssystemet: vid motion arbetar musklerna hårdare och behöver mer syre → hjärtat slår snabbare och pumpar ut mer blod, och med regelbunden motion blir hjärtmuskeln starkare → ett starkare hjärta pumpar mer blod per hjärtslag, så vilopulsen sjunker och blodtrycket blir lägre, vilket minskar risken för hjärt- och kärlsjukdom på sikt.\n\nSkelett- och muskelsystemet: belastning från rörelse, till exempel att gå eller cykla, påverkar muskler och skelett → musklerna blir starkare och skelettet bygger upp mer benvävnad → det minskar risken för benskörhet och skador senare i livet, och kroppen orkar mer i vardagen.\n\n(Andningssystemet går också bra: kroppen behöver mer syre och måste göra sig av med mer koldioxid → andningen blir djupare och lungorna tränas att ta upp mer syre per andetag → kroppen orkar mer utan att bli andfådd.) Regelbunden belastning varje dag behövs för att anpassningen ska hålla i sig."
+  },
+  {
+   "id": "resonera9-6",
+   "type": "open",
+   "points": 3,
+   "text": "Förklara varför förbränning av olja ökar mängden koldioxid i atmosfären på lång sikt, medan förbränning av flis från skogen inte gör det i samma utsträckning. I ditt svar ska du föra ett naturvetenskapligt resonemang i minst tre led (steg) och använda begreppen snabbt och långsamt kretslopp.",
+   "modelAnswer": "Olja är fossilt kol som legat lagrat i marken i miljontals år (långsamt kretslopp) → vid förbränning släpps detta kol ut som koldioxid och tillför ny koldioxid i atmosfären på kort tid → flis kommer från träd som nyss tagit upp koldioxid genom fotosyntes (snabbt kretslopp, ca 100 år) → vid förbränning släpps ungefär samma kol tillbaka som växterna nyss fixerade → nya träd som växer upp tar upp koldioxiden igen, så nettoökningen blir liten."
+  },
+  {
+   "id": "resonera9-7",
+   "type": "open",
+   "points": 3,
+   "text": "Havsvatten är salt och dricker man det blir man sjuk, men regnvatten är oftast sött. Förklara hur vattnets kretslopp gör att saltvatten blir till sött vatten. I ditt svar ska du föra ett naturvetenskapligt resonemang i minst tre led (steg) och förklara vad som händer med saltet.",
+   "modelAnswer": "Solen värmer havet → vattenmolekylerna avdunstar men salterna och andra lösta ämnen följer inte med → vattenångan stiger, kyls och kondenserar till moln av rent vatten → det regnar eller snöar och sött vatten rinner via marken (där det filtreras) till sjöar och grundvatten → saltet blir kvar i havet."
+  },
+  {
+   "id": "resonera9-8",
+   "type": "open",
+   "points": 3,
+   "text": "Bönder sprutar ibland sina åkrar med bekämpningsmedel mot skadeinsekter. Efter några år fungerar medlet sämre, trots att samma mängd används. Förklara med hjälp av evolutionens principer varför medlet fungerar sämre. I ditt svar ska du föra ett naturvetenskapligt resonemang i minst tre led (steg).",
+   "modelAnswer": "Individerna i insektspopulationen varierar, och några har egenskaper (genetiska förändringar) som gör dem tåligare mot giftet → vid besprutning dör de känsliga, medan de tåliga överlever (naturligt urval) → de överlevande förökar sig och för över egenskapen till avkomman → efter flera generationer består populationen mest av tåliga individer → medlet fungerar sämre."
+  },
+  {
+   "id": "resonera9-9",
+   "type": "open",
+   "points": 3,
+   "text": "För länge sedan hamnade en grupp fåglar på en avlägsen ö, långt från fastlandet. Efter många generationer har fåglarna på ön blivit en egen art som skiljer sig från fastlandsfåglarna. Förklara hur nya arter kan uppstå på detta sätt. I ditt svar ska du föra ett naturvetenskapligt resonemang i minst tre led (steg).",
+   "modelAnswer": "En del av populationen isoleras på ön och kan inte para sig med fastlandsfåglarna → mutationer och variation uppstår slumpmässigt i varje grupp → miljön på ön skiljer sig från fastlandets, så olika egenskaper gynnas och sprids genom naturligt urval → efter många generationer har grupperna blivit så olika att de inte längre kan få fertil avkomma → de har blivit olika arter."
+  }
+ ]
 };
 window.LAX_API_URL = "https://biologi-lgc.vercel.app/api/chat";

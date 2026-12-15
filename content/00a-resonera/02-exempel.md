@@ -20,3 +20,7 @@ Exemplen visar hur samma fråga kan besvaras på olika nivåer. Jämför hur må
 |---|---|---|
 | ”Ett nytt kylskåp drar mindre el, så det behöver produceras mindre el.” | ”Ett nytt kylskåp drar mindre el, så det behöver produceras mindre el. Men att tillverka ett nytt kylskåp kräver mycket naturresurser jämfört med att laga det gamla, och det påverkar också växthuseffekten.” | ”Ett nytt kylskåp drar mindre el, så det behöver produceras mindre el. Det kan i sin tur göra att vi klarar oss på förnybar el och kan stänga till exempel kolkraftverk. Men tillverkningen av ett nytt kylskåp kräver mycket naturresurser jämfört med att laga det gamla, vilket också påverkar växthuseffekten.” |
 | Ett led i ett av perspektiven. | Ett led i vardera perspektivet. | Två led i det ena perspektivet och ett led i det andra. |
+
+## Träna med AI-läxförhör
+
+<!--LAX resonera9-->
