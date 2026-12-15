@@ -8,6 +8,7 @@ SRC = os.path.join(ROOT, 'content')
 OUT = os.path.join(ROOT, 'docs')
 
 SECTIONS = {
+    '0-planering': ('Planering', '#e0b43a'),
     '00-oversikt':   ('Översikt', '#c9a227'),
     '01-periodiska': ('1) Periodiska systemet och kemisk bindning', '#2b7bb9'),
     '02-reaktioner': ('2) Kemiska reaktioner', '#7b3fb5'),
@@ -124,6 +125,10 @@ def build():
     shutil.copytree(os.path.join(ROOT, 'img'), os.path.join(OUT, 'img'))
     shutil.copy(os.path.join(ROOT, 'style.css'), os.path.join(OUT, 'style.css'))
     shutil.copytree(os.path.join(ROOT, 'assets'), os.path.join(OUT, 'assets'))
+    shutil.copytree(os.path.join(ROOT, 'data'), os.path.join(OUT, 'data'))
+    import json as _json
+    _json.dump([{'dir': s['dir'], 'file': p['file'], 'title': p['title']} for s in secs for p in s['pages']],
+               open(os.path.join(OUT, 'data', 'pages.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     open(os.path.join(OUT, '.nojekyll'), 'w').close()
     for s in secs:
         os.makedirs(os.path.join(OUT, s['dir']))
@@ -152,7 +157,10 @@ def build():
         cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{html.escape(s["name"])}</a></h2><ul>{lis}</ul></section>'
     intro = ('<p class="lead">Här finns kemiavsnitten från klassens digitala anteckningsbok i OneNote, samlade som en webbplats. '
              'Välj ett avsnitt nedan eller i menyn.</p>'
-             '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>')
+             '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
+             '<div class="week-box"><div class="veckoplanering" data-prefix="" data-mode="week">Laddar veckans planering …</div>'
+             '<a href="0-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+             '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(
         page(SITE, intro + f'<div class="cards">{cards}</div>', nav(secs, prefix=''), prefix='').replace('<h1>', '<h1 class="hero">'))
     total = sum(len(s['pages']) for s in secs)

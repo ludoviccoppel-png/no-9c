@@ -145,3 +145,18 @@ details img.facit { max-width: min(100%, 560px); margin: .8rem auto .3rem; backg
 .lx-btn.lx-sq { width: 2rem; padding: .25rem 0; background: #fff; color: var(--ink); border-color: #c9d3de; }
 .lx-small { font-size: .85rem; color: var(--muted); max-width: 26rem; }
 .lx-intro { background: #f4f8fc; border: 1px solid #d6e3f0; border-radius: 10px; padding: .7rem 1rem; }
+
+/* ── Veckoplanering ── */
+.veckoplanering { overflow-x: auto; }
+table.vp { display: table; font-size: .9rem; min-width: 640px; }
+table.vp td { vertical-align: top; }
+table.vp tr.vp-head td { font-weight: 700; background: #f1f4f7 !important; }
+table.vp td:first-child { font-weight: 700; text-align: center; width: 3rem; }
+table.vp tr.vp-now td, table.vp tr.vp-next td { outline: 3px solid #e0b43a; outline-offset: -3px; }
+table.vp tr.vp-now td:first-child::after { content: " ← nu"; color: #b8860b; font-size: .8rem; display: block; }
+table.vp .red { color: #c0392b; }
+table.vp a.site { font-weight: 600; }
+.onenote-only { border-bottom: 1px dashed #8a97a8; cursor: help; }
+.vp-title { font-weight: 700; margin: .3rem 0 .4rem; }
+.vp-upd { font-size: .8rem; color: var(--muted); margin-top: .4rem; }
+.week-box { border: 1px solid var(--line); border-left: 6px solid #e0b43a; border-radius: 10px; padding: .6rem 1rem; margin: 1rem 0; background: #fffdf6; }
