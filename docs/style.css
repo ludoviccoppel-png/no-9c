@@ -110,3 +110,38 @@ footer { text-align: center; color: var(--muted); font-size: .82rem; padding: 1r
   details:not(.sec) { display: block; }
 }
 details img.facit { max-width: min(100%, 560px); margin: .8rem auto .3rem; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 4px; }
+
+/* ── Interaktivt läxförhör ── */
+.lax { margin-top: 1rem; }
+.lx-head { position: sticky; top: 52px; z-index: 5; display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; justify-content: space-between; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: .55rem .9rem; box-shadow: 0 2px 6px rgba(0,0,0,.05); }
+.lx-score strong { font-size: 1.25rem; color: var(--c, var(--accent)); }
+.lx-sec { margin: 1.6rem 0 .6rem; font-size: 1.1rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.lx-card { border: 1px solid var(--line); border-left: 5px solid var(--c, var(--accent)); border-radius: 10px; padding: .8rem 1rem; margin: .7rem 0; background: #fff; }
+.lx-card.lx-done { background: #fbfcfd; }
+.lx-top { display: flex; gap: .6rem; align-items: center; font-size: .85rem; }
+.lx-num { background: var(--c, var(--accent)); color: #fff; border-radius: 50%; width: 1.6rem; height: 1.6rem; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+.lx-type { color: var(--muted); }
+.lx-pts { margin-left: auto; font-weight: 700; padding: .1rem .5rem; border-radius: 999px; }
+.lx-pts.good, .lx-btn.good { background: #e6f5ec; color: #1f7a45; }
+.lx-pts.mid, .lx-btn.mid { background: #fff4dc; color: #8a6100; }
+.lx-pts.bad, .lx-btn.bad { background: #fdecea; color: #a5281b; }
+.lx-q { font-weight: 600; margin: .5rem 0; }
+.lx-ta { width: 100%; font: inherit; font-size: .98rem; padding: .55rem .7rem; border: 1px solid #c9d3de; border-radius: 8px; resize: vertical; }
+.lx-row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .6rem; }
+.lx-ask { color: var(--muted); font-size: .92rem; margin-right: .3rem; }
+.lx-btn { font: inherit; font-size: .92rem; font-weight: 600; border: 1px solid transparent; border-radius: 8px; padding: .4rem .9rem; cursor: pointer; background: var(--c, var(--accent)); color: #fff; }
+.lx-btn.lx-ghost { background: #fff; color: var(--ink); border-color: #c9d3de; }
+.lx-btn.good, .lx-btn.mid, .lx-btn.bad { border-color: currentColor; }
+.lx-btn:disabled { opacity: .45; cursor: default; }
+.lx-facit { margin-top: .6rem; padding: .6rem .8rem; background: #eef6ee; border: 1px solid #cfe3cf; border-radius: 8px; font-size: .96rem; }
+.lx-shells, .lx-molwrap { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+.lx-svg { width: 280px; max-width: 100%; height: auto; touch-action: none; }
+.lx-mol { width: 400px; }
+.lx-ctrls { display: flex; flex-direction: column; gap: .4rem; }
+.lx-srow { display: flex; gap: .5rem; align-items: center; }
+.lx-srow > span:first-child { width: 5.5rem; }
+.lx-srow strong { width: 1.5rem; text-align: center; }
+.lx-srow .good { color: #1f7a45; font-weight: 700; } .lx-srow .bad { color: #a5281b; font-weight: 700; }
+.lx-btn.lx-sq { width: 2rem; padding: .25rem 0; background: #fff; color: var(--ink); border-color: #c9d3de; }
+.lx-small { font-size: .85rem; color: var(--muted); max-width: 26rem; }
+.lx-intro { background: #f4f8fc; border: 1px solid #d6e3f0; border-radius: 10px; padding: .7rem 1rem; }

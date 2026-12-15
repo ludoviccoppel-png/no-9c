@@ -113,6 +113,7 @@ def build():
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, 'img'), os.path.join(OUT, 'img'))
     shutil.copy(os.path.join(ROOT, 'style.css'), os.path.join(OUT, 'style.css'))
+    shutil.copytree(os.path.join(ROOT, 'assets'), os.path.join(OUT, 'assets'))
     open(os.path.join(OUT, '.nojekyll'), 'w').close()
     for s in secs:
         os.makedirs(os.path.join(OUT, s['dir']))

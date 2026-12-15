@@ -40,3 +40,13 @@ Försök svara själv först. Klicka på en fråga för att se svaret.
 <details><summary>Hur fungerar metallbindning?</summary>Atomerna ligger inbäddade i ett gemensamt moln av fria elektroner som håller ihop hela metallbiten.<img class="facit" src="../img/metallbindning.svg" alt="Metallbindning"></details>
 <details><summary>En järnatom kan lämna bort tre elektroner. Hur skriver man den järnjon som bildas?</summary>Fe<sup>3+</sup></details>
 <details><summary>Vilka ämnen bildar lättast positiva joner och vilka bildar lättast negativa joner?</summary>Metaller bildar lättast positiva joner, och icke-metaller bildar lättast negativa joner.<img class="facit" src="../img/tabell2.svg" alt="Periodiska systemet"></details>
+
+## Interaktivt läxförhör – öva och få poäng
+
+<div class="lx-intro" markdown="1">
+Samma läxförhör som på <a href="https://biologi-lgc.vercel.app/" target="_blank" rel="noopener">biologi-lgc</a>, nu här. Skriv ditt svar, klicka på **Visa facit** och bedöm själv om du hade rätt. I uppgifterna *Fyll skalen* och *Bygg molekyl* kontrollerar sidan själv. Dina svar sparas i webbläsaren tills du börjar om.
+</div>
+
+<div class="lax" data-quiz="LAX_PERIODISKA" data-key="periodiska9"></div>
+<script src="../assets/lax-periodiska-data.js"></script>
+<script src="../assets/lax.js"></script>
