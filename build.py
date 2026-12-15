@@ -61,7 +61,17 @@ def fix_lists(text):
     return '\n'.join(out)
 
 
+import hashlib
+def _asset_v():
+    h=hashlib.md5()
+    d=os.path.join(ROOT,'assets')
+    for f in sorted(os.listdir(d)): h.update(open(os.path.join(d,f),'rb').read())
+    return h.hexdigest()[:8]
+ASSET_V=_asset_v()
+
+
 def md(text):
+    text = re.sub(r'(\.\./assets/[\w.-]+\.(?:js|css))', r'\1?v='+ASSET_V, text)
     text = fix_lists(text)
     text = re.sub(r'<details>', '<details markdown="1">', text)
     text = text.replace('](img/', '](../img/')
