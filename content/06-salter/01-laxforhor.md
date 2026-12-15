@@ -42,3 +42,31 @@ Försök svara själv först. Klicka på en fråga för att se svaret.
 <details><summary>I en syremolekyl (O<sub>2</sub>) hålls atomerna ihop av en dubbelbindning. Vad betyder det och varför är atomerna ”nöjda”? Rita elektronkonfigurationen för O<sub>2</sub>.</summary>Varje syreatom har 6 valenselektroner. Atomerna delar två elektronpar, alltså fyra elektroner, med varandra. Då har båda 8 elektroner i valensskalet (ädelgasstruktur) och är ”nöjda”. Ritning: två syreatomer med 2 + 6 elektroner, där fyra elektroner ligger i överlappet mellan atomerna.<img class="facit" src="../img/o2.svg" alt="Syremolekyl med dubbelbindning"></details>
 <details><summary>Hur fungerar metallbindning?</summary>Metallatomerna släpper sina valenselektroner, som bildar ett gemensamt moln av fria elektroner. De positiva metalljonerna hålls ihop av elektronmolnet. De fria elektronerna gör att metaller leder ström och värme.<img class="facit" src="../img/metallbindning.svg" alt="Metallbindning"></details>
 <details><summary>Ju längre ned i gruppen alkalimetaller man kommer, desto häftigare reagerar ämnet. Förklara varför.</summary>Längre ned har atomerna fler elektronskal. Den enda valenselektronen ligger då längre från kärnan och hålls inte lika hårt. Därför lämnar atomen lättare ifrån sig elektronen och reagerar häftigare.<img class="facit" src="../img/alkali_storlek.svg" alt="Li, Na och K"></details>
+
+## Interaktivt läxförhör med AI-bedömning
+
+<link rel="stylesheet" href="../assets/bio-lax.css">
+<div class="bio-lax">
+<aside id="lax-pt" class="pt-box" hidden aria-label="Periodiska systemet"></aside>
+<div class="section-header"><div class="section-label-tag">Läxförhör</div><div class="section-desc">Klicka på kortet för att starta. Svara, få ditt svar bedömt, be om tips och ställ följdfrågor.</div></div>
+<div class="lax-grid">
+<div class="lax-card" data-topic="salter9" data-ordered="true"><div class="lax-icon">🧂</div><div class="lax-name">Salter och kemisk bindning åk 9</div><div class="lax-status">Kommer snart</div></div>
+</div>
+<div id="lax-panel" style="display:none;margin-top:20px">
+<div class="scorebar">
+<div class="score-info"><span>Fråga <strong id="lax-q-num">0</strong></span><span>Rätt: <strong id="lax-score">0</strong><span class="muted"> / </span><strong id="lax-max">0</strong></span></div>
+<div class="pips" id="lax-pips"></div>
+<button class="btn-ghost" id="lax-pt-btn" hidden onclick="Lax.togglePT()">🧪 Periodiska systemet</button>
+<button class="btn-ghost" onclick="closeLax()">✕ Stäng</button>
+</div>
+<div class="q-card" id="lax-q-card">
+<div class="q-meta"><span class="q-type-tag" id="lax-type-tag"></span><span class="q-area-tag" id="lax-area-tag"></span></div>
+<div class="q-text" id="lax-q-text"></div>
+<div id="lax-q-body"></div>
+<div class="feedback-box" id="lax-feedback" style="display:none"></div>
+<div class="q-actions" id="lax-actions"></div>
+</div>
+</div>
+</div>
+<script src="../assets/bio-lax-data.js"></script>
+<script src="../assets/bio-lax.js"></script>
