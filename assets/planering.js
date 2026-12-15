@@ -29,6 +29,22 @@
     cands.forEach(p => { const pw = words(p.title); let c = 0; w.forEach(x => pw.has(x) && c++); const s = c / Math.max(w.size, pw.size); if (s > bs) { bs = s; best = p; } });
     return bs >= 0.5 ? best : null;
   }
+  const BOOK7B = { "Mekanik": "f1-mekanik", "ÖVERSIKT": "f0-oversikt", "OVERSIKT": "f0-oversikt" };
+  function resolve7b(href, pages, prefix) {
+    if (!href.startsWith("onenote:")) return null;
+    const m = href.match(/^onenote:[^#]*?([^\\/#]+)\.one#([^&]+)/);
+    if (!m) return { none: true };
+    const section = decodeURIComponent(m[1].replace(/%(?![0-9A-F]{2})/gi, "%25"));
+    const ALIAS = { "En första uppgift (svår)": "Hotet mot pollinerarna", "Planering av systematiska undersökningar": "Planera en systematisk undersökning", "Uppgifter HT26": "Uppgifter – planera" };
+    let page = decodeURIComponent(m[2]); page = ALIAS[page] || page;
+    let dir = null;
+    if (/\\_RESONERA\\/.test(href)) dir = "f0a-resonera";
+    else if (/\\_UNDERSOKA\\(Planera|Systematisk)/.test(href)) dir = "f0b-planera";
+    else if (/\\FYSIK\\/.test(href)) dir = BOOK7B[section];
+    if (!dir) return { none: true, page };
+    const p = findPage(pages, dir, page);
+    return { url: prefix + dir + "/" + (p ? p.file : "index.html") };
+  }
   function resolve(href, pages, prefix) {
     if (!href.startsWith("onenote:")) return null;
     const m = href.match(/^onenote:[^#]*?([^\\/#]+)\.one#([^&]+)/);
@@ -55,7 +71,7 @@
     const onlyWeek = el.dataset.mode === "week";
     try {
       const [tblHtml, pages] = await Promise.all([
-        fetch(prefix + "data/veckoplanering.html?t=" + Date.now()).then(r => r.text()),
+        fetch(prefix + (el.dataset.src || "data/veckoplanering.html") + "?t=" + Date.now()).then(r => r.text()),
         fetch(prefix + "data/pages.json?t=" + Date.now()).then(r => r.json())
       ]);
       const doc = new DOMParser().parseFromString(tblHtml, "text/html");
@@ -63,7 +79,7 @@
       const upd = (tblHtml.match(/<!--\s*uppdaterad:\s*([^>]*?)\s*-->/) || [])[1];
       tbl.className = "vp";
       tbl.querySelectorAll("a").forEach(a => {
-        const r = resolve(a.getAttribute("href") || "", pages, prefix);
+        const r = (el.dataset.book === "7b" ? resolve7b : resolve)(a.getAttribute("href") || "", pages, prefix);
         if (!r) { a.target = "_blank"; a.rel = "noopener"; return; }
         if (r.url) { a.href = r.url; a.classList.add("site"); return; }
         const s = document.createElement("span"); s.className = "onenote-only"; s.title = "Finns i OneNote-anteckningsboken"; s.innerHTML = a.innerHTML; a.replaceWith(s);

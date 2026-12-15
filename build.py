@@ -25,7 +25,10 @@ SECTIONS = {
     'b2-evolution':  ('Evolution', '#2f8f5b', 'bio'),
     'b3-ekologi':    ('Ekologi', '#5b9a2a', 'bio'),
     'b4-manniskokroppen': ('Människokroppen', '#c2455a', 'bio'),
+    'f00-planering': ('Planering', '#e0b43a', 'fys'),
     'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
+    'f0a-resonera':  ('RESONERA', '#b0428f', 'fys'),
+    'f0b-planera':   ('PLANERA', '#c99a12', 'fys'),
     'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
 }
 SUBJ = {'kemi': ('KA 9C Kemi', 'KA 9C – Kemi', 'index.html'),
@@ -184,9 +187,10 @@ def build():
     secs = collect()
     # docs/data/veckoplanering.html uppdateras dagligen direkt på GitHub (från OneNote) – behåll den
     keep = {}
-    vp = os.path.join(OUT, 'data', 'veckoplanering.html')
-    if os.path.exists(vp):
-        keep['veckoplanering.html'] = open(vp, encoding='utf-8').read()
+    for fn in ('veckoplanering.html', 'veckoplanering-7b.html'):
+        vp = os.path.join(OUT, 'data', fn)
+        if os.path.exists(vp):
+            keep[fn] = open(vp, encoding='utf-8').read()
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
@@ -232,7 +236,10 @@ def build():
         if subj == 'fys':
             intro = ('<p class="lead">Här finns fysikavsnitten från KA 7B:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster.</p>'
-                     '<p class="note">Filmerna från Begreppa kräver inloggning via skolan.</p>')
+                     '<p class="note">Filmerna från Begreppa kräver inloggning via skolan.</p>'
+                     '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-7b.html" data-book="7b">Laddar veckans planering …</div>'
+                     '<a href="f00-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                     '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         else:
             intro = (f'<p class="lead">Här finns {amne} från klassens digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne uppe till vänster. '
