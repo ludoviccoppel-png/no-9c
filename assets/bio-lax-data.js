@@ -1,4 +1,6 @@
-window.LAX_PERIODISKA = [
+// Läxförhörsfrågor (från biologi-lgc.vercel.app, src/lax-data.js)
+const LAX_DATA = {
+  periodiska9: [
  {
   "id": "periodiska9-1a",
   "type": "open",
@@ -45,7 +47,7 @@ window.LAX_PERIODISKA = [
   "id": "periodiska9-1h",
   "type": "open",
   "text": "Vad menas med isotoper? Hur betecknar man olika isotoper av helium?",
-  "modelAnswer": "Isotoper är varianter av ett grundämne med samma antal protoner men olika antal neutroner. Olika heliumisotoper betecknas genom att skriva masstalet (t.ex. 3 eller 4) snett ovanför He, alltså ³He och ⁴He."
+  "modelAnswer": "Isotoper är varianter av ett grundämne med samma antal protoner men olika antal neutroner. Olika heliumisotoper betecknas genom att skriva masstalet (t.ex. 3 eller 4) snett ovanför He, alltså 3He och 4He."
  },
  {
   "id": "periodiska9-1i",
@@ -132,7 +134,7 @@ window.LAX_PERIODISKA = [
   "id": "periodiska9-3g",
   "type": "open",
   "text": "Förklara med en kemisk reaktionsformel hur litium reagerar med vatten. Vilka ämnen bildas?",
-  "modelAnswer": "Reaktionen behöver inte vara balanserad, så man kan bortse från tvåorna framför de kemiska beteckningarna: Li + H₂O → Li⁺ + OH⁻ + H₂. Balanserad: 2Li + 2H₂O → 2Li⁺ + 2OH⁻ + H₂. Det bildas litiumjoner (Li⁺), hydroxidjoner (OH⁻) och vätgas (H₂). Med ord: litium + vatten → litiumjoner + hydroxidjoner + vätgas."
+  "modelAnswer": "Reaktionen behöver inte vara balanserad, så man kan bortse från tvåorna framför de kemiska beteckningarna: Li + H2O -> Li+ + OH- + H2. Balanserad: 2Li + 2H2O -> 2Li+ + 2OH- + H2. Det bildas litiumjoner (Li+), hydroxidjoner (OH-) och vätgas (H2). Med ord: litium + vatten -> litiumjoner + hydroxidjoner + vätgas."
  },
  {
   "id": "periodiska9-4a",
@@ -264,7 +266,7 @@ window.LAX_PERIODISKA = [
  {
   "id": "periodiska9-4c",
   "type": "open",
-  "text": "I en syremolekyl (O₂) hålls syreatomerna ihop av en dubbelbindning. Förklara vad det betyder och varför atomerna är ”nöjda” då.",
+  "text": "I en syremolekyl (O2) hålls syreatomerna ihop av en dubbelbindning. Förklara vad det betyder och varför atomerna är ”nöjda” då.",
   "modelAnswer": "Det betyder att atomerna delar på två elektronpar. De blir nöjda för att de då får fulla yttersta skal."
  },
  {
@@ -277,7 +279,7 @@ window.LAX_PERIODISKA = [
   "id": "periodiska9-4e",
   "type": "open",
   "text": "Beskriv metanmolekylen med hjälp av molekylbindningar.",
-  "modelAnswer": "Metan (CH₄) består av en kolatom och fyra väteatomer. Kolatomen delar ett elektronpar med varje väteatom, alltså fyra enkelbindningar. Då får kol 8 elektroner i sitt yttersta skal och varje väte 2, så alla atomerna får fulla skal."
+  "modelAnswer": "Metan (CH4) består av en kolatom och fyra väteatomer. Kolatomen delar ett elektronpar med varje väteatom, alltså fyra enkelbindningar. Då får kol 8 elektroner i sitt yttersta skal och varje väte 2, så alla atomerna får fulla skal."
  },
  {
   "id": "periodiska9-4f",
@@ -290,7 +292,7 @@ window.LAX_PERIODISKA = [
   "type": "open",
   "points": 1,
   "text": "En järnatom kan lämna bort tre elektroner. Hur skriver man med kemiskt tecken den järnjon som bildas?",
-  "modelAnswer": "Fe³⁺ (Fe med 3+ som upphöjd text)."
+  "modelAnswer": "Fe3+ (Fe med 3+ som upphöjd text)."
  },
  {
   "id": "periodiska9-4h",
@@ -298,4 +300,6 @@ window.LAX_PERIODISKA = [
   "text": "Vilka ämnen bildar lättast positiva joner och vilka ämnen bildar lättast negativa joner?",
   "modelAnswer": "Metaller bildar lättast positiva joner, medan icke-metaller lättast bildar negativa joner."
  }
-];
+]
+};
+window.LAX_API_URL = "https://biologi-lgc.vercel.app/api/chat";

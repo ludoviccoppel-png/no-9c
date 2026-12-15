@@ -1,0 +1,631 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Lora:ital,wght@0,600;1,400&display=swap');
+/* Läxförhör – stil portad från biologi-lgc.vercel.app (src/style.css), avgränsad till .bio-lax */
+.bio-lax {
+  --bg:       #0b0f1a;
+  --surface:  #131929;
+  --surface2: #1a2235;
+  --border:   #263050;
+  --text:     #dde4f0;
+  --muted:    #5a6a8a;
+  --accent:   #e8845a;   /* warm coral — body/anatomy feel */
+  --green:    #5ecfa0;
+  --red:      #e85a5a;
+  --blue:     #5ab0e8;
+  --radius:   10px;
+  --mono:     'DM Mono', monospace;
+  --serif:    'Lora', Georgia, serif;
+  font-family: var(--mono); background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.6; border-radius: 14px; padding: 22px; margin: 1.2rem 0;
+}
+.bio-lax * { box-sizing: border-box; }
+.bio-lax p, .bio-lax h2, .bio-lax h3 { margin: 0; }
+body .pt-box, body .pt-zoom { --text:#dde4f0; --muted:#5a6a8a; font-family: 'DM Mono', monospace; color: #dde4f0; }
+/* ── Score bar ───────────────────────────────────────── */
+.bio-lax .scorebar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.bio-lax .score-info { display: flex; gap: 18px; font-size: 12px; color: var(--muted); }
+.bio-lax .score-info strong { color: var(--text); }
+.bio-lax .muted { color: var(--muted); }
+
+.bio-lax .pips {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.bio-lax .pip {
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--border);
+  border: 0; padding: 0;
+  cursor: pointer;
+}
+.bio-lax .pip:hover { transform: scale(1.25); }
+.bio-lax .pip.active { outline: 2px solid var(--text); outline-offset: 2px; }
+.bio-lax .pip.skip { background: var(--muted); }
+.bio-lax .pip.hit { background: var(--green); }
+.bio-lax .pip.part { background: var(--accent); }
+.bio-lax .pip.miss { background: var(--red); }
+
+.bio-lax .btn-ghost {
+  font-family: var(--mono);
+  font-size: 11px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  margin-left: auto;
+  transition: all .15s;
+}
+.bio-lax .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ── Question card ───────────────────────────────────── */
+.bio-lax .q-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+
+.bio-lax .q-meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.bio-lax .q-type-tag, .bio-lax .q-source, .bio-lax .q-area-tag {
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 99px;
+}
+
+.bio-lax .q-type-tag {
+  background: rgba(232,132,90,.12);
+  color: var(--accent);
+  border: 1px solid rgba(232,132,90,.3);
+}
+
+.bio-lax .q-source {
+  background: var(--surface2);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+.bio-lax .q-area-tag {
+  background: rgba(94,207,160,.1);
+  color: var(--green);
+  border: 1px solid rgba(94,207,160,.25);
+}
+
+.bio-lax .q-image-wrap {
+  margin-bottom: 18px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.bio-lax .q-image-wrap img {
+  width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  background: #fff;
+  display: block;
+}
+
+.bio-lax .q-text {
+  white-space: pre-line;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 22px;
+  color: var(--text);
+}
+
+/* ── MC options ──────────────────────────────────────── */
+.bio-lax .opts-list { display: grid; gap: 9px; margin-bottom: 16px; }
+
+.bio-lax .opt-btn {
+  width: 100%;
+  text-align: left;
+  font-family: var(--mono);
+  font-size: 13px;
+  padding: 13px 16px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  line-height: 1.5;
+  transition: all .15s;
+}
+
+.bio-lax .opt-btn:hover:not(:disabled) {
+  border-color: var(--blue);
+  background: rgba(90,176,232,.07);
+}
+
+/* Ikryssat påstående i kryssfråga (ligger före .correct/.wrong så de vinner efter rättning) */
+.bio-lax .opt-btn.selected {
+  border-color: var(--blue);
+  background: rgba(90,176,232,.12);
+}
+
+.bio-lax .opt-btn .opt-box { font-size: 15px; }
+
+.bio-lax .opt-btn .opt-note {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
+  opacity: .9;
+}
+
+.bio-lax .opt-btn.correct {
+  border-color: var(--green);
+  background: rgba(94,207,160,.1);
+  color: var(--green);
+}
+
+.bio-lax .opt-btn.wrong {
+  border-color: var(--red);
+  background: rgba(232,90,90,.08);
+  color: var(--red);
+}
+
+.bio-lax .opt-btn:disabled { cursor: default; }
+
+/* ── Match question ──────────────────────────────────── */
+.bio-lax .match-grid { display: grid; gap: 10px; margin-bottom: 18px; }
+
+.bio-lax .match-row {
+  display: grid;
+  grid-template-columns: 1fr 24px 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.bio-lax .match-left {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 14px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.bio-lax .match-arrow { color: var(--muted); text-align: center; font-size: 15px; }
+
+.bio-lax .match-select {
+  font-family: var(--mono);
+  font-size: 12px;
+  padding: 10px 12px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  width: 100%;
+  appearance: none;
+}
+
+.bio-lax .match-select:focus { outline: none; border-color: var(--blue); }
+.bio-lax .match-select.correct { border-color: var(--green); background: rgba(94,207,160,.1); color: var(--green); }
+.bio-lax .match-select.wrong { border-color: var(--red);   background: rgba(232,90,90,.08); color: var(--red); }
+.bio-lax .match-select:disabled { cursor: default; }
+
+@media (max-width: 500px) {
+  .bio-lax .match-row { grid-template-columns: 1fr; }
+  .bio-lax .match-arrow { display: none; }
+}
+
+/* ── Open question ───────────────────────────────────── */
+.bio-lax .open-textarea {
+  width: 100%;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 13px;
+  padding: 13px 16px;
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+  outline: none;
+}
+
+.bio-lax .open-textarea:focus { border-color: var(--blue); }
+
+/* ── Explanation ─────────────────────────────────────── */
+.bio-lax .expl-box {
+  font-size: 12px;
+  color: #8aa0c8;
+  line-height: 1.6;
+  padding: 12px 16px;
+  background: rgba(90,176,232,.06);
+  border-left: 3px solid var(--blue);
+  border-radius: 0 6px 6px 0;
+  margin-top: 12px;
+}
+
+/* ── Hint ────────────────────────────────────────────── */
+.bio-lax .hint-box {
+  padding: 14px 18px;
+  background: rgba(90,176,232,.07);
+  border: 1px solid rgba(90,176,232,.2);
+  border-radius: 8px;
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--blue);
+}
+
+.bio-lax .hint-label {
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  opacity: .7;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* ── Feedback ────────────────────────────────────────── */
+.bio-lax .feedback-box {
+  padding: 16px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.65;
+  margin-top: 14px;
+}
+
+.bio-lax .feedback-box.good { background: rgba(94,207,160,.1);  border: 1px solid rgba(94,207,160,.3);  color: var(--green); }
+.bio-lax .feedback-box.part { background: rgba(232,132,90,.1);  border: 1px solid rgba(232,132,90,.3);  color: var(--accent); }
+.bio-lax .feedback-box.poor { background: rgba(232,90,90,.09);  border: 1px solid rgba(232,90,90,.3);   color: var(--red); }
+.bio-lax .feedback-box.skip { background: var(--surface2);       border: 1px solid var(--border);        color: var(--muted); }
+
+.bio-lax .grade-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.bio-lax .grade-stars { font-size: 20px; letter-spacing: 2px; }
+
+.bio-lax .criteria-box {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: rgba(255,255,255,.04);
+  border-radius: 6px;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.bio-lax .criteria-box strong { color: var(--text); }
+
+/* ── Chat ────────────────────────────────────────────── */
+.bio-lax .chat-section {
+  margin-top: 20px;
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+}
+
+.bio-lax .chat-label {
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.bio-lax .chat-log {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.bio-lax .chat-msg {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 88%;
+}
+
+.bio-lax .chat-msg.student {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  align-self: flex-end;
+}
+
+.bio-lax .chat-msg.teacher {
+  background: rgba(90,176,232,.08);
+  border: 1px solid rgba(90,176,232,.2);
+  color: #93c5fd;
+  align-self: flex-start;
+}
+
+.bio-lax .chat-row { display: flex; gap: 8px; align-items: flex-end; }
+
+.bio-lax .chat-row textarea {
+  flex: 1;
+  font-family: var(--mono);
+  font-size: 13px;
+  padding: 10px 14px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  resize: none;
+  outline: none;
+}
+
+.bio-lax .chat-row textarea:focus { border-color: var(--blue); }
+
+.bio-lax .btn-send {
+  font-family: var(--mono);
+  font-size: 12px;
+  padding: 10px 16px;
+  background: var(--blue);
+  border: none;
+  border-radius: 8px;
+  color: #0b0f1a;
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.bio-lax .btn-send:disabled { opacity: .5; cursor: not-allowed; }
+
+/* ── Actions row ─────────────────────────────────────── */
+.bio-lax .q-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.bio-lax .btn-primary {
+  font-family: var(--mono);
+  font-size: 12px;
+  padding: 10px 20px;
+  background: var(--accent);
+  border: none;
+  border-radius: 8px;
+  color: #0b0f1a;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background .15s;
+}
+
+.bio-lax .btn-primary:hover { background: #f0a080; }
+.bio-lax .btn-primary:disabled { opacity: .45; cursor: not-allowed; }
+
+.bio-lax .btn-secondary {
+  font-family: var(--mono);
+  font-size: 12px;
+  padding: 10px 16px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all .15s;
+}
+
+.bio-lax .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+
+.bio-lax .btn-skip {
+  font-family: var(--mono);
+  font-size: 12px;
+  padding: 10px 14px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--muted);
+  cursor: pointer;
+  margin-left: auto;
+  transition: all .15s;
+}
+
+.bio-lax .btn-skip:hover { color: var(--text); border-color: var(--muted); }
+
+/* ── Start screen ────────────────────────────────────── */
+.bio-lax .start-screen {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.bio-lax .start-hint {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.bio-lax .btn-start {
+  font-family: var(--mono);
+  font-size: 14px;
+  padding: 14px 36px;
+  background: var(--accent);
+  border: none;
+  border-radius: var(--radius);
+  color: #0b0f1a;
+  cursor: pointer;
+  font-weight: 500;
+  letter-spacing: .04em;
+  transition: background .15s;
+}
+
+.bio-lax .btn-start:hover { background: #f0a080; }
+
+/* ── Loading ─────────────────────────────────────────── */
+.bio-lax .loading-overlay {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 40px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.bio-lax .spinner {
+  width: 18px; height: 18px;
+  border: 2px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin .8s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Responsive ──────────────────────────────────────── */
+.bio-lax @media (max-width: 600px) {
+  .q-card { padding: 20px 16px; }
+  .bio-lax .q-actions { flex-direction: column; }
+  .bio-lax .btn-skip { margin-left: 0; }
+}
+
+/* ── Läxförhör grid ──────────────────────────────────── */
+.bio-lax .lax-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.bio-lax .lax-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: all .18s;
+  position: relative;
+}
+
+.bio-lax .lax-card:hover {
+  border-color: var(--accent);
+  background: var(--surface2);
+  transform: translateY(-2px);
+}
+
+.bio-lax .lax-card.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+  background: var(--surface2);
+}
+
+.bio-lax .lax-card.ready {
+  cursor: pointer;
+}
+
+.bio-lax .lax-card.ready .lax-status {
+  color: var(--green);
+  background: rgba(94,207,160,.1);
+  border-color: rgba(94,207,160,.3);
+}
+
+.bio-lax .lax-icon { font-size: 28px; margin-bottom: 10px; }
+
+.bio-lax .lax-name {
+  font-family: var(--serif);
+  font-size: .95rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.bio-lax .lax-status {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 99px;
+  color: var(--muted);
+  background: var(--surface2);
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 500px) {
+  .bio-lax .lax-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ── Fyll skalen ─────────────────────────────────────── */
+.bio-lax .shells-wrap { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+.bio-lax .shells-svg { width: 280px; max-width: 100%; height: auto; flex: 0 0 auto; }
+.bio-lax .shells-ctrls { flex: 1 1 200px; }
+.bio-lax .shells-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 13px; }
+.bio-lax .shells-row > span:first-child { width: 78px; color: var(--muted); }
+.bio-lax .shells-row strong { min-width: 20px; text-align: center; font-size: 16px; }
+.bio-lax .shells-btn { width: 36px; padding: 6px 0 !important; }
+.bio-lax .shells-mark { font-size: 12px; color: var(--muted); }
+.bio-lax .shells-total { margin-top: 10px; font-size: 12px; color: var(--muted); }
+
+/* ── Bygg molekyl ────────────────────────────────────── */
+.bio-lax .mol-wrap { margin-top: 12px; }
+.bio-lax .mol-svg { touch-action: none; user-select: none; width: 100%; max-width: 460px; height: auto; display: block; background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; }
+.bio-lax .mol-hint { font-size: 12px; color: var(--muted); margin: 8px 0 10px; line-height: 1.5; }
+
+/* ── Rita krafter ────────────────────────────────────── */
+.bio-lax .force-svg { max-width: 640px; touch-action: none; }
+.bio-lax .force-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; max-width: 640px; margin-top: 8px; }
+.bio-lax .force-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.bio-lax .force-col select { width: 100%; font-size: 12px; }
+.bio-lax .force-note { font-size: 12px; line-height: 1.4; }
+.bio-lax .force-note.good { color: var(--green); }
+.bio-lax .force-note.bad { color: var(--red); }
+
+.bio-lax .q-source-note { font-size: 0.8rem; color: var(--muted, #8d9bbb); margin: -6px 0 16px; }
+.bio-lax #lax-q-meta .q-image-wrap { margin-bottom: 12px; }
+.bio-lax #lax-q-meta .q-image-wrap img { max-height: 340px; }
+
+/* Periodiskt system bredvid frågan */
+.pt-box {position:fixed;z-index:50;background:var(--card,#141a2e);border:1px solid #2a3558;border-radius:12px;padding:10px;box-shadow:0 8px 30px rgba(0,0,0,.45);
+  right:16px;top:70px;width:min(620px,calc(100vw - 32px));max-height:calc(100vh - 90px);overflow:auto}
+.pt-box[hidden] {display:none}
+.pt-grid {display:grid;grid-template-columns:repeat(18,minmax(0,1fr));gap:3px}
+.pt-head {font-size:10px;color:#8d9bbb;text-align:center}
+.pt-cell {border:1.5px solid;border-radius:5px;padding:2px 1px;display:flex;flex-direction:column;align-items:center;line-height:1.1;background:rgba(255,255,255,.03);min-width:0}
+.pt-cell strong {font-size:14px}
+.pt-z {font-size:9px;align-self:flex-start;padding-left:2px;color:#8d9bbb}
+.pt-n {font-size:7px;color:#8d9bbb;max-width:100%;overflow:hidden;text-overflow:clip;white-space:nowrap}
+.pt-m {font-size:8px;color:#8d9bbb}
+.pt-note {font-size:11px;color:#8d9bbb;margin:8px 2px 0}
+@media (min-width:1250px){
+  body.pt-open .pt-box {width:600px}
+}
+@media (max-width:1249px){
+  .pt-box {top:auto;bottom:0;right:0;left:0;width:auto;border-radius:12px 12px 0 0;max-height:48vh}
+  body.pt-open {padding-bottom:50vh}
+}
+
+.pt-cell {cursor:pointer}
+.pt-zoom {position:fixed;z-index:60;width:110px;height:130px;border:3px solid;border-radius:12px;background:#141a2e;box-shadow:0 10px 30px rgba(0,0,0,.6);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;line-height:1.2}
+.pt-zoom[hidden] {display:none}
+.pt-zoom strong {font-size:44px}
+.pz-z {position:absolute;top:6px;left:9px;font-size:14px;color:#c0cbe6}
+.pz-n {font-size:15px;color:#e6ecff}
+.pz-m {font-size:13px;color:#8d9bbb;margin-top:2px}
