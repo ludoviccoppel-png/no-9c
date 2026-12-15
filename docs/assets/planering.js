@@ -28,10 +28,12 @@
     if (!m) return { none: true };
     const section = decodeURIComponent(m[1].replace(/%(?![0-9A-F]{2})/gi, "%25"));
     const page = decodeURIComponent(m[2]);
-    const isKemi = /\\KEMI\\/.test(href) || /^onenote:#/.test(href) && false;
-    if (!/KEMI/.test(href)) return { none: true, page };
-    const dir = SECTIONS[section];
-    const p = findPage(pages, dir, page) || findPage(pages, null, page);
+        let dir;
+    if (/\\_RESONERA\\/.test(href)) dir = "08-resonera";
+    else if (/\\_UNDERSOKA\\/.test(href)) dir = "09-undersoka";
+    else if (/\\KEMI\\/.test(href)) dir = SECTIONS[section];
+    else return { none: true, page };
+    const p = findPage(pages, dir, page) || (dir && !dir.startsWith("0") ? null : findPage(pages, null, page)) || findPage(pages, null, page);
     return p ? { url: prefix + p.dir + "/" + p.file } : { none: true, page };
   }
   function isoWeek(d) {

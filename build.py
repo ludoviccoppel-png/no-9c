@@ -17,6 +17,8 @@ SECTIONS = {
     '05-vatten':     ('5) Rep. Vatten och organisk kemi', '#178f9e'),
     '06-salter':     ('6) Salter', '#d4762c'),
     '07-grundkemi':  ('Grundkemi (åk 7)', '#5a6b7b'),
+    '08-resonera':   ('Resonera', '#b0428f'),
+    '09-undersoka':  ('Undersöka', '#c99a12'),
 }
 SITE = 'KA 9C – Kemi'
 
