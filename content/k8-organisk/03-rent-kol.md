@@ -1,6 +1,8 @@
 ---
 title: Rent kol
 ---
+<div class="bok">📖 <b>Läs i boken:</b> Titano Kemi, sid. 180–183</div>
+
 Kol är ett grundämne (C). Kolatomer kan binda sig till varandra på olika sätt, och därför finns rent kol i flera former med helt olika egenskaper.
 
 ![Diamant, grafit och fulleren](../img/org_kolformer.svg)
