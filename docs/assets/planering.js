@@ -35,12 +35,12 @@
     const m = href.match(/^onenote:[^#]*?([^\\/#]+)\.one#([^&]+)/);
     if (!m) return { none: true };
     const section = decodeURIComponent(m[1].replace(/%(?![0-9A-F]{2})/gi, "%25"));
-    const ALIAS = { "En första uppgift (svår)": "Hotet mot pollinerarna", "Planering av systematiska undersökningar": "Planera en systematisk undersökning", "Uppgifter HT26": "Uppgifter – planera" };
+    const ALIAS = { "En första uppgift (svår)": "Hotet mot pollinerarna", "Planering av systematiska undersökningar": "Planera en systematisk undersökning", "Uppgifter HT26": "Uppgifter – planera", "4) Tryck": "Vad är tryck?", "Tryck": "Vad är tryck?" };
     let page = decodeURIComponent(m[2]); page = ALIAS[page] || page;
     let dir = null;
     if (/\\_RESONERA\\/.test(href)) dir = "f0a-resonera";
     else if (/\\_UNDERSOKA\\(Planera|Systematisk)/.test(href)) dir = "f0b-planera";
-    else if (/\\FYSIK\\/.test(href)) dir = BOOK7B[section];
+    else if (/\\FYSIK\\/.test(href)) dir = /tryck/i.test(page) ? "f2-tryck" : BOOK7B[section];
     if (!dir) return { none: true, page };
     const p = findPage(pages, dir, page);
     return { url: prefix + dir + "/" + (p ? p.file : "index.html") };

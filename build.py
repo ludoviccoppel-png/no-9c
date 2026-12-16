@@ -31,6 +31,7 @@ SECTIONS = {
     'f0a-resonera':  ('RESONERA', '#b0428f', 'fys'),
     'f0b-planera':   ('PLANERA', '#c99a12', 'fys'),
     'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
+    'f2-tryck':      ('Tryck', '#2a8ab0', 'fys'),
 }
 SUBJ = {'kemi': ('KA 9C Kemi', 'KA 9C – Kemi', 'index.html'),
         'bio':  ('KA 9C Biologi', 'KA 9C – Biologi', 'biologi.html'),

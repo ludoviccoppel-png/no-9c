@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="sv" data-subj="fys"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tryck – KA 7B – Fysik</title>
+<title>Tryck i gaser – lufttryck – KA 7B – Fysik</title>
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../img/favicon.svg">
 <script>try{localStorage.setItem('no9c-subj','fys')}catch(e){}</script>
-</head><body style="--c:#d0682a">
+</head><body style="--c:#2a8ab0">
 <header class="top"><button class="menu" onclick="document.body.classList.toggle('navopen')" aria-label="Meny">☰</button><div class="subj-switch" role="tablist" aria-label="Välj ämne"><a class="sw-kemi" href="../index.html" onclick="try{localStorage.setItem('no9c-subj','kemi')}catch(e){}">KA 9C Kemi</a><a class="sw-bio" href="../biologi.html" onclick="try{localStorage.setItem('no9c-subj','bio')}catch(e){}">KA 9C Biologi</a><a class="sw-fys" href="../fysik.html" onclick="try{localStorage.setItem('no9c-subj','fys')}catch(e){}">KA 7B Fysik</a></div></header>
 <div class="wrap"><nav class="side"><div class="subj-switch" role="tablist" aria-label="Välj ämne"><a class="sw-kemi" href="../index.html" onclick="try{localStorage.setItem('no9c-subj','kemi')}catch(e){}">KA 9C Kemi</a><a class="sw-bio" href="../biologi.html" onclick="try{localStorage.setItem('no9c-subj','bio')}catch(e){}">KA 9C Biologi</a><a class="sw-fys" href="../fysik.html" onclick="try{localStorage.setItem('no9c-subj','fys')}catch(e){}">KA 7B Fysik</a></div>
 <details class="sec s-gem" style="--c:#e0b43a"><summary>Planering</summary><ul>
@@ -137,7 +137,7 @@
 <li><a href="../f0b-planera/01-planera-en-undersokning.html">Planera en systematisk undersökning</a></li>
 <li><a href="../f0b-planera/02-uppgifter.html">Uppgifter – planera</a></li>
 </ul></details>
-<details class="sec s-fys" open style="--c:#d0682a"><summary>Mekanik – kraft och rörelse</summary><ul>
+<details class="sec s-fys" style="--c:#d0682a"><summary>Mekanik – kraft och rörelse</summary><ul>
 <li><a href="../f1-mekanik/01-laxforhor.html">Läxförhör kraft och rörelse</a></li>
 <li><a href="../f1-mekanik/01b-arbetshafte.html">Arbetshäfte kraft och rörelse</a></li>
 <li><a href="../f1-mekanik/02-kraft.html">Kraft</a></li>
@@ -150,59 +150,29 @@
 <li><a href="../f1-mekanik/09-newtons-rorelselagar.html">Newtons rörelselagar</a></li>
 <li><a href="../f1-mekanik/10-centralrorelse.html">Centralrörelse</a></li>
 <li><a href="../f1-mekanik/11-fritt-fall.html">Fritt fall</a></li>
-<li><a class="cur" href="../f1-mekanik/12-tryck.html">Tryck</a></li>
+</ul></details>
+<details class="sec s-fys" open style="--c:#2a8ab0"><summary>Tryck</summary><ul>
+<li><a href="../f2-tryck/01-vad-ar-tryck.html">Vad är tryck?</a></li>
+<li><a href="../f2-tryck/02-tryck-i-vatskor.html">Tryck i vätskor</a></li>
+<li><a class="cur" href="../f2-tryck/03-tryck-i-gaser.html">Tryck i gaser – lufttryck</a></li>
+<li><a href="../f2-tryck/04-fragor.html">Frågor om tryck</a></li>
+<li><a href="../f2-tryck/05-det-har-ska-du-kunna.html">Det här ska du kunna</a></li>
 </ul></details>
 </nav>
-<main><div class="crumb"><a href="index.html">Mekanik – kraft och rörelse</a></div><h1>Tryck</h1>
-<p>Läs mer: <a href="https://fysik.ugglansno.se/oversikt-tryck/" target="_blank" rel="noopener">UgglansNO – Tryck</a></p>
-<p>Tryck används i många sammanhang: läkaren mäter ditt <strong>blodtryck</strong>, meteorologen talar om <strong>lufttryck</strong>, det finns tryck i cykeldäck, och dykare måste hålla koll på trycket under vattnet.</p>
-<h2 id="vad-är-tryck">Vad är tryck?</h2>
-<p>Tryck beror på <strong>hur stor kraften är</strong> och <strong>hur stor yta</strong> den fördelas på. Med samma kraft blir trycket mindre ju större ytan är. Tryck beskriver alltså hur utspridd en kraft är.</p>
-<p>Tryck en vässad penna mot fingret med samma kraft – först med den platta änden, sedan med spetsen. Spetsen gör mest ont: ytan är mindre, kraften koncentreras och trycket blir högre.</p>
-<p><img loading="lazy" alt="Samma kraft – olika tryck" src="../img/fys_tryck_penna.svg" /></p>
-<p><strong>tryck = kraft / area</strong>   (p = F / A)</p>
-<p>Enheten är <strong>N/m²</strong>, som också kallas <strong>pascal (Pa)</strong>. 1 Pa är ett mycket litet tryck, så vi använder ofta prefix:</p>
-<ul>
-<li><strong>1 hPa</strong> (hektopascal) = 100 Pa</li>
-<li><strong>1 kPa</strong> (kilopascal) = 1 000 Pa – jämför 1 km = 1 000 m</li>
-</ul>
-<p>Exempel: en låda med tyngden 200 N står på en yta på 0,5 m². Trycket blir 200 / 0,5 = <strong>400 Pa</strong>.</p>
-<h2 id="tryck-i-vätskor">Tryck i vätskor</h2>
-<p>Vätskan har en tyngd, och den trycker på allt som finns under den. <strong>Ju djupare, desto större tryck.</strong> En bredare vattenpelare väger mer, men den fördelas på en större yta – trycket blir detsamma. <strong>Trycket i en vätska beror bara på djupet</strong> (och på vätskans densitet).</p>
-<p>I vatten ökar trycket med ungefär <strong>100 kPa för varje 10 meter</strong> (10 kPa per meter).</p>
-<p><img loading="lazy" alt="Vätsketryck och djup" src="../img/fys_vatsketryck.svg" /></p>
-<p><strong>Kommunicerande kärl:</strong> kopplar man ihop rör med varandra ställer sig vätskan på samma höjd i alla rören, oavsett form. Det utnyttjas i <strong>vattentorn</strong>: tornet står högre än husen, och höjdskillnaden ger trycket i kranarna.</p>
-<h2 id="arkimedes-princip">Arkimedes princip</h2>
-<p>Varför är det lättare att lyfta en sten under vatten än på land? Trycket i vattnet ökar med djupet och verkar åt alla håll. Därför trycker vattnet mer underifrån än ovanifrån på föremålet – det blir en <strong>lyftkraft</strong>.</p>
-<p><strong>Ett föremål i en vätska påverkas av en lyftkraft som är lika stor som tyngden av den vätska som föremålet tränger undan.</strong></p>
-<p>Exempel: ett föremål med volymen 100 liter under vatten får en lyftkraft lika stor som tyngden av 100 liter vatten (ca 100 kg · 10 N/kg = 1 000 N). Arkimedes formulerade principen för över 2 000 år sedan.</p>
-<h2 id="tryck-i-gaser-lufttryck">Tryck i gaser – lufttryck</h2>
+<main><div class="crumb"><a href="index.html">Tryck</a></div><h1>Tryck i gaser – lufttryck</h1>
 <p>Precis som vätskor trycker luften i atmosfären på allt som finns under den.</p>
 <ul>
-<li>Atmosfären är ungefär <strong>100 km</strong> tjock. Lufttrycket är högst vid jordytan; <strong>normalt lufttryck vid havsytan är 1 013 hPa</strong>.</li>
+<li>Atmosfären är ungefär <strong>100 km</strong> tjock. Lufttrycket är högst vid jordytan; <strong>normalt lufttryck vid havsytan är 1 013 hPa</strong> (ca 100 kPa).</li>
 <li>Ju högre upp, desto mindre luft ovanför – och desto <strong>lägre lufttryck</strong>.</li>
 <li>Lufttrycket verkar lika mycket åt alla håll. Det mäts med en <strong>barometer</strong>.</li>
 <li><strong>Övertryck</strong> = högre tryck än lufttrycket. <strong>Undertryck</strong> = lägre tryck än lufttrycket.</li>
 </ul>
-<p>Även i luft finns en lyftkraft, men den är liten eftersom luft har så låg densitet. En <strong>flygplansvinge</strong> är formad så att luften strömmar fortare över vingen än under den. Där luften rör sig fortare blir trycket lägre – det blir undertryck ovanför och övertryck under vingen, och vingen lyfts.</p>
-<h2 id="frågor">Frågor</h2>
-<ol>
-<li>Vilket är det normala lufttrycket vid havsytan?</li>
-<li>Hur ändras lufttrycket om du klättrar upp på ett högt berg?</li>
-<li>Förklara vad som menas med över- och undertryck.</li>
-<li>Varför sjunker trycket i ett cykeldäck när det är kallt ute?</li>
-<li>Hur kan ett flygplan flyga?</li>
-<li>När man duschar dras duschdraperiet ofta in mot kroppen. Vad kan det bero på?</li>
-<li>Om man öppnar frysdörren, tar ut något och stänger igen, hörs ofta ett pysande ljud en stund, och det bildas is på frysens insida. Förklara hur det hänger ihop.</li>
-</ol>
-<h2 id="fördjupning-varför-10-kpa-per-meter">Fördjupning: varför 10 kPa per meter?</h2>
-<p>Vatten har densiteten ungefär <strong>1 kg/liter</strong>. En liter vatten väger alltså 1 kg och har tyngden ca <strong>10 N</strong>. En liter kan vara en kub med sidan 1 dm, och den står på ytan 1 dm² = <strong>0,01 m²</strong>.</p>
-<p>Trycket under kuben: p = 10 N / 0,01 m² = <strong>1 000 Pa = 1 kPa</strong>.</p>
-<p>Ställer vi två kuber bredvid varandra dubblas både tyngden och ytan – trycket är fortfarande 1 kPa. Trycket beror alltså inte på hur bred vattenpelaren är, bara på hur hög den är. Staplar vi kuberna på varandra dubblas tyngden på samma yta, och trycket dubblas.</p>
-<ul>
-<li>1 m djup = 10 kuber på varandra → <strong>10 kPa</strong></li>
-<li>10 m djup → <strong>100 kPa</strong> (ungefär lika mycket som hela lufttrycket)</li>
-</ul><div class="pn"><a class="prev" href="11-fritt-fall.html">← Fritt fall</a></div>
+<p><img loading="lazy" alt="Lufttrycket minskar med höjden" src="../img/fys_lufttryck.svg" /></p>
+<h2 id="tryck-och-temperatur">Tryck och temperatur</h2>
+<p>Gaspartiklarna rör sig hela tiden och studsar mot väggarna – det är det som är gasens tryck. När gasen blir <strong>kallare</strong> rör sig partiklarna långsammare och trycket i en sluten behållare <strong>sjunker</strong>. När den blir <strong>varmare</strong> stiger trycket.</p>
+<h2 id="lyftkraft-i-luft">Lyftkraft i luft</h2>
+<p>Även i luft finns en lyftkraft, men den är liten eftersom luft har så låg densitet. En <strong>varmluftsballong</strong> flyger eftersom den varma luften inuti är lättare än den kalla luften utanför.</p>
+<p>En <strong>flygplansvinge</strong> är formad så att luften strömmar fortare över vingen än under den. Där luften rör sig fortare blir trycket lägre – det blir undertryck ovanför och övertryck under vingen, och vingen lyfts.</p><div class="pn"><a class="prev" href="02-tryck-i-vatskor.html">← Tryck i vätskor</a><a class="next" href="04-fragor.html">Frågor om tryck →</a></div>
 </main></div>
 <footer>Egen sammanställning för KA 7B, läsåret 2026/27. Texter och bilder är skrivna och ritade för den här sidan; läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.</footer>
 </body></html>
