@@ -1,7 +1,7 @@
 ---
 title: 2. Periodiska systemet
 ---
-> **Filmer och övningar:** [Periodiska systemet I](https://app.begreppa.se/videos/kemi/kemiska-bindningar-och-periodiska-systemet/periodiska-systemet-del-1) · [Periodiska systemet II](https://app.begreppa.se/videos/kemi/kemiska-bindningar-och-periodiska-systemet/periodiska-systemet-del-2) · [Google-formulär](https://docs.google.com/forms/d/e/1FAIpQLSekv0-NTxBBkoT1x-hkXspkbCx26W7n5sirYxBZfSZhteUimw/viewform?usp=preview)
+<div class="bok-rad"><div class="bok"><img src="https://www.gleerups.se/gleerups/product/34379/image-thumb__34379__gleerupsProductDetails/51109060-O.e6a55647.avif" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 249–257</span></div><a class="bok bok-form" href="https://docs.google.com/forms/d/e/1FAIpQLSekv0-NTxBBkoT1x-hkXspkbCx26W7n5sirYxBZfSZhteUimw/viewform" target="_blank" rel="noopener"><span style="font-size:1.6rem">📝</span><span><b>Svara på frågorna</b><br>Google Formulär</span></a><a class="bok bok-form" href="https://app.begreppa.se/videos/kemi/kemiska-bindningar-och-periodiska-systemet/periodiska-systemet-del-1" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Periodiska systemet I</b><br>Begreppa</span></a><a class="bok bok-form" href="https://app.begreppa.se/videos/kemi/kemiska-bindningar-och-periodiska-systemet/periodiska-systemet-del-2" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Periodiska systemet II</b><br>Begreppa</span></a></div>
 
 I början av 1800-talet kände man bara till ungefär hälften av dagens grundämnen. Man visste mycket om hur de betedde sig, men inte varför de var så olika.
 
