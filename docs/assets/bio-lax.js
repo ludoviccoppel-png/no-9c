@@ -953,7 +953,7 @@ const Lax = (() => {
         role: "user",
         content: `Du är en NO-lärare. Bedöm elevens svar med poäng 0-${maxQ} (frågan är värd högst ${maxQ} poäng).
 Fråga: ${q.text}
-Nyckelbegrepp / facit: ${q.modelAnswer || ""}
+Nyckelbegrepp / facit: ${q.modelAnswer || ""}${q.graderNote ? "\nBedömningsanvisning: " + q.graderNote : ""}
 Elevens svar: ${input}
 
 Svara EXAKT:
@@ -998,7 +998,7 @@ POÄNG: [ett heltal: ${scaleText}]
   // ── Tips ─────────────────────────────────────────────
   function hintMaterial(r) {
     const q = r.q;
-    if (q.type === "open") return `Nyckelbegrepp / facit (får inte avslöjas): ${q.modelAnswer || ""}`;
+    if (q.type === "open") return `Nyckelbegrepp / facit (får inte avslöjas): ${q.modelAnswer || ""}` + (q.graderNote ? `\nAnvisning: ${q.graderNote}` : "");
     if (q.type === "multi") {
       const opts = Object.keys(q.opts).sort().map(k => `${k}. ${q.opts[k]}`).join("\n");
       return `Påståenden:\n${opts}\nRätta påståenden (får inte avslöjas): ${q.correct.join(", ")}`;

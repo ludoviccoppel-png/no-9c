@@ -1407,8 +1407,8 @@ const LAX_DATA = {
    "id": "kraft7-16",
    "type": "open",
    "points": 1,
-   "text": "En bil ökar hastighet från 0 till 100 m/s på 10 sekunder. Vilken är dess medelacceleration?",
-   "modelAnswer": "Hastigheten ökar med 100 m/s på 10 s, alltså 100 / 10 = 10 m/s varje sekund. Accelerationen är 10 m/s²."
+   "text": "En bil ökar farten från 0 till 30 m/s på 10 sekunder. Vilken är dess medelacceleration?",
+   "modelAnswer": "Farten ökar med 30 m/s på 10 s, alltså 30 / 10 = 3 m/s varje sekund. Accelerationen är 3 m/s²."
   },
   {
    "id": "kraft7-17",
@@ -1443,7 +1443,8 @@ const LAX_DATA = {
    "type": "open",
    "points": 2,
    "text": "En sten faller fritt (räkna med g = 10 m/s², bortse från luftmotståndet). Vilken fart har stenen efter 3 sekunder, och hur långt har den fallit då?",
-   "modelAnswer": "1 p: Farten ökar med 10 m/s varje sekund, så efter 3 s är farten 10 m/s · 3 = 30 m/s. 1 p: Medelfarten är (0 + 30) / 2 = 15 m/s, och sträckan är 15 m/s · 3 s = 45 m. (Samma resultat med sträcka = 5 · t² = 5 · 9 = 45 m.)"
+   "modelAnswer": "1 p: Farten ökar med 10 m/s varje sekund, så efter 3 s är farten 10 m/s · 3 = 30 m/s. 1 p: Medelfarten är (0 + 30) / 2 = 15 m/s, och sträckan är 15 m/s · 3 s = 45 m.",
+   "graderNote": "Eleverna har INTE lärt sig formeln s = v0·t + ½·a·t². De räknar sluthastigheten först och sedan medelhastigheten. Godta rätt svar med vilken korrekt metod som helst, men kräv eller föreslå aldrig formeln; förklara med medelfart."
   },
   {
    "id": "kraft7-c4",
@@ -1485,14 +1486,16 @@ const LAX_DATA = {
    "type": "open",
    "points": 3,
    "text": "En sten släpps från ett högt torn. Bortse från luftmotståndet och använd g = 10 m/s². Beräkna stenens fart och hur långt den fallit efter 2 s.",
-   "modelAnswer": "1 p: Fritt fall ger konstant acceleration g = 10 m/s². 1 p: Farten v = g·t = 10·2 = 20 m/s. 1 p: Sträckan s = ½·g·t² = ½·10·2² = 20 m."
+   "modelAnswer": "1 p: Fritt fall ger konstant acceleration g = 10 m/s². 1 p: Farten ökar 10 m/s varje sekund: efter 2 s är farten 10 · 2 = 20 m/s. 1 p: Medelfarten är (0 + 20) / 2 = 10 m/s, så sträckan är 10 m/s · 2 s = 20 m.",
+   "graderNote": "Eleverna har INTE lärt sig formeln s = v0·t + ½·a·t². De räknar sluthastigheten först och sedan medelhastigheten. Godta rätt svar med vilken korrekt metod som helst, men kräv eller föreslå aldrig formeln; förklara med medelfart."
   },
   {
    "id": "kraft7-c10",
    "type": "open",
    "points": 3,
    "text": "En boll tappas från 80 m höjd (g = 10 m/s², inget luftmotstånd). Hur lång tid tar det innan den når marken, och med vilken fart slår den i?",
-   "modelAnswer": "1 p: s = ½·g·t² ger 80 = 5·t², så t² = 16. 1 p: t = 4 s. 1 p: v = g·t = 10·4 = 40 m/s."
+   "modelAnswer": "1 p: Räkna sekund för sekund med medelfart: efter 1 s är farten 10 m/s och sträckan 5 m (medelfart 5 m/s), efter 2 s 20 m/s och 20 m, efter 3 s 30 m/s och 45 m, efter 4 s 40 m/s och 80 m. 1 p: Det tar alltså 4 s. 1 p: Farten när bollen slår i är 10 · 4 = 40 m/s. (Kontroll: medelfart (0 + 40) / 2 = 20 m/s, 20 · 4 = 80 m.)",
+   "graderNote": "Eleverna har INTE lärt sig formeln s = v0·t + ½·a·t². De räknar sluthastigheten först och sedan medelhastigheten. Godta rätt svar med vilken korrekt metod som helst, men kräv eller föreslå aldrig formeln; förklara med medelfart."
   },
   {
    "id": "kraft7-c11",
