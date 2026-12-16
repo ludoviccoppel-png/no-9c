@@ -10,12 +10,13 @@ OUT = os.path.join(ROOT, 'docs')
 
 # (namn, färg, ämne) – ämne: 'gem' = gemensamt, 'kemi' eller 'bio'. Ordningen här = ordningen i menyn.
 SECTIONS = {
-    '0-planering':   ('Planering', '#e0b43a', 'gem'),
+    '0-planering':   ('Planering', '#e0b43a', ('kemi', 'bio')),
     '00-oversikt':   ('Översikt', '#c9a227', 'kemi'),
     'b0-oversikt':   ('Översikt', '#c9a227', 'bio'),
-    '00a-resonera':  ('RESONERA', '#b0428f', 'gem'),
-    '00b-undersoka': ('UNDERSÖKA', '#c99a12', 'gem'),
-    '01-periodiska': ('1) Periodiska systemet och kemisk bindning', '#2b7bb9', 'kemi'),
+    'k8-planering':  ('Planering', '#e0b43a', 'kemi8'),
+    '00a-resonera':  ('RESONERA', '#b0428f', ('kemi', 'bio', 'kemi8')),
+    '00b-undersoka': ('UNDERSÖKA', '#c99a12', ('kemi', 'bio', 'kemi8')),
+    '01-periodiska': ('1) Periodiska systemet och kemisk bindning', '#2b7bb9', ('kemi', 'kemi8')),
     '02-reaktioner': ('2) Kemiska reaktioner', '#7b3fb5', 'kemi'),
     '03-syror':      ('3) Syror och baser', '#c0392b', 'kemi'),
     '04-miljo':      ('4) Miljökemi', '#2e9e5b', 'kemi'),
@@ -26,6 +27,8 @@ SECTIONS = {
     'b2-evolution':  ('Evolution', '#2f8f5b', 'bio'),
     'b3-ekologi':    ('Ekologi', '#5b9a2a', 'bio'),
     'b4-manniskokroppen': ('Människokroppen', '#c2455a', 'bio'),
+    'k8-reaktioner': ('2) Kemiska reaktioner', '#7b3fb5', 'kemi8'),
+    'k8-organisk':   ('3) Organisk kemi', '#3a8a4a', 'kemi8'),
     'f00-planering': ('Planering', '#e0b43a', 'fys'),
     'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
     'f0a-resonera':  ('RESONERA', '#b0428f', 'fys'),
@@ -35,7 +38,9 @@ SECTIONS = {
 }
 SUBJ = {'kemi': ('KA 9C Kemi', 'KA 9C – Kemi', 'index.html'),
         'bio':  ('KA 9C Biologi', 'KA 9C – Biologi', 'biologi.html'),
-        'fys':  ('KA 7B Fysik', 'KA 7B – Fysik', 'fysik.html')}
+        'fys':  ('KA 7B Fysik', 'KA 7B – Fysik', 'fysik.html'),
+        'kemi8': ('KA 8D Kemi', 'KA 8D – Kemi', 'kemi8d.html')}
+CLASS = {'kemi': 'KA 9C', 'bio': 'KA 9C', 'fys': 'KA 7B', 'kemi8': 'KA 8D'}
 SITE = 'KA 9C – Kemi'
 
 # Interaktiva läxförhör (biologi-lgc): <!--LAX ämne1 ämne2-->
@@ -95,7 +100,7 @@ def collect():
             if f.endswith('.md'):
                 title, body = read_page(os.path.join(SRC, d, f))
                 pages.append({'file': f[:-3] + '.html', 'title': title, 'body': body})
-        secs.append({'dir': d, 'name': SECTIONS[d][0], 'color': SECTIONS[d][1], 'subj': SECTIONS[d][2], 'pages': pages})
+        secs.append({'dir': d, 'name': SECTIONS[d][0], 'color': SECTIONS[d][1], 'subj': (SECTIONS[d][2],) if isinstance(SECTIONS[d][2], str) else tuple(SECTIONS[d][2]), 'pages': pages})
     return secs
 
 
@@ -145,7 +150,7 @@ def nav(secs, cur_dir=None, cur_file=None, prefix='../'):
     h = ['<nav class="side">' + switcher(prefix)]
     for s in secs:
         open_ = ' open' if s['dir'] == cur_dir else ''
-        h.append(f'<details class="sec s-{s["subj"]}"{open_} style="--c:{s["color"]}"><summary>{html.escape(s["name"])}</summary><ul>')
+        h.append(f'<details class="sec {" ".join("s-" + x for x in s["subj"])}"{open_} style="--c:{s["color"]}"><summary>{html.escape(s["name"])}</summary><ul>')
         for p in s['pages']:
             cls = ' class="cur"' if (s['dir'] == cur_dir and p['file'] == cur_file) else ''
             h.append(f'<li><a{cls} href="{prefix}{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>')
@@ -162,14 +167,20 @@ def switcher(prefix):
     return h + '</div>'
 
 
-def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj='gem'):
-    site = SUBJ[subj][1] if subj in SUBJ else 'KA 9C – NO'
-    if subj in SUBJ:
-        js = f"try{{localStorage.setItem('no9c-subj','{subj}')}}catch(e){{}}"
-        attr = f' data-subj="{subj}"'
-    else:  # gemensam sida: visa menyn för det ämne man senast valde
-        js = "var s='kemi';try{s=localStorage.getItem('no9c-subj')||'kemi'}catch(e){};if(s==='fys')s='kemi';document.documentElement.setAttribute('data-subj',s)"
+def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj=('kemi',)):
+    if isinstance(subj, str):
+        subj = (subj,)
+    if len(subj) == 1:
+        site = SUBJ[subj[0]][1]
+        js = f"try{{localStorage.setItem('no9c-subj','{subj[0]}')}}catch(e){{}}"
+        attr = f' data-subj="{subj[0]}"'
+    else:  # sida som delas av flera ämnen: visa menyn för det ämne man senast valde
+        site = 'KA 9C – NO' if 'kemi8' not in subj else 'Kemi'
+        allowed = ",".join("'" + x + "'" for x in subj)
+        js = (f"var a=[{allowed}],s=a[0];try{{var t=localStorage.getItem('no9c-subj');if(a.indexOf(t)>=0)s=t}}catch(e){{}};"
+              "document.documentElement.setAttribute('data-subj',s)")
         attr = ''
+    klass = CLASS[subj[0]] if len({CLASS[x] for x in subj}) == 1 else None
     return f'''<!DOCTYPE html>
 <html lang="sv"{attr}><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -183,7 +194,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj='g
 <main>{crumbs}<h1>{html.escape(title)}</h1>
 {body}
 </main></div>
-<footer>Egen sammanställning för {'KA 7B' if subj == 'fys' else 'KA 9C'}, läsåret 2026/27. Texter och bilder är skrivna och ritade för den här sidan; läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.</footer>
+<footer>Egen sammanställning{' för ' + klass if klass else ''}, läsåret 2026/27. Texter och bilder är skrivna och ritade för den här sidan; läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.</footer>
 </body></html>'''
 
 
@@ -191,7 +202,7 @@ def build():
     secs = collect()
     # docs/data/veckoplanering.html uppdateras dagligen direkt på GitHub (från OneNote) – behåll den
     keep = {}
-    for fn in ('veckoplanering.html', 'veckoplanering-7b.html'):
+    for fn in ('veckoplanering.html', 'veckoplanering-7b.html', 'veckoplanering-8d.html'):
         vp = os.path.join(OUT, 'data', fn)
         if os.path.exists(vp):
             keep[fn] = open(vp, encoding='utf-8').read()
@@ -208,7 +219,7 @@ def build():
     def heads(body):
         return [[slugify_unicode(re.sub(r'[*_`]', '', h).strip(), '-'), re.sub(r'[*_`]', '', h).strip()]
                 for h in re.findall(r'^#{2,3} +(.+?)\s*$', body, re.M)]
-    _json.dump([{'dir': s['dir'], 'file': p['file'], 'title': p['title'], 'subj': s['subj'], 'h': heads(p['body'])} for s in secs for p in s['pages']],
+    _json.dump([{'dir': s['dir'], 'file': p['file'], 'title': p['title'], 'subj': list(s['subj']), 'h': heads(p['body'])} for s in secs for p in s['pages']],
                open(os.path.join(OUT, 'data', 'pages.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     open(os.path.join(OUT, '.nojekyll'), 'w').close()
     for s in secs:
@@ -235,12 +246,20 @@ def build():
     for subj, (label, site, fname) in SUBJ.items():
         cards = ''
         for s in secs:
-            if s['subj'] != subj and not (s['subj'] == 'gem' and subj != 'fys'):
+            if subj not in s['subj']:
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
             cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{html.escape(s["name"])}</a></h2><ul>{lis}</ul></section>'
-        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten'}[subj]
-        if subj == 'fys':
+        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten'}[subj]
+        if subj == 'kemi8':
+            intro = ('<p class="lead">Här finns kemiavsnitten från KA 8D:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
+                     'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
+                     'Avsnittet om periodiska systemet och RESONERA/UNDERSÖKA är samma som för 9C.</p>'
+                     '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
+                     '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-8d.html" data-book="8d">Laddar veckans planering …</div>'
+                     '<a href="k8-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                     '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
+        elif subj == 'fys':
             intro = ('<p class="lead">Här finns fysikavsnitten från KA 7B:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster.</p>'
                      '<p class="note">Filmerna från Begreppa kräver inloggning via skolan.</p>'

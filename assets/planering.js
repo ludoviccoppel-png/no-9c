@@ -30,6 +30,23 @@
     return bs >= 0.5 ? best : null;
   }
   const BOOK7B = { "Mekanik": "f1-mekanik", "ÖVERSIKT": "f0-oversikt", "OVERSIKT": "f0-oversikt" };
+  function resolve8d(href, pages, prefix) {
+    if (!href.startsWith("onenote:")) return null;
+    const m = href.match(/^onenote:[^#]*?([^\\/#]+)\.one#([^&]+)/);
+    if (!m) return { none: true };
+    const ALIAS = { "Lab 1 alkalimetaller": "U3 – Alkalimetaller" };
+    let page = decodeURIComponent(m[2]); page = ALIAS[page] || page;
+    let dir = null;
+    if (/\\KEMI\\1\)/.test(href) || /\\KEMI\\1%29/.test(href)) dir = "01-periodiska";
+    else if (/\\KEMI\\2/.test(href)) dir = "k8-reaktioner";
+    else if (/\\KEMI\\3|Organisk/.test(href)) dir = "k8-organisk";
+    else if (/\\_RESONERA\\/.test(href)) dir = "00a-resonera";
+    else if (/\\_UNDERSOKA\\/.test(href)) dir = "00b-undersoka";
+    if (!dir) return { none: true, page };
+    const p = findPage(pages, dir, page);
+    if (!p && (dir === "00a-resonera" || dir === "00b-undersoka")) return { none: true, page };
+    return { url: prefix + dir + "/" + (p ? p.file : "index.html") };
+  }
   function resolve7b(href, pages, prefix) {
     if (!href.startsWith("onenote:")) return null;
     const m = href.match(/^onenote:[^#]*?([^\\/#]+)\.one#([^&]+)/);
@@ -79,14 +96,16 @@
       const upd = (tblHtml.match(/<!--\s*uppdaterad:\s*([^>]*?)\s*-->/) || [])[1];
       tbl.className = "vp";
       tbl.querySelectorAll("a").forEach(a => {
-        const r = (el.dataset.book === "7b" ? resolve7b : resolve)(a.getAttribute("href") || "", pages, prefix);
+        const r = (el.dataset.book === "7b" ? resolve7b : el.dataset.book === "8d" ? resolve8d : resolve)(a.getAttribute("href") || "", pages, prefix);
         if (!r) { a.target = "_blank"; a.rel = "noopener"; return; }
         if (r.url) { a.href = r.url; a.classList.add("site"); return; }
         const s = document.createElement("span"); s.className = "onenote-only"; s.title = "Finns i OneNote-anteckningsboken"; s.innerHTML = a.innerHTML; a.replaceWith(s);
       });
       // Rader utan länk i OneNote: länka om texten motsvarar en sidtitel eller rubrik på webbplatsen
-      const book = el.dataset.book === "7b" ? "7b" : "9c";
-      const okDir = d => book === "7b" ? d.startsWith("f") : !d.startsWith("f");
+      const BOOKSUBJ = { "7b": ["fys"], "8d": ["kemi8"], "9c": ["kemi", "bio"] };
+      const want = BOOKSUBJ[el.dataset.book] || BOOKSUBJ["9c"];
+      const subjOf = {}; pages.forEach(p => { subjOf[p.dir] = [].concat(p.subj || []); });
+      const okDir = d => (subjOf[d] || []).some(x => want.includes(x));
       const targets = [];
       pages.filter(p => okDir(p.dir)).forEach(p => {
         targets.push([norm(p.title), prefix + p.dir + "/" + p.file]);
