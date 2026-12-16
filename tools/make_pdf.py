@@ -5,7 +5,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = {
     # egen PDF från läraren:     '02-reaktioner/03-laxa-reaktionsformler.html': 'laxa-reaktionsformler',
     # Blad 1 på 04-sidan = lärarens egen PDF (arbetsblad-periodiska-systemet-och-bindning.pdf)
-    '02-reaktioner/04-laxa-periodiska-reaktioner.html': ('laxa-kemiska-reaktioner', 'Kemiska reaktioner'),
     '01-periodiska/01-laxforhor.html': 'laxforhor-periodiska-systemet',
     '06-salter/01-laxforhor.html': 'laxforhor-salter',
 }
