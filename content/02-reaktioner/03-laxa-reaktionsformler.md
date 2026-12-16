@@ -44,3 +44,17 @@ ___ Fe + ___ O₂ → ___ Fe₂O₃
 
 a) Hur många syremolekyler behövs till 12 vätemolekyler, och hur många vattenmolekyler bildas?
 b) 4 g väte reagerar helt med 32 g syre. Hur många gram vatten bildas? Motivera med hjälp av vad som händer med atomerna.
+
+<details markdown="1"><summary>Facit</summary>
+
+1. a) 3H₂O: 6 H och 3 O. b) 2CO₂: 2 C och 4 O. c) Fe₃O₄: 3 Fe och 4 O.
+2. 2O är två fria syreatomer som inte sitter ihop. O₂ är en syremolekyl, alltså två syreatomer som är bundna till varandra.
+3. H₂ + Cl₂ → 2HCl
+4. 2Na + Cl₂ → 2NaCl
+5. Nej. Vänster: 1 C och 2 O. Höger: 1 C och 1 O. Syret stämmer inte. Balanserad formel: 2C + O₂ → 2CO (2 C och 2 O på båda sidor).
+6. Eleven har ändrat ett index. H₂O₂ är väteperoxid, ett helt annat ämne än vatten. Man får bara ändra koefficienter. Rätt formel: 2H₂ + O₂ → 2H₂O
+7. 2K + 2H₂O → 2KOH + H₂
+8. C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. Först kolet: 3 C ger 3CO₂. Sedan vätet: 8 H ger 4H₂O. Sist syret, eftersom O₂ är ett grundämne och syre finns i båda produkterna: 3 · 2 + 4 · 1 = 10 O, alltså 5O₂.
+9. 4Fe + 3O₂ → 2Fe₂O₃. Syret: 2 O till vänster och 3 O till höger. Minsta tal som båda går upp i är 6, så det blir 3O₂ och 2Fe₂O₃. Då finns 4 Fe till höger, alltså 4Fe till vänster.
+10. a) Förhållandet är 2 H₂ : 1 O₂ : 2 H₂O. 12 vätemolekyler behöver 6 syremolekyler, och det bildas 12 vattenmolekyler. b) 36 g vatten. Atomerna försvinner inte och inga nya tillkommer, de byter bara plats. Därför är massan densamma före och efter: 4 g + 32 g = 36 g.
+</details>
