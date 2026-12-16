@@ -3,7 +3,7 @@ import http.server, threading, functools, os
 from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = {
-    '02-reaktioner/03-laxa-reaktionsformler.html': 'laxa-reaktionsformler',
+    # egen PDF från läraren:     '02-reaktioner/03-laxa-reaktionsformler.html': 'laxa-reaktionsformler',
     '02-reaktioner/04-laxa-periodiska-reaktioner.html': 'laxa-periodiska-systemet-och-reaktioner',
     '01-periodiska/01-laxforhor.html': 'laxforhor-periodiska-systemet',
     '06-salter/01-laxforhor.html': 'laxforhor-salter',
