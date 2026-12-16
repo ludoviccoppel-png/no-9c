@@ -4,7 +4,8 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = {
     # egen PDF från läraren:     '02-reaktioner/03-laxa-reaktionsformler.html': 'laxa-reaktionsformler',
-    '02-reaktioner/04-laxa-periodiska-reaktioner.html': 'laxa-periodiska-systemet-och-reaktioner',
+    # Läxa 1 på denna sida = lärarens egen PDF (arbetsblad-periodiska-systemet-och-bindning.pdf)
+    '02-reaktioner/04-laxa-periodiska-reaktioner.html': ('laxa-kemiska-reaktioner', 'Läxa 2'),
     '01-periodiska/01-laxforhor.html': 'laxforhor-periodiska-systemet',
     '06-salter/01-laxforhor.html': 'laxforhor-salter',
 }
@@ -17,6 +18,11 @@ with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page()
     for page, slug in PAGES.items():
         pg.goto('http://127.0.0.1:8790/' + page); pg.wait_for_timeout(600)
+        if isinstance(slug, tuple):  # skriv bara ut från rubriken som börjar med slug[1]
+            slug, start = slug
+            pg.evaluate('''s => { const h=[...document.querySelectorAll('main h2')].find(e=>e.textContent.trim().startsWith(s));
+              let n=document.querySelector('main h1').nextElementSibling; while(n && n!==h){const x=n.nextElementSibling; n.remove(); n=x;}
+              if(h){document.querySelector('main h1').textContent=h.textContent.trim().replace(/^Läxa \\d+: /,'Läxa – '); h.remove();} }''', start)
         pg.emulate_media(media='print')
         pg.pdf(path=os.path.join(ROOT, 'pdf', slug + '.pdf'), format='A4', print_background=True,
                margin={'top': '15mm', 'bottom': '15mm', 'left': '14mm', 'right': '14mm'},

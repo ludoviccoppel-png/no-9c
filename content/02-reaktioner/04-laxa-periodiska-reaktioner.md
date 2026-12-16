@@ -1,12 +1,12 @@
 ---
 title: Läxa – Periodiska systemet och kemiska reaktioner
 ---
-<div class="bok-rad"><a class="bok bok-form" href="../pdf/laxa-periodiska-systemet-och-reaktioner.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxan som PDF</b><br>hela läxan, del 1 och 2</span></a>
-<a class="bok bok-form" href="../pdf/arbetsblad-periodiska-systemet-och-bindning.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📝</span><span><b>Arbetsblad del 1</b><br>periodiska systemet och bindning</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/arbetsblad-periodiska-systemet-och-bindning.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxa 1 som PDF</b><br>periodiska systemet och kemisk bindning</span></a>
+<a class="bok bok-form" href="../pdf/laxa-kemiska-reaktioner.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxa 2 som PDF</b><br>kemiska reaktioner</span></a></div>
 
-Två repetitionsblad: först periodiska systemet och kemisk bindning, sedan kemiska reaktioner.
+Två olika läxor till olika grupper: läxa 1 handlar om periodiska systemet och kemisk bindning, läxa 2 om kemiska reaktioner. Gör den läxa som din grupp har fått.
 
-## Del 1: Periodiska systemet och kemisk bindning
+## Läxa 1: Periodiska systemet och kemisk bindning
 
 > **Kom ihåg**
 > - **Mendelejev** skapade periodiska systemet 1869. Grundämnena står i ordning efter **atomnummer** (antal protoner).
@@ -50,12 +50,12 @@ Ord: elektronpar · positiva · fullt · kristaller · ström
 ### E. Svara med en eller två meningar
 20. Natrium har 1 valenselektron och klor har 7. Vad händer när de bildar natriumklorid?
 
-<details><summary>Facit del 1</summary>
+<details><summary>Facit läxa 1</summary>
 
 1 J, 2 M, 3 Me, 4 M, 5 J, 6 Me · 7 grupper · 8 valenselektroner · 9 grupp 18 · 10 elektroner lämnas över · 11 fullt · 12 positiva · 13 elektronpar · 14 kristaller · 15 ström · 17 1 valenselektron, mycket reaktiva · 18 7 valenselektroner, saltbildare · 19 fulla skal · 20 Natrium lämnar sin valenselektron till klor. Det bildas Na⁺ och Cl⁻, som hålls ihop av jonbindning.
 </details>
 
-## Del 2: Kemiska reaktioner
+## Läxa 2: Kemiska reaktioner
 
 | Fysikalisk omvandling | Kemisk reaktion |
 |---|---|
@@ -99,7 +99,7 @@ Ord: nya · syre · lika många · tillbaka · vatten
 ### E. Svara med en mening
 20. Varför är det farligt att ha en bilmotor igång i ett stängt garage?
 
-<details><summary>Facit del 2</summary>
+<details><summary>Facit läxa 2</summary>
 
 1 F, 2 K, 3 F, 4 K, 5 F, 6 K · 7 magnesiumoxid · 8 CO · 9 för lite syre · 10 koldioxid och vatten · 11 tillbaka · 12 nya · 13 lika många · 14 syre · 15 vatten · 16 koldioxid · 17 koloxid · 18 vatten · 19 magnesiumoxid · 20 Det bildas giftig koloxid som tar syrets plats i blodet.
 </details>
