@@ -54,7 +54,9 @@ Grupp 1 består av väte och ett antal metaller som kallas **alkalimetaller**, t
 
 ### Alkalimetaller och vatten
 
-> **Filmer:** [Reaction of Alkali Metals with Water](https://www.youtube.com/watch?v=M8Eovgaa2QE) · [Alkalimetaller (kort)](https://www.youtube.com/shorts/UUiFbuIj4aA)
+> **Film:** [Reaction of Alkali Metals with Water](https://www.youtube.com/watch?v=M8Eovgaa2QE)
+
+<div class="video-short"><iframe src="https://www.youtube-nocookie.com/embed/UUiFbuIj4aA" title="Alkalimetaller i vatten" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
 Lägger man en bit alkalimetall i vatten bildas **vätgas** och **hydroxidjoner**. Kalium reagerar häftigare än natrium, och natrium häftigare än litium. Ju längre ut valenselektronen sitter, desto lättare släpper den.
 
