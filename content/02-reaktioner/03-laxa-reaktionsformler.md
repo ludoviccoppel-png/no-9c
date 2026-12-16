@@ -1,6 +1,8 @@
 ---
 title: Läxa – Reaktionsformler
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/laxa-reaktionsformler.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxan som PDF</b><br>skriv ut eller ladda ner</span></a></div>
+
 Svara på uppgifterna och visa hur du tänker. Använd genomgången [Reaktionsformler](02-reaktionsformler.html) som stöd.
 
 > **Kom ihåg**

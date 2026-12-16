@@ -212,6 +212,8 @@ def build():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, 'img'), os.path.join(OUT, 'img'))
+    if os.path.isdir(os.path.join(ROOT, 'pdf')):
+        shutil.copytree(os.path.join(ROOT, 'pdf'), os.path.join(OUT, 'pdf'))
     shutil.copy(os.path.join(ROOT, 'style.css'), os.path.join(OUT, 'style.css'))
     shutil.copytree(os.path.join(ROOT, 'assets'), os.path.join(OUT, 'assets'))
     os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)

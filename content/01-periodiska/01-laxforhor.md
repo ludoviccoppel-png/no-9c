@@ -1,6 +1,8 @@
 ---
 title: Läxförhör – Periodiska systemet och kemisk bindning
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/laxforhor-periodiska-systemet.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxan som PDF</b><br>skriv ut eller ladda ner</span></a></div>
+
 Försök svara själv först. Klicka på en fråga för att se svaret.
 
 ## 1. Atomens uppbyggnad

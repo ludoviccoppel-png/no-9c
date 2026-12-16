@@ -1,6 +1,8 @@
 ---
 title: Läxförhör – kemisk bindning, salter, löslighet
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/laxforhor-salter.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxan som PDF</b><br>skriv ut eller ladda ner</span></a></div>
+
 Försök svara själv först. Klicka på en fråga för att se svaret.
 
 *På läxförhöret har ni tillgång till periodiska systemet och [tabellerna över joner, syror och baser](06-joner-och-periodiska-systemet.html).*

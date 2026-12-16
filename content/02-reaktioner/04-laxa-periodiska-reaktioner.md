@@ -1,6 +1,8 @@
 ---
 title: Läxa – Periodiska systemet och kemiska reaktioner
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/laxa-periodiska-systemet-och-reaktioner.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxan som PDF</b><br>skriv ut eller ladda ner</span></a></div>
+
 Två repetitionsblad: först periodiska systemet och kemisk bindning, sedan kemiska reaktioner.
 
 ## Del 1: Periodiska systemet och kemisk bindning
