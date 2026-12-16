@@ -1,7 +1,7 @@
 ---
 title: 3. Kemisk bindning
 ---
-> **Film och övning:** [Kemiska bindningar](https://www.youtube.com/watch?v=Lapl-CgGgk4) · [Google-formulär](https://docs.google.com/forms/d/e/1FAIpQLSf6sizuwx06exv70OJ9wviOVjPhX4N1oGxTXaYFuhViK7vJrw/viewform?usp=preview)
+<div class="bok-rad"><div class="bok"><img src="https://www.gleerups.se/gleerups/product/34379/image-thumb__34379__gleerupsProductDetails/51109060-O.e6a55647.avif" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 260–266</span></div><a class="bok bok-form" href="https://docs.google.com/forms/d/e/1FAIpQLSf6sizuwx06exv70OJ9wviOVjPhX4N1oGxTXaYFuhViK7vJrw/viewform" target="_blank" rel="noopener"><span style="font-size:1.6rem">📝</span><span><b>Svara på frågorna</b><br>Google Formulär</span></a><a class="bok bok-form" href="https://www.youtube.com/watch?v=Lapl-CgGgk4" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Kemiska bindningar</b><br>YouTube</span></a></div>
 
 Det är bara ädelgaserna som finns som ensamma, fria atomer. I alla andra ämnen sitter atomer eller joner ihop i grupper. Det som håller ihop dem kallas **bindningar**. Utan bindningar skulle allt i världen vara ett enda stort gasmoln.
 
