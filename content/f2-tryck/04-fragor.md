@@ -13,3 +13,7 @@ Svara först själv – klicka sedan på frågan för att se ett lösningsförsl
 <details><summary>8. En kloss med tyngden 60 N står på en yta på 0,02 m². Hur stort är trycket?</summary>p = F / A = 60 / 0,02 = <b>3 000 Pa = 3 kPa</b>.</details>
 <details><summary>9. Hur stort är vattentrycket (utöver lufttrycket) på 5 meters djup?</summary>Ca 10 kPa per meter: 5 · 10 = <b>50 kPa</b>.</details>
 <details><summary>10. Varför sjunker du mindre ner i snön med snöskor än med vanliga kängor?</summary>Snöskorna har mycket större yta. Samma tyngd fördelas på en större yta, så <b>trycket</b> mot snön blir mindre.</details>
+
+## Läxförhör med AI-bedömning
+
+<!--LAX tryck7-->

@@ -34,4 +34,6 @@ title: Det här ska du kunna
 ## Träna
 
 - [Frågor om tryck](04-fragor.html) med lösningsförslag
-- [Läxförhör kraft och rörelse](../f1-mekanik/01-laxforhor.html) – AI-läxförhöret innehåller också frågor om tryck
+- AI-läxförhöret om tryck nedan: klicka på kortet, svara, få ditt svar bedömt och ställ följdfrågor.
+
+<!--LAX tryck7-->

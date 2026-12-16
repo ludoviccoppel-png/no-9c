@@ -1,4 +1,4 @@
-// Läxförhörsfrågor (från biologi-lgc.vercel.app, src/lax-data.js)
+// Läxförhörsfrågor (från biologi-lgc.vercel.app, src/lax-data.js; tryck7 skriven för no-9c)
 const LAX_DATA = {
  "periodiska9": [
   {
@@ -1507,6 +1507,184 @@ const LAX_DATA = {
    "points": 3,
    "text": "En fallskärmshoppare faller först snabbare och snabbare men når sedan en konstant fart. Förklara med krafter varför, och vad är nettokraften när farten är konstant?",
    "modelAnswer": "1 p: Först är tyngdkraften större än luftmotståndet, så hopparen accelererar nedåt. 1 p: Luftmotståndet ökar med farten tills det är lika stort som tyngdkraften. 1 p: Då är nettokraften noll, accelerationen noll och farten konstant (Newtons första lag)."
+  }
+ ],
+ "tryck7": [
+  {
+   "id": "tryck7-1",
+   "type": "open",
+   "points": 1,
+   "text": "Vad beror tryck på?",
+   "modelAnswer": "Tryck beror på kraftens storlek och på hur stor yta kraften fördelas på. Tryck = kraft / area."
+  },
+  {
+   "id": "tryck7-2",
+   "type": "mc",
+   "points": 1,
+   "text": "Vilken enhet har tryck?",
+   "opts": {
+    "A": "newton (N)",
+    "B": "pascal (Pa)",
+    "C": "newtonmeter (Nm)",
+    "D": "m/s²"
+   },
+   "correct": "B"
+  },
+  {
+   "id": "tryck7-3",
+   "type": "open",
+   "points": 2,
+   "text": "Du trycker en vässad penna mot fingret med samma kraft, först med den platta änden och sedan med spetsen. Varför gör spetsen mer ont?",
+   "modelAnswer": "Spetsen har mycket mindre yta. Samma kraft på en mindre yta ger ett högre tryck."
+  },
+  {
+   "id": "tryck7-4",
+   "type": "open",
+   "points": 2,
+   "text": "En låda med tyngden 200 N står på en yta på 0,5 m². Hur stort är trycket? Visa uträkningen.",
+   "modelAnswer": "p = F / A = 200 N / 0,5 m² = 400 Pa."
+  },
+  {
+   "id": "tryck7-5",
+   "type": "mc",
+   "points": 1,
+   "text": "Hur många pascal är 1 kPa?",
+   "opts": {
+    "A": "10 Pa",
+    "B": "100 Pa",
+    "C": "1 000 Pa",
+    "D": "1 000 000 Pa"
+   },
+   "correct": "C"
+  },
+  {
+   "id": "tryck7-6",
+   "type": "open",
+   "points": 2,
+   "text": "Varför sjunker du mindre ner i snön med snöskor än med vanliga kängor?",
+   "modelAnswer": "Snöskorna har större yta. Samma tyngd fördelas på en större yta, så trycket mot snön blir mindre."
+  },
+  {
+   "id": "tryck7-7",
+   "type": "open",
+   "points": 2,
+   "text": "Vad avgör hur stort trycket är i en vätska, till exempel i en simbassäng?",
+   "modelAnswer": "Djupet (och vätskans densitet). Trycket ökar ju djupare man kommer och verkar åt alla håll. Det beror inte på hur bred bassängen är eller hur mycket vatten det finns totalt."
+  },
+  {
+   "id": "tryck7-8",
+   "type": "mc",
+   "points": 1,
+   "text": "Ungefär hur mycket ökar vattentrycket för varje meter djupare du dyker?",
+   "opts": {
+    "A": "ca 1 Pa",
+    "B": "ca 10 kPa",
+    "C": "ca 100 kPa",
+    "D": "Det ändras inte"
+   },
+   "correct": "B"
+  },
+  {
+   "id": "tryck7-9",
+   "type": "open",
+   "points": 1,
+   "text": "Hur stort är vattentrycket (utöver lufttrycket) på 5 meters djup?",
+   "modelAnswer": "Ungefär 10 kPa per meter: 5 · 10 = 50 kPa."
+  },
+  {
+   "id": "tryck7-10",
+   "type": "open",
+   "points": 2,
+   "text": "Förklara hur ett vattentorn kan ge tryck i kranarna i husen runt omkring.",
+   "modelAnswer": "Vattentornet står högre än husen. Vattnet i tornet och ledningarna fungerar som kommunicerande kärl, och trycket i en vätska beror på höjden/djupet. Höjdskillnaden mellan vattenytan i tornet och kranen ger ett tryck som pressar ut vattnet."
+  },
+  {
+   "id": "tryck7-11",
+   "type": "open",
+   "points": 2,
+   "text": "Varför är det lättare att lyfta en sten under vatten än på land?",
+   "modelAnswer": "Vattentrycket ökar med djupet och verkar åt alla håll, så vattnet trycker mer underifrån än ovanifrån. Det ger en lyftkraft uppåt (Arkimedes princip) som är lika stor som tyngden av det vatten stenen tränger undan."
+  },
+  {
+   "id": "tryck7-12",
+   "type": "mc",
+   "points": 1,
+   "text": "Arkimedes princip: lyftkraften på ett föremål i vatten är lika stor som …",
+   "opts": {
+    "A": "föremålets egen tyngd",
+    "B": "tyngden av det vatten som föremålet tränger undan",
+    "C": "vattentrycket vid ytan",
+    "D": "föremålets volym"
+   },
+   "correct": "B"
+  },
+  {
+   "id": "tryck7-13",
+   "type": "mc",
+   "points": 1,
+   "text": "Vad är normalt lufttryck vid havsytan?",
+   "opts": {
+    "A": "ca 1 013 Pa",
+    "B": "ca 100 hPa",
+    "C": "ca 1 013 hPa",
+    "D": "ca 10 kPa"
+   },
+   "correct": "C"
+  },
+  {
+   "id": "tryck7-14",
+   "type": "open",
+   "points": 2,
+   "text": "Hur ändras lufttrycket när du klättrar upp på ett högt berg? Förklara varför.",
+   "modelAnswer": "Lufttrycket blir lägre, eftersom det finns mindre luft ovanför dig som trycker."
+  },
+  {
+   "id": "tryck7-15",
+   "type": "mc",
+   "points": 1,
+   "text": "Vilket instrument används för att mäta lufttryck?",
+   "opts": {
+    "A": "Dynamometer",
+    "B": "Termometer",
+    "C": "Barometer",
+    "D": "Hygrometer"
+   },
+   "correct": "C"
+  },
+  {
+   "id": "tryck7-16",
+   "type": "open",
+   "points": 2,
+   "text": "Förklara vad som menas med övertryck och undertryck. Ge ett exempel på vardera.",
+   "modelAnswer": "Övertryck är högre tryck än lufttrycket runt omkring, t.ex. i ett uppumpat cykeldäck. Undertryck är lägre tryck än lufttrycket, t.ex. när man suger i ett sugrör eller i en vakuumförpackning."
+  },
+  {
+   "id": "tryck7-17",
+   "type": "open",
+   "points": 2,
+   "text": "Varför sjunker trycket i ett cykeldäck när det blir kallt ute?",
+   "modelAnswer": "När luften blir kallare rör sig luftpartiklarna långsammare och studsar mindre hårt och mindre ofta mot däckets insida. Då blir trycket lägre."
+  },
+  {
+   "id": "tryck7-18",
+   "type": "open",
+   "points": 2,
+   "text": "Hur kan ett flygplan flyga? Använd orden undertryck och övertryck.",
+   "modelAnswer": "Vingen är formad så att luften strömmar snabbare över vingen än under. Där luften rör sig snabbare blir trycket lägre: undertryck ovanför och övertryck under vingen. Tryckskillnaden ger en lyftkraft uppåt."
+  },
+  {
+   "id": "tryck7-19",
+   "type": "open",
+   "points": 2,
+   "text": "När man duschar dras duschdraperiet ofta in mot kroppen. Vad kan det bero på?",
+   "modelAnswer": "Vattnet och luften strömmar nedåt inne i duschen och drar med sig luft. Där luften rör sig fortare blir trycket lägre (undertryck). Det högre lufttrycket utanför trycker in draperiet."
+  },
+  {
+   "id": "tryck7-20",
+   "type": "open",
+   "points": 3,
+   "text": "När man öppnar frysen, tar ut något och stänger igen hörs ofta ett pysande ljud, och det bildas is på insidan. Förklara.",
+   "modelAnswer": "Varm, fuktig luft kommer in när dörren är öppen. När dörren stängs kyls luften, trycket sjunker och det blir undertryck i frysen. Luft utifrån pyser in genom tätningen tills trycket är lika. Fukten i luften fryser till is på de kalla väggarna."
   }
  ]
 };
