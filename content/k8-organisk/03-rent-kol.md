@@ -1,7 +1,7 @@
 ---
 title: Rent kol
 ---
-<div class="bok"><img src="https://www.gleerups.se/gleerups/product/34379/image-thumb__34379__gleerupsProductDetails/51109060-O.e6a55647.avif" alt="Omslag: Titano Kemi" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 180–183</span></div>
+<div class="bok"><img src="https://www.gleerups.se/gleerups/product/34379/image-thumb__34379__gleerupsProductDetails/51109060-O.e6a55647.avif" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 180–183</span></div>
 
 Kol är ett grundämne (C). Kolatomer kan binda sig till varandra på olika sätt, och därför finns rent kol i flera former med helt olika egenskaper.
 

@@ -42,6 +42,8 @@ SUBJ = {'kemi': ('KA 9C Kemi', 'KA 9C – Kemi', 'index.html'),
         'kemi8': ('KA 8D Kemi', 'KA 8D – Kemi', 'kemi8d.html')}
 CLASS = {'kemi': 'KA 9C', 'bio': 'KA 9C', 'fys': 'KA 7B', 'kemi8': 'KA 8D'}
 SITE = 'KA 9C – Kemi'
+import hashlib as _h
+CSS_V = _h.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'style.css'), 'rb').read()).hexdigest()[:8]
 
 # Interaktiva läxförhör (biologi-lgc): <!--LAX ämne1 ämne2-->
 LAX_CARDS = {
@@ -185,7 +187,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj=('
 <html lang="sv"{attr}><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title) if title == site else html.escape(title) + " – " + site}</title>
-<link rel="stylesheet" href="{prefix}style.css">
+<link rel="stylesheet" href="{prefix}style.css?v={CSS_V}">
 <link rel="icon" href="{prefix}img/favicon.svg">
 <script>{js}</script>
 </head><body style="--c:{color}">
