@@ -4,7 +4,8 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = {
     # egen PDF från läraren:     '02-reaktioner/03-laxa-reaktionsformler.html': 'laxa-reaktionsformler',
-    # 04-laxa-periodiska-reaktioner = lärarens egen PDF (arbetsblad-periodiska-systemet-och-bindning.pdf)
+    # Blad 1 på 04-sidan = lärarens egen PDF (arbetsblad-periodiska-systemet-och-bindning.pdf)
+    '02-reaktioner/04-laxa-periodiska-reaktioner.html': ('laxa-kemiska-reaktioner', 'Kemiska reaktioner'),
     '01-periodiska/01-laxforhor.html': 'laxforhor-periodiska-systemet',
     '06-salter/01-laxforhor.html': 'laxforhor-salter',
 }
@@ -21,7 +22,7 @@ with sync_playwright() as p:
             slug, start = slug
             pg.evaluate('''s => { const h=[...document.querySelectorAll('main h2')].find(e=>e.textContent.trim().startsWith(s));
               let n=document.querySelector('main h1').nextElementSibling; while(n && n!==h){const x=n.nextElementSibling; n.remove(); n=x;}
-              if(h){document.querySelector('main h1').textContent=h.textContent.trim().replace(/^Läxa \\d+: /,'Läxa – '); h.remove();} }''', start)
+              if(h){document.querySelector('main h1').textContent='Läxa – '+h.textContent.trim(); h.remove();} }''', start)
         pg.emulate_media(media='print')
         pg.pdf(path=os.path.join(ROOT, 'pdf', slug + '.pdf'), format='A4', print_background=True,
                margin={'top': '15mm', 'bottom': '15mm', 'left': '14mm', 'right': '14mm'},
