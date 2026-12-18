@@ -1,0 +1,15 @@
+---
+title: Ekosystemtjänster
+---
+📺 Film: [Ekologi – Lektion 5: Ekosystemtjänster (YouTube)](https://www.youtube.com/watch?v=sVHw5pCw0mI)
+
+**Ekosystemtjänster** är allt vi får från naturens ekosystem som vi behöver för att samhället ska fungera och för att vi ska må bra – från rent dricksvatten till luften vi andas.
+
+![Fyra sorters ekosystemtjänster](../img/bio_ekosystemtjanster.svg)
+
+- **Försörjande tjänster (produkter):** förnybara resurser som **mat** (fisk, grödor), **trä**, **bomull** och dricksvatten.
+- **Reglerande tjänster:** naturen håller miljön i balans, t.ex. **pollinering** (bin och andra insekter hjälper växter att bilda frukt), **fotosyntesen** (ger syre) och **våtmarker** som renar vatten och fångar upp miljögifter.
+- **Stödjande tjänster:** grundläggande processer som **nedbrytning** – bakterier och svampar ser till att ämnen går runt i kretslopp så att jorden förblir bördig.
+- **Kulturella tjänster:** upplevelser som är bra för vår fysiska och psykiska hälsa, t.ex. **friluftsliv** i skogen eller ett dopp i en ren sjö.
+
+Se också RESONERA-uppgiften [Ekosystemtjänster](../00a-resonera/03-ekosystemtjanst.html).

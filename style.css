@@ -187,7 +187,11 @@ html[data-subj="kemi8"] .subj-switch .sw-kemi8 { background: #6b4fc0; color: #ff
 html[data-subj="kemi"] nav.side details.sec:not(.s-kemi),
 html[data-subj="bio"] nav.side details.sec:not(.s-bio),
 html[data-subj="fys"] nav.side details.sec:not(.s-fys),
-html[data-subj="kemi8"] nav.side details.sec:not(.s-kemi8) { display: none; }
+html[data-subj="kemi8"] nav.side details.sec:not(.s-kemi8),
+html[data-subj="bio7"] nav.side details.sec:not(.s-bio7),
+html[data-subj="bio8"] nav.side details.sec:not(.s-bio8) { display: none; }
+html[data-subj="bio7"] .subj-switch .sw-bio7 { background: #3f9a4f; color: #fff !important; }
+html[data-subj="bio8"] .subj-switch .sw-bio8 { background: #2a8a6a; color: #fff !important; }
 @media (max-width: 860px) { .subj-switch { flex-wrap: wrap; } }
 .bok { display: inline-block; margin: 0 0 1rem; padding: .45rem .9rem; border: 1px solid var(--line); border-left: 5px solid var(--c, #2b7bb9); border-radius: 8px; background: #fffdf3; font-size: .98rem; }
 .bok { display: inline-flex; align-items: center; gap: .8rem; }
