@@ -1,6 +1,8 @@
 ---
 title: Planera en systematisk undersökning
 ---
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=8hv2N29wVjk" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Förstå kunskapskraven</b><br>Frågeställningar för systematiska undersökningar i kemi</span></a></div>
+
 En bra planering är så tydlig att en klasskamrat kan göra exakt samma försök och få jämförbara resultat. Ta med:
 
 1. **Frågeställning** – en fråga som går att undersöka med ett försök. *Hur påverkar … ?*
