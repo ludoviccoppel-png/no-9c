@@ -1,6 +1,8 @@
 ---
 title: Tryck i gaser – lufttryck
 ---
+<div class="bok-rad"><div class="bok"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7FMlpjOrSgJ2PqrLF4NXlx6UIKNh9cIxe6DiAWn0zw&amp;s=10" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 63</span></div></div>
+
 Precis som vätskor trycker luften i atmosfären på allt som finns under den.
 
 - Atmosfären är ungefär **100 km** tjock. Lufttrycket är högst vid jordytan; **normalt lufttryck vid havsytan är 1 013 hPa** (ca 100 kPa).
