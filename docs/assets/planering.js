@@ -95,7 +95,10 @@
       const tbl = doc.querySelector("table");
       const upd = (tblHtml.match(/<!--\s*uppdaterad:\s*([^>]*?)\s*-->/) || [])[1];
       tbl.className = "vp";
+      const SITE = "https://ludoviccoppel-png.github.io/no-9c/";
       tbl.querySelectorAll("a").forEach(a => {
+        const h0 = a.getAttribute("href") || "";
+        if (h0.startsWith(SITE)) { a.href = prefix + h0.slice(SITE.length); a.classList.add("site"); return; }
         const r = (el.dataset.book === "7b" ? resolve7b : el.dataset.book === "8d" ? resolve8d : resolve)(a.getAttribute("href") || "", pages, prefix);
         if (!r) { a.target = "_blank"; a.rel = "noopener"; return; }
         if (r.url) { a.href = r.url; a.classList.add("site"); return; }
