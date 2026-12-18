@@ -1,6 +1,8 @@
 ---
 title: Newtons rörelselagar
 ---
+<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Fysik, sid. 55</span></div></div>
+
 ## Den resulterande kraften
 
 När flera krafter verkar på ett föremål ändras dess hastighet som om det bara påverkades av **en** kraft – summan av alla krafterna. Summan kallas den **resulterande kraften** eller **resultanten**. För boken på bordet är resultanten noll: normalkraften uppåt är lika stor som tyngdkraften nedåt.

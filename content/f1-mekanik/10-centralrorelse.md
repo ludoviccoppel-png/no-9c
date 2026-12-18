@@ -1,6 +1,8 @@
 ---
 title: Centralrörelse
 ---
+<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Fysik, sid. 57</span></div></div>
+
 En **centralrörelse** är när ett föremål rör sig i en cirkelbana runt en mittpunkt – t.ex. en slägga som snurras, en karusell eller månen runt jorden.
 
 Hela tiden verkar en kraft **in mot mitten** av cirkeln. Den kallas **centripetalkraft**. Utan den skulle föremålet inte svänga utan fortsätta rakt fram.

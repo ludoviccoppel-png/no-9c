@@ -1,6 +1,8 @@
 ---
 title: Fritt fall
 ---
+<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Fysik, sid. 42–43</span></div></div>
+
 ## Olikformig rörelse
 
 En rörelse där farten ändras kallas **olikformig**. Vid **acceleration** ökar farten, vid **retardation** minskar den. Accelerationen mäts i **m/s²** och visar hur mycket farten ändras varje sekund.

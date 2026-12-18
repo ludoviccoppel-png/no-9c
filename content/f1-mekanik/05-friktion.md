@@ -1,7 +1,7 @@
 ---
 title: Friktion
 ---
-📺 [Begreppa – Vad är friktion?](https://app.begreppa.se/videos/fysik/krafter-och-rorelser/vad-ar-friktion)
+<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Fysik, sid. 46–47 och 52–53</span></div><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/krafter-och-rorelser/vad-ar-friktion" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad är friktion?</b><br>Begreppa</span></a></div>
 
 Så fort två ytor glider mot varandra uppstår **friktion** – en kraft som motverkar rörelsen. När du bromsar på cykeln styr du hur stor friktionen blir mellan bromsen och hjulet. Utan friktion skulle du inte kunna bromsa – och inte heller gå, eftersom skorna skulle glida.
 

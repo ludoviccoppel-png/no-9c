@@ -1,6 +1,8 @@
 ---
 title: Kraft
 ---
+<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Fysik, sid. 45</span></div></div>
+
 ## Vad är en kraft?
 
 - En kraft kan **ändra hastigheten** eller **formen** på ett föremål.

@@ -1,6 +1,8 @@
 ---
 title: Tyngdpunkt och stödyta
 ---
+<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Fysik, sid. 48</span></div></div>
+
 ## Tyngdpunkt
 
 I fysiken använder vi ofta **modeller** – förenklingar av verkligheten som ändå förklarar det vi ser i experiment tillräckligt bra. Ofta är det enklare att beskriva ett föremål som en enda punkt där all massa finns. Den punkten är föremålets masscentrum och kallas **tyngdpunkt**. Tyngdkraften ritas alltid från tyngdpunkten.

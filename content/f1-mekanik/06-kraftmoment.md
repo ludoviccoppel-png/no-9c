@@ -1,7 +1,7 @@
 ---
 title: Kraftmoment (vridmoment)
 ---
-📺 [Begreppa – Hävstångsprincipen](https://app.begreppa.se/videos/fysik/krafter-och-rorelser/havstangsprincipen)
+<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Fysik, sid. 56</span></div><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/krafter-och-rorelser/havstangsprincipen" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hävstångsprincipen</b><br>Begreppa</span></a></div>
 
 När du skruvar åt en mutter beror vridningen både på **hur stor kraft** du använder och **hur långt från muttern** du håller. Ju längre bort från muttern, desto större **vridmoment** – och desto hårdare kan du dra åt. Av samma skäl ska du hålla en hammare längst ut på skaftet när du vill slå i en spik hårt.
 
