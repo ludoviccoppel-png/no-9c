@@ -37,12 +37,12 @@ SECTIONS = {
     'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
     'f2-tryck':      ('Tryck', '#2a8ab0', 'fys'),
 }
-SUBJ = {'kemi': ('KA 9C Kemi', 'KA 9C – Kemi', 'index.html'),
-        'bio':  ('KA 9C Biologi', 'KA 9C – Biologi', 'biologi.html'),
-        'fys':  ('KA 7B Fysik', 'KA 7B – Fysik', 'fysik.html'),
-        'kemi8': ('KA 8D Kemi', 'KA 8D – Kemi', 'kemi8d.html')}
-CLASS = {'kemi': 'KA 9C', 'bio': 'KA 9C', 'fys': 'KA 7B', 'kemi8': 'KA 8D'}
-SITE = 'KA 9C – Kemi'
+SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
+        'bio':  ('9C Biologi', '9C – Biologi', 'biologi.html'),
+        'fys':  ('7B Fysik', '7B – Fysik', 'fysik.html'),
+        'kemi8': ('8D Kemi', '8D – Kemi', 'kemi8d.html')}
+CLASS = {'kemi': '9C', 'bio': '9C', 'fys': '7B', 'kemi8': '8D'}
+SITE = '9C – Kemi'
 import hashlib as _h
 CSS_V = _h.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'style.css'), 'rb').read()).hexdigest()[:8]
 
@@ -178,7 +178,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj=('
         js = f"try{{localStorage.setItem('no9c-subj','{subj[0]}')}}catch(e){{}}"
         attr = f' data-subj="{subj[0]}"'
     else:  # sida som delas av flera ämnen: visa menyn för det ämne man senast valde
-        site = 'KA 9C – NO' if 'kemi8' not in subj else 'Kemi'
+        site = '9C – NO' if 'kemi8' not in subj else 'Kemi'
         allowed = ",".join("'" + x + "'" for x in subj)
         js = (f"var a=[{allowed}],s=a[0];try{{var t=localStorage.getItem('no9c-subj');if(a.indexOf(t)>=0)s=t}}catch(e){{}};"
               "document.documentElement.setAttribute('data-subj',s)")
@@ -257,7 +257,7 @@ def build():
             cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{html.escape(s["name"])}</a></h2><ul>{lis}</ul></section>'
         amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten'}[subj]
         if subj == 'kemi8':
-            intro = ('<p class="lead">Här finns kemiavsnitten från KA 8D:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
+            intro = ('<p class="lead">Här finns kemiavsnitten från 8D:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
                      'Avsnittet om periodiska systemet och RESONERA/UNDERSÖKA är samma som för 9C.</p>'
                      '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
@@ -265,7 +265,7 @@ def build():
                      '<a href="k8-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         elif subj == 'fys':
-            intro = ('<p class="lead">Här finns fysikavsnitten från KA 7B:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
+            intro = ('<p class="lead">Här finns fysikavsnitten från 7B:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster.</p>'
                      '<p class="note">Filmerna från Begreppa kräver inloggning via skolan.</p>'
                      '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-7b.html" data-book="7b">Laddar veckans planering …</div>'

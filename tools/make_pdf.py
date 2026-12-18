@@ -26,7 +26,7 @@ with sync_playwright() as p:
         pg.pdf(path=os.path.join(ROOT, 'pdf', slug + '.pdf'), format='A4', print_background=True,
                margin={'top': '15mm', 'bottom': '15mm', 'left': '14mm', 'right': '14mm'},
                display_header_footer=True, header_template='<span></span>',
-               footer_template='<div style="font-size:8px;width:100%;text-align:center;color:#888">KA 9C Kemi – sida <span class="pageNumber"></span> av <span class="totalPages"></span></div>')
+               footer_template='<div style="font-size:8px;width:100%;text-align:center;color:#888">9C Kemi – sida <span class="pageNumber"></span> av <span class="totalPages"></span></div>')
         print(slug, 'ok')
     b.close()
 srv.shutdown()
