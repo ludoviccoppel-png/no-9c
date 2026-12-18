@@ -1,6 +1,8 @@
 ---
 title: Arbetshäfte kraft och rörelse
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/arbetshafte-kraft-och-rorelse.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Häftet som PDF</b><br>skriv ut eller ladda ner</span></a></div>
+
 Arbetshäftet hör till avsnittet. Läs teorin på sidorna i menyn (länkarna under varje rubrik), svara på frågorna i ditt häfte och **klicka sedan på frågan för att se lösningsförslaget**.
 
 ## Kraft och tyngdkraft
