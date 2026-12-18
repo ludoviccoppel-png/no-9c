@@ -1,0 +1,19 @@
+---
+title: Prov biologi åk 7
+---
+Provet handlar om **ekologi och evolution** och har två delar.
+
+## Del 1 – begrepp och förklaringsmodeller (specifikt för biologi)
+
+- **Evolution:** [Läxförhör evolution](../b7-evolution/01-laxforhor.html) · [Sammanfattning evolution](../b7-evolution/02-sammanfattning.html)
+- **Ekologi:** [Läxförhör ekologi](../b7-ekologi/01-laxforhor.html) · [Sammanfattning ekologi](../b7-ekologi/02-sammanfattning.html)
+- Träna med [övningsprovet](05-ovningsprov.html). Påståendena och de öppna frågorna kommer att vara helt andra på provet, men de testar samma kunskaper.
+
+Del 1 har flervalsfrågor där 1–4 påståenden kan stämma, och öppna frågor där du svarar med hela meningar och biologiska begrepp.
+
+## Del 2 – systematisk undersökning och naturvetenskapligt resonemang
+
+Här testas om du kan planera, förbättra och analysera en undersökning samt resonera naturvetenskapligt. De två förmågorna kommer ni att arbeta vidare med i både kemi och fysik.
+
+- Exempel på planeringsuppgifter: [Planera en undersökning](../f0b-planera/01-planera-en-undersokning.html) · [Uppgifter](../f0b-planera/02-uppgifter.html)
+- Resonera kring biologisk mångfald: [Hotet mot pollinerarna](../f0a-resonera/02-hotet-mot-pollinerarna.html)
