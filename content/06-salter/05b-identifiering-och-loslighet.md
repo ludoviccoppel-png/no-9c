@@ -1,7 +1,7 @@
 ---
 title: 3. Identifiering och löslighet
 ---
-<div class="bok-rad"><div class="bok"><img src="https://www.gleerups.se/gleerups/product/34379/image-thumb__34379__gleerupsProductDetails/51109060-O.e6a55647.avif" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 58–64 (Blandningar)</span></div><a class="bok bok-form" href="https://naturvetenskap.se/kemi/hogstadiekemi/blandningar/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🔗</span><span><b>Lösningar och blandningar</b><br>naturvetenskap.se (åk 7)</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="https://www.gleerups.se/gleerups/product/34379/image-thumb__34379__gleerupsProductDetails/51109060-O.e6a55647.avif" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 42–51 (Blandningar)<br>sid. 136–137 (Kemiskt detektivarbete)</span></div><a class="bok bok-form" href="https://naturvetenskap.se/kemi/hogstadiekemi/blandningar/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🔗</span><span><b>Lösningar och blandningar</b><br>naturvetenskap.se (åk 7)</span></a></div>
 
 ## Rena ämnen och blandningar
 
@@ -9,7 +9,7 @@ Ett **rent ämne** innehåller bara en sorts byggstenar. Det kan vara ett grund�
 
 Innehåller något två eller flera ämnen kallas det en **blandning**. I naturen är rena ämnen ovanliga. Luft, havsvatten och jord är blandningar.
 
-Kranvatten är rent i vardaglig mening: det är fritt från smuts och farliga bakterier. Men kemiskt rent är det inte, eftersom det innehåller små mängder lösta salter och kalk. Därför bildas vita avlagringar på kranar och duschmunstycken. Vatten som renats från salter kallas **destillerat vatten**. Det används i laborationer, ångstrykjärn och bilbatterier.
+Kranvatten är rent i vardaglig mening: det är fritt från smuts och farliga bakterier. Men kemiskt rent är det inte, eftersom det innehåller små mängder lösta salter och kalk. Därför bildas vita avlagringar på kranar och duschmunstycken. Vatten som renats från salter kallas **destillerat vatten**. Det används i vissa kemiska experiment, i ångstrykjärn och i bilbatterier.
 
 Det finns tre sorters blandningar:
 
@@ -31,7 +31,7 @@ Det finns tre sorters blandningar:
 - Ett ämne som löser ett annat ämne kallas **lösningsmedel**. Vatten löser salt, socker och alkohol. Aceton och lacknafta löser fett och färger som inte är vattenlösliga.
 - Även metaller kan lösa sig i varandra. En blandning av sammansmälta metaller kallas **legering**. Brons är till exempel en legering av koppar och tenn.
 
-## Salter och löslighet – Salter I
+## Salter och löslighet
 
 Salter är kemiska ämnen som består av positiva och negativa joner. Jonerna sitter ihop med starka jonbindningar på grund av den elektriska kraften. I fast form sitter jonerna fast, även om de vibrerar kring en bestämd position. I vattnet frigörs jonerna när de upplöses till en jonlösning som kan leda ström.
 
@@ -41,39 +41,9 @@ Om två saltlösningar (som är lättlösliga i vatten) blandas med varandra kan
 
 ![Silvernitrat + kopparklorid ger en vit fällning av silverklorid](../img/fallning.svg)
 
-### Fällningsförsök
+## Identifiera ett okänt salt
 
-**Syfte:** Syftet med laboration är att undersöka om det blir en fällning eller ej när man blandar olika saltlösningar.
-
-Ni har tillgång till olika salter som ni ska lösa upp vatten och sedan blanda med två färdiga saltlösningar:
-
-- Silvernitrat
-- Bariumklorid
-
-**Riskanalys:** Bariumjoner är giftiga och kopparjoner är miljöfarliga. Dessa får därför inte hällas ut i avloppet, utan måste tas om hand i särskilt kärl. Samtliga saltlösningar hälls ut i särskilt kärl.
-
-**Metod**
-
-1. Häll i ett halvt sked salt i ett provrör. Gör detsamma i ett annat provrör (samma salt). Ni kommer behöva gå till burken där saltet finns och sedan gå tillbaka till eran bänk. Ni gör ett försök med ett salt innan ni hämtar ett nytt. Alla börjar med olika salter.
-2. Fyll på med vatten och blanda väl så att allt salt löser sig. Om saltet inte löser sig antecknar du det och gå direkt vidare till nästa salt.
-3. Se till att ha koll på vilket salt som ligger i vilket provrör på provställningen.
-4. Tillsätt några droppar silvernitrat i det ena röret och bariumklorid i det andra. Se till att ha koll på vilket provrör som har respektive saltlösning.
-5. Anteckna dina observationer. Bildas det en fällning?
-6. Fortsätt och gör om allting med ett annat salt.
-
-**Resultat:** Gör en tabell med dina olika salter, en kolumn där du kryssar om saltet löste sig i vattnet, och två extra kolumner där du kryssar om det bildas en fällning med silvernitrat respektive bariumklorid.
-
-| Salt | Löste sig i vatten | Fällning med silvernitrat | Fällning med bariumklorid |
-|---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
-
-**Slutsats:** Dra någon slutsats. När blir det fällning? När blir det inte fällning? Vilka salter är inte lösliga i vatten?
-
-## Identifiera ett okänt salt – Salter II
-
-Här ska ni skriva en planering för att identifiera ett okänt salt.
+Ett salt består av en positiv och en negativ jon. Med två enkla test kan man ta reda på vilka joner ett okänt salt innehåller.
 
 ### Den positiva jonen – lågfärg
 
@@ -96,7 +66,7 @@ Ett annat sätt att testa salters lågfärg är att lägga salterna i alkohol oc
 
 ### Den negativa jonen – fällningsförsök
 
-För att testa vilken negativ jon som ingår i saltet så kan man göra ett fällningsförsök såsom ni gjorde på förra labben. Tabellen nedan visar om det blir en fällning med silvernitrat eller bariumklorid beroende på vilken negativ jon som ingår i saltet.
+För att testa vilken negativ jon som ingår i saltet så kan man göra ett fällningsförsök: man löser saltet i vatten och tillsätter några droppar silvernitrat respektive bariumklorid. Tabellen nedan visar om det blir en fällning med silvernitrat eller bariumklorid beroende på vilken negativ jon som ingår i saltet.
 
 ![Vilken negativ jon ger fällning med silvernitrat och bariumklorid?](../img/salt_fallningstest.svg)
 
@@ -106,23 +76,6 @@ För att testa vilken negativ jon som ingår i saltet så kan man göra ett fäl
 | Kloridjon Cl⁻ | Fällning (silverklorid) | – |
 | Sulfatjon SO₄²⁻ | – | Fällning (bariumsulfat) |
 | Nitratjon NO₃⁻ | – | – |
-
-### Uppgift: planera undersökningen
-
-Du får ett okänt salt.
-
-Uppgiften går ut på att du ska skriva en detaljerad metod i vilken du även beskriver vilken utrustning du använder för att ta reda på vilket salt du har fått.
-
-Du har tillgång till det okända saltet, provrör, silvernitrat, bariumklorid och vatten samt urglas, metanol och tändstickor.
-
-- Du ska beskriva vad du gör för att ta reda på vilken positiv jon som ingår i ditt okända salt (se bilderna och tabellen överst).
-- Du ska beskriva vad du gör för att ta reda på vilken negativ jon som ingår i ditt okända salt (se fällningsförsök och tabellen därav för att testa din saltlösning med några droppar av silvernitrat och bariumklorid).
-
-För högre nivå ska du även i metoden beskriva vad som händer när det sker en fällning eller ej samt vilka salter som ej löser sig i vattnet.
-
-Du ska även använda 4*2 referensprovrör med kopparkarbonat, kopparklorid, kopparsulfat och kopparnitrat i vilka du tillsätter silvernitrat och bariumklorid.
-
-**Skriv på classroom.**
 
 ## Testa dig själv
 
