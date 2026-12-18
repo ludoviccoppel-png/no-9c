@@ -33,7 +33,7 @@ SECTIONS = {
     'f00-planering': ('Planering', '#e0b43a', 'fys'),
     'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
     'f0a-resonera':  ('RESONERA', '#b0428f', 'fys'),
-    'f0b-planera':   ('PLANERA', '#c99a12', 'fys'),
+    'f0b-planera':   ('UNDERSÖKA', '#c99a12', 'fys'),
     'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
     'f2-tryck':      ('Tryck', '#2a8ab0', 'fys'),
 }
