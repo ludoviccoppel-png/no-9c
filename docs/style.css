@@ -160,6 +160,12 @@ table.vp .red { color: #c0392b; }
 table.vp a.site { font-weight: 600; }
 .onenote-only { border-bottom: 1px dashed #8a97a8; cursor: help; }
 .vp-title { font-weight: 700; margin: .3rem 0 .4rem; }
+.vp-exams { margin-top: .9rem; }
+.vp-exams ul { list-style: none; padding: 0; margin: .2rem 0 0; }
+.vp-exams li { padding: .35rem 0; border-bottom: 1px solid #eef1f4; }
+.vp-days { display: inline-block; min-width: 6.5rem; font-weight: 700; color: #2b7bb9; }
+.vp-days.soon { color: #c0392b; }
+.vp-date { color: var(--muted); font-size: .85rem; margin-left: .3rem; }
 .vp-upd { font-size: .8rem; color: var(--muted); margin-top: .4rem; }
 .week-box { border: 1px solid var(--line); border-left: 6px solid #e0b43a; border-radius: 10px; padding: .6rem 1rem; margin: 1rem 0; background: #fffdf6; }
 

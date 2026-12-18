@@ -83,6 +83,34 @@
     const y = new Date(Date.UTC(t.getUTCFullYear(), 0, 1));
     return Math.ceil(((t - y) / 864e5 + 1) / 7);
   }
+  const DAYS = ["måndag", "tisdag", "onsdag", "torsdag", "fredag"];
+  function exams(rows, head) {
+    const now = new Date(); const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const startYear = now.getMonth() >= 6 ? now.getFullYear() : now.getFullYear() - 1;
+    const isoMonday = (y, w) => { const j4 = new Date(y, 0, 4); const d = (j4.getDay() || 7) - 1; return new Date(y, 0, 4 - d + (w - 1) * 7); };
+    const out = [];
+    rows.slice(1).forEach(tr => {
+      const wk = parseInt(tr.cells[0].textContent, 10); if (!wk) return;
+      [...tr.cells].slice(1).forEach((td, i) => {
+        const hd = (head.cells[i + 1] ? head.cells[i + 1].textContent : "").toLowerCase();
+        const di = DAYS.findIndex(d => hd.includes(d)); if (di < 0) return;
+        const grey = /165, 165, 165/.test(td.dataset.bg || "");
+        td.innerHTML.split(/<br\s*\/?>/i).forEach(part => {
+          const tmp = document.createElement("div"); tmp.innerHTML = part; const txt = tmp.textContent.trim();
+          if (!txt) return;
+          const red = !!tmp.querySelector(".red");
+          if (!/^[~\s]*(om)?(prov|läxförhör|np)(\s|$)/i.test(txt)) return;
+          if (grey && !red) return;
+          const date = isoMonday(wk >= 30 ? startYear : startYear + 1, wk); date.setDate(date.getDate() + di);
+          const days = Math.round((date - today) / 864e5); if (days < 0) return;
+          tmp.querySelectorAll("span.red").forEach(s => s.replaceWith(...s.childNodes));
+          tmp.querySelectorAll("b").forEach(s => s.replaceWith(...s.childNodes));
+          out.push({ days, html: tmp.innerHTML.trim().replace(/^~\s*/, ""), when: DAYS[di] + " " + date.getDate() + "/" + (date.getMonth() + 1) + " (v. " + wk + ")" });
+        });
+      });
+    });
+    return out.sort((a, b) => a.days - b.days);
+  }
   async function render(el) {
     const prefix = el.dataset.prefix ?? "../";
     const onlyWeek = el.dataset.mode === "week";
@@ -147,6 +175,13 @@
         const h = document.createElement("div"); h.className = "vp-title";
         h.textContent = (cur.classList.contains("vp-now") ? "Den här veckan – vecka " : "Nästa vecka med planering – vecka ") + cur.cells[0].textContent.trim();
         el.append(h, t);
+        const ex = exams(rows, head);
+        {
+          const box = document.createElement("div"); box.className = "vp-exams";
+          box.innerHTML = '<div class="vp-title">Kommande examinationer</div>' + (ex.length ? '' : '<div class="vp-date">Inga prov eller läxförhör inlagda i planeringen.</div>') + '<ul>' + ex.slice(0, 6).map(e =>
+            `<li><span class="vp-days${e.days <= 7 ? " soon" : ""}">${e.days === 0 ? "idag" : e.days === 1 ? "i morgon" : "om " + e.days + " dagar"}</span> ${e.html} <span class="vp-date">${e.when}</span></li>`).join("") + "</ul>";
+          el.appendChild(box);
+        }
       } else {
         el.appendChild(tbl);
         if (cur) setTimeout(() => cur.scrollIntoView({ block: "center" }), 50);
