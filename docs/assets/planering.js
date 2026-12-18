@@ -151,7 +151,7 @@
         el.appendChild(tbl);
         if (cur) setTimeout(() => cur.scrollIntoView({ block: "center" }), 50);
       }
-      if (upd) { const u = document.createElement("div"); u.className = "vp-upd"; u.textContent = "Hämtad från OneNote " + upd; el.appendChild(u); }
+      if (upd) { const u = document.createElement("div"); u.className = "vp-upd"; u.textContent = "Uppdaterad " + upd; el.appendChild(u); }
     } catch (e) {
       el.textContent = "Kunde inte läsa veckoplaneringen (" + e.message + ").";
     }
