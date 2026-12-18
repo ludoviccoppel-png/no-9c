@@ -1,9 +1,8 @@
 ---
 title: Simulering av en kaninpopulations tillväxt
 ---
-<div class="bok-rad"><a class="bok bok-form" href="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_all.html?locale=sv" target="_blank" rel="noopener"><span style="font-size:1.6rem">🐇</span><span><b>Öppna simuleringen</b><br>PhET: Natural Selection</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_all.html?locale=sv" target="_blank" rel="noopener"><span style="font-size:1.6rem">🐇</span><span><b>Öppna simuleringen</b><br>PhET: Natural Selection</span></a><a class="bok bok-form" href="https://classroom.google.com/c/ODc0NTg2NjA3NTcy/a/ODg1MDEwNDgwMzYx/details" target="_blank" rel="noopener"><span style="font-size:1.6rem">📝</span><span><b>Svara på frågorna</b><br>Google Classroom</span></a></div>
 
-Svara på classroom.
 
 Variera miljöfaktorerna, innan kaniner förökar sig och efter att du fått en stabil population.
 
