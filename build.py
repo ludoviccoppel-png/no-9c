@@ -14,6 +14,7 @@ SECTIONS = {
     '00-oversikt':   ('Översikt', '#c9a227', 'kemi'),
     'b0-oversikt':   ('Översikt', '#c9a227', 'bio'),
     'k8-planering':  ('Planering', '#e0b43a', 'kemi8'),
+    'k8-oversikt':   ('Översikt', '#c9a227', 'kemi8'),
     '00a-resonera':  ('RESONERA', '#b0428f', ('kemi', 'bio', 'kemi8')),
     '00b-undersoka': ('UNDERSÖKA', '#c99a12', ('kemi', 'bio', 'kemi8')),
     '01-periodiska': ('1) Periodiska systemet och kemisk bindning', '#2b7bb9', ('kemi', 'kemi8')),
