@@ -15,11 +15,11 @@ title: U4 – Halogener
 
 <details><summary>Facit</summary>
 
-1. Grupp 17
+1. Grupp 17<img class="facit" src="../img/grupp17.svg" alt="Grupp 17, halogener">
 2. 7 valenselektroner
 3. Då får atomen fullt yttersta skal (8 elektroner).
 4. Kärna med 17+, och elektronerna 2 i K-skalet, 8 i L-skalet och 7 i M-skalet.
-5. Samma kärna (17+) men 8 elektroner i M-skalet, alltså 18 elektroner. Laddning −1: Cl<sup>−</sup>.
+5. Samma kärna (17+) men 8 elektroner i M-skalet, alltså 18 elektroner. Laddning −1: Cl<sup>−</sup>.<img class="facit" src="../img/u4_kloridjon.svg" alt="Kloratom och kloridjon">
 6. Saltbildare
 7. T.ex. för att döda bakterier i simbassänger och för att tillverka plast.
 8. Det är inte fluor som atomer eller molekyler, utan fluorider – stabila salter med fluoridjoner – som stärker tandemaljen.

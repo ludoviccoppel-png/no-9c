@@ -20,7 +20,15 @@ title: U2 – Elektronskal
 | Magnesium | | | | |
 | Klor | | | | |
 
-<details><summary>Facit till uppgift 3</summary>
+<details><summary>Facit</summary>
+
+**1.** Protoner (+) och neutroner (oladdade) i kärnan, elektroner (−) i skal runt kärnan.
+<img class="facit" src="../img/helium_atom.svg" alt="Heliumatom">
+
+**2.** Ett elektronskal är en bana (nivå) runt kärnan där elektronerna rör sig. Skalen heter K, L, M och N inifrån och ut.
+<img class="facit" src="../img/elektronskal_klmn.svg" alt="Elektronskalen K, L, M och N i en kalciumatom">
+
+**3.**
 
 | Grundämne | Beteckning | Atomnummer | K / L / M / N | Valenselektroner |
 |---|---|---|---|---|
@@ -36,5 +44,7 @@ title: U2 – Elektronskal
 | Bor | B | 5 | 2 / 3 | 3 |
 | Magnesium | Mg | 12 | 2 / 8 / 2 | 2 |
 | Klor | Cl | 17 | 2 / 8 / 7 | 7 |
+
+<img class="facit" src="../img/u2_atomer.svg" alt="Skalmodeller av de tolv atomerna">
 
 </details>

@@ -21,12 +21,12 @@ title: U5 – Kemisk bindning
 
 1. Jonbindning, molekylbindning (elektronparbindning) och metallbindning.
 2. a) Jonbindning b) Molekylbindning c) Metallbindning d) Molekylbindning (dubbelbindning)
-3. Natriumatomen ger sin enda valenselektron till kloratomen. Det bildas Na<sup>+</sup> och Cl<sup>−</sup> som dras till varandra.
-4. Mg<sup>2+</sup> och O<sup>2−</sup>
-5. Två väteatomer med ett elektronpar som rör sig runt båda kärnorna.
-6. Fyra elektronpar.
-7. Syreatomen drar hårdare i elektronerna och blir lite negativ, medan väteatomerna blir lite positiva.
-8. Metallen har många fria elektroner som kan röra sig genom hela metallbiten.
-9. Två atomer delar två elektronpar. Exempel: syremolekylen O<sub>2</sub> eller eten C<sub>2</sub>H<sub>4</sub>.
+3. Natriumatomen ger sin enda valenselektron till kloratomen. Det bildas Na<sup>+</sup> och Cl<sup>−</sup> som dras till varandra.<img class="facit" src="../img/nacl.svg" alt="Natrium ger en elektron till klor">
+4. Mg<sup>2+</sup> och O<sup>2−</sup><img class="facit" src="../img/mgo.svg" alt="Magnesium ger två elektroner till syre">
+5. Två väteatomer med ett elektronpar som rör sig runt båda kärnorna.<img class="facit" src="../img/h2.svg" alt="Vätemolekyl med gemensamt elektronpar">
+6. Fyra elektronpar.<img class="facit" src="../img/ch4.svg" alt="Metanmolekyl">
+7. Syreatomen drar hårdare i elektronerna och blir lite negativ, medan väteatomerna blir lite positiva.<img class="facit" src="../img/u5_vatten_polar.svg" alt="Polär vattenmolekyl">
+8. Metallen har många fria elektroner som kan röra sig genom hela metallbiten.<img class="facit" src="../img/metallbindning.svg" alt="Metallbindning">
+9. Två atomer delar två elektronpar. Exempel: syremolekylen O<sub>2</sub> eller eten C<sub>2</sub>H<sub>4</sub>.<img class="facit" src="../img/o2.svg" alt="Syremolekyl med dubbelbindning">
 
 </details>

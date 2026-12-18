@@ -27,8 +27,8 @@ Titta på grundämnet med atomnummer 11.
 4. 1 valenselektron
 5. Grupp 1
 6. Alkalimetaller
-7. T.ex. litium (Li) och kalium (K)
-8. a) 11 b) 10 c) +1, Na<sup>+</sup>
+7. T.ex. litium (Li) och kalium (K)<img class="facit" src="../img/grupp1.svg" alt="Grupp 1, alkalimetaller">
+8. a) 11 b) 10 c) +1, Na<sup>+</sup><img class="facit" src="../img/u3_natriumjon.svg" alt="Natriumatom blir natriumjon">
 9. Natrium reagerar med syret och fukten i luften. I fotogen kommer luften inte åt metallen.
 10. natrium + vatten → natriumjoner + hydroxidjoner + vätgas<br>2Na + 2H<sub>2</sub>O → 2Na<sup>+</sup> + 2OH<sup>−</sup> + H<sub>2</sub>
 
