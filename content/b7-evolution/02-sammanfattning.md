@@ -42,6 +42,12 @@ Nya arter bildas ofta när en population delas upp och blir **geografiskt isoler
 | Dinosauriernas tid | 230–66 miljoner år | Dinosaurierna dominerar under trias, jura och krita. |
 | Den moderna människan | ca 300 000 år | *Homo sapiens* uppstår i Afrika. |
 
+## Evolutionen i en bild
+
+<a href="../img/evolution_infografik.jpg" target="_blank"><img src="../img/evolution_infografik.jpg" alt="Infografik: Evolutionen – så förändras livet över tid" style="width:100%;border-radius:10px"></a>
+
+*Klicka på bilden för att se den större.*
+
 ## Träna med AI-läxförhör
 
 <!--LAX evolution7-->
