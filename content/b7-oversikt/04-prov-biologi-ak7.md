@@ -19,3 +19,9 @@ Här testas om du kan planera, förbättra och analysera en undersökning samt r
 
 - Exempel på planeringsuppgifter: [Planera en undersökning](../f0b-planera/01-planera-en-undersokning.html) · [Uppgifter](../f0b-planera/02-uppgifter.html)
 - Resonera kring biologisk mångfald: [Hotet mot pollinerarna](../f0a-resonera/02-hotet-mot-pollinerarna.html)
+
+## Träna med AI-läxförhör
+
+Svara på frågorna, få ditt svar bedömt och be om tips.
+
+<!--LAX evolution7 ekologi7-->

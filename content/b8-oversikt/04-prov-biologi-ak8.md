@@ -95,6 +95,12 @@ Träna med [övningsprovet](05-ovningsprov.html) – svaren och var du kan läsa
 - Jag kan förklara att samtycke också gäller på nätet, till exempel att man inte får sprida bilder på någon utan lov.
 - Jag vet vart man kan vända sig för stöd och frågor, till exempel skolsköterskan, kuratorn, ungdomsmottagningen och UMO.
 
+## Träna med AI-läxförhör
+
+Träna på människokroppen, och på att resonera och planera undersökningar inför del 2. Resonera- och planerakorten är gjorda för åk 9 men tränar samma förmågor.
+
+<!--LAX manniska8 resonera9 planera9-->
+
 ## Inför provet
 
 - Jag har gått igenom läxförhörsfrågorna och kan svara på dem utan att titta.
