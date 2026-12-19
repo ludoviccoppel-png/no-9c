@@ -7,7 +7,7 @@ Provet handlar om **ekologi och evolution** och har två delar.
 
 - **Evolution:** [Läxförhör evolution](../b7-evolution/01-laxforhor.html) · [Sammanfattning evolution](../b7-evolution/02-sammanfattning.html)
 - **Ekologi:** [Läxförhör ekologi](../b7-ekologi/01-laxforhor.html) · [Sammanfattning ekologi](../b7-ekologi/02-sammanfattning.html)
-- Träna med [övningsprovet](05-ovningsprov.html). Påståendena och de öppna frågorna kommer att vara helt andra på provet, men de testar samma kunskaper.
+- Träna med [övningsprovet](05-ovningsprov.html) och titta på [provet med svar](06-provet-med-svar.html). Påståendena och de öppna frågorna kommer att vara helt andra på provet, men de testar samma kunskaper.
 
 Del 1 har flervalsfrågor där 1–4 påståenden kan stämma, och öppna frågor där du svarar med hela meningar och biologiska begrepp.
 

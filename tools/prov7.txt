@@ -1,0 +1,72 @@
+Q|Ekologiska begrepp. Vilka påståenden stämmer?
++|Alla gäddor i en sjö bildar tillsammans en population.
+-|Ett samhälle är alla individer av en och samma art.
++|Ett ekosystem kan vara så litet som en stubbe eller ett akvarium.
++|En art består av individer som kan få ungar som själva kan få ungar.
+-|Ekologi är läran om hur man tillverkar mediciner av växter.
+Q|Vilka av följande är biotiska faktorer?
+-|Nederbörd
++|Maskar
+-|Vind
+-|Salthalt i havet
+-|Mineralämnen i berggrunden
+Q|Konkurrens och nisch. Vilka påståenden stämmer?
++|Konkurrens uppstår eftersom resurser som mat och boplatser är begränsade.
+-|Konkurrens betyder alltid att djuren slåss med varandra.
++|Två arter med olika nischer kan leva sida vid sida i samma ekosystem.
+-|Arter som lätt hittar nya boplatser och anpassar sig till nya miljöer kallas specialister.
+-|Konkurrens finns bara mellan olika arter, aldrig inom samma art.
+Q|Fotosyntes. Vilka påståenden stämmer?
++|Syret som bildas vid fotosyntesen släpps ut i luften.
+-|Växten tar upp vattnet till fotosyntesen från luften genom bladen.
++|Sockret används av växten både som byggmaterial och som energi.
+-|Fotosyntes kan ske i totalt mörker.
++|Det är kolet från luftens koldioxid som bygger upp trädstammar och löv.
+Q|Cellandning och energi. Vilka påståenden stämmer?
++|Vid cellandningen omvandlas kemisk energi i socker till exempelvis rörelseenergi och värmeenergi.
+-|Vid cellandningen tar kroppen upp koldioxid.
++|Vi andas in syre för att kunna förbränna socker i cellerna.
+-|Vid cellandningen tillverkas socker.
+-|Solenergi omvandlas direkt till rörelseenergi i våra muskler.
+Q|Näringskedjor och näringsvävar. Vilka påståenden stämmer?
++|En näringsväv består av många näringskedjor som hänger ihop.
+-|Ett djur kan bara ha en roll i en näringsväv, antingen växtätare eller rovdjur.
++|Toppkonsumenter är de djur som kommer sist i en näringskedja.
+-|Växterna är konsumenter i en näringskedja.
++|Pilarna i en näringskedja visar åt vilket håll näringen går.
+Q|Näringspyramiden och miljögifter. Vilka påståenden stämmer?
+-|Halten av miljögifter är oftast högst längst ner i näringskedjan.
++|Miljögifter lagras ofta i djurens fett.
++|Det krävs mycket växter för att försörja ett litet antal rovdjur.
+-|Energi och miljögifter försvinner på samma sätt mellan nivåerna i en näringskedja.
++|Människor kan vara toppkonsumenter.
+Q|Kolets och vattnets kretslopp. Vilka påståenden stämmer?
++|När vi eldar ved släpps kolet i veden tillbaka till luften som koldioxid.
++|Olja, stenkol och naturgas har bildats av växter och djur som dog för miljontals år sedan.
+-|När havsvatten avdunstar följer saltet med upp i molnen.
+-|Kolets snabba kretslopp tar alltid miljontals år.
+-|Växterna tar upp mineralämnen ur luften.
+Q|Biologisk mångfald och ekosystemtjänster. Vilka påståenden stämmer?
++|Våtmarker som renar vatten är exempel på en ekosystemtjänst.
++|Genetisk variation uppstår bland annat genom sexuell förökning och mutationer.
+-|En regnskog har oftast låg biologisk mångfald.
+-|Om en art försvinner påverkar det aldrig andra arter.
+-|Fisk och trä från naturen räknas inte som ekosystemtjänster.
+Q|Livet och dess uppkomst. Vilka påståenden stämmer?
++|Alla organismer är uppbyggda av celler.
+-|När en organism växer är det samma sak som evolution.
++|Flytande vatten är en förutsättning för att liv ska kunna uppstå.
+-|De första organismerna på jorden var flercelliga djur.
++|Jorden ligger på lagom avstånd från solen, vilket ger en temperatur som passar liv.
+Q|Naturligt och sexuellt urval. Vilka påståenden stämmer?
++|De flesta arter får fler ungar än det finns resurser för att alla ska överleva.
+-|En individ kan ändra sina gener genom att träna mycket.
++|Påfågelhanens stora och färggranna stjärt kan förklaras med sexuellt urval.
+-|De flesta mutationer är till fördel för individen.
+-|Evolutionen strävar efter att arterna ska bli så perfekta som möjligt.
+Q|Vilka av följande är bevis för evolution?
++|Människan har en svanskota, en rest av en kroppsdel som hade en funktion hos våra förfäder.
++|Likheter i DNA visar hur nära släkt olika organismer är med varandra.
+-|En katt kan få ungar med olika pälsfärg i samma kull.
+-|Människor kan lära sig nya saker under livet.
+-|Vissa djur sover på vintern.

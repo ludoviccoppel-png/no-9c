@@ -1,0 +1,28 @@
+B|13. Kolets kretslopp (4 p)
+q|En gammal tall i skogen dör och faller omkull. Beskriv vad som händer med kolet i trädet efter att det har dött, och hur kolet sedan kan bli en del av ett nytt träd. Förklara också varför ved som eldas räknas till kolets snabba kretslopp, medan olja räknas till det långsamma kretsloppet.
+a|1 p: Nedbrytare (svampar, bakterier, maskar) bryter ner det döda trädet.
+a|1 p: Vid nedbrytningen andas nedbrytarna ut kolet som koldioxid till luften.
+a|1 p: Ett nytt träd tar upp koldioxiden vid fotosyntesen och bygger socker, stam och löv av kolet.
+a|1 p: Ved har nyss tagit upp kolet från luften (snabba kretsloppet, upp till ca 100 år). Olja bildades av växter och djur för miljontals år sedan, så kolet har varit fastlåst länge (långsamma kretsloppet).
+B|14. Evolution (4 p)
+q|Fjällharen har brun päls på sommaren och vit päls på vintern. Förklara hur det kan ha gått till när fjällharen under många generationer fick vit vinterpäls. Använd begreppen variation, mutation, naturligt urval och anpassning. Beskriv också vad som kan hända med fjällharen om snön kommer allt senare på hösten på grund av ett varmare klimat.
+a|1 p: Det finns variation i pälsfärg mellan harar, bland annat genom mutationer.
+a|1 p: Harar med ljusare vinterpäls syntes sämre i snön och blev mer sällan tagna av rovdjur (naturligt urval).
+a|1 p: De överlevde, fick fler ungar och förde vidare generna. Efter många generationer blev arten anpassad med vit vinterpäls.
+a|1 p: Om snön kommer senare syns de vita hararna på den bruna marken och blir lättare byten. Arten kan minska, eller så gynnas harar som byter päls senare om den variationen finns.
+B|15. Näringsväv (3 p)
+q|I en sjö finns denna näringsväv: växtplankton äts av djurplankton. Djurplankton äts av både mört och abborre. Abborren äter också mört. Gäddan äter både mört och abborre. Fiskgjusen fångar gädda och abborre. Tänk dig att människor fiskar upp nästan alla gäddor i sjön. Beskriv minst två saker som kan hända med de andra arterna och förklara varför.
+i|bio7_naringsvav_sjo.svg
+a|1 p: Mört och abborre blir fler, eftersom färre gäddor äter dem.
+a|1 p: Fler mörtar och abborrar äter mer djurplankton. Djurplankton minskar och växtplankton kan öka.
+a|1 p: Fiskgjusen får färre gäddor att fånga, men kan äta fler abborrar. Förklaring: arterna hänger ihop i flera näringskedjor, så förändringen sprider sig i väven.
+B|16. Miljögifter och bioackumulering (3 p)
+q|I en sjö har det kommit ut en liten mängd miljögift. Anna äter ofta gädda från sjön. Erik äter mest grönsaker som odlats vid sjön. Vem av dem riskerar att få i sig mest miljögift? Förklara varför, och förklara varför miljögiftet inte försvinner på vägen genom näringskedjan på samma sätt som energin gör.
+a|1 p: Anna riskerar mest, eftersom gäddan är en toppkonsument högt upp i näringskedjan.
+a|1 p: Varje djur äter många byten och samlar på sig allt deras gift, så halten ökar för varje steg.
+a|1 p: Energin förbrukas när djuren rör sig och håller värmen, men miljögiftet kan inte förbrännas eller kissas ut. Det lagras i fettet.
+B|17. Toppkonsumenter och område (3 p)
+q|Ett lodjur behöver ett mycket större område att leva i än en skogshare. Förklara varför toppkonsumenter behöver större områden än växtätare. Använd näringspyramiden och det du vet om hur mycket energi som går förlorad mellan nivåerna i en näringskedja.
+a|1 p: Ungefär 90 % av energin går förlorad mellan varje nivå, eftersom djuren använder den till att röra sig och hålla värmen.
+a|1 p: Därför finns det mycket mindre energi kvar högst upp i näringspyramiden, och det finns färre rovdjur än växtätare.
+a|1 p: Lodjuret måste äta många harar för att få tillräckligt med energi, och hararna behöver i sin tur mycket växter. Det kräver ett stort område.

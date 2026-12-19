@@ -1,0 +1,27 @@
+B|13. Kolets kretslopp (4 p)
+q|Beskriv hur en kolatom kan vandra från luften, in i en växt, vidare till ett djur och sedan tillbaka till luften. Använd orden fotosyntes, cellandning och nedbrytare. Förklara också skillnaden mellan kolets snabba och långsamma kretslopp, och varför det ökar mängden koldioxid i luften när vi eldar fossila bränslen.
+a|1 p: Växten tar upp koldioxid från luften och bygger socker vid fotosyntesen.
+a|1 p: Djuret äter växten och kolet lämnar kroppen som koldioxid vid cellandningen.
+a|1 p: Nedbrytare bryter ner döda växter och djur och släpper ut koldioxid.
+a|1 p: Snabba kretsloppet tar dagar till ca 100 år. Långsamma kretsloppet lagrar kol i olja, stenkol och naturgas i miljontals år. Förbränning släpper ut gammalt kol snabbare än naturen hinner ta hand om det.
+B|14. Evolution (4 p)
+q|På Galapagosöarna hittade Darwin finkar med olika näbbar. På en ö åt finkarna mest frön, på en annan mest insekter. Förklara hur finkarna på de olika öarna kan ha fått olika näbbar. Använd begreppen variation, mutation, konkurrens och naturligt urval.
+a|1 p: Det finns variation mellan individer, bl.a. genom mutationer och sexuell förökning.
+a|1 p: Resurserna är begränsade, vilket leder till konkurrens om födan.
+a|1 p: Individer med en näbb som passar öns föda överlever och får fler ungar (naturligt urval).
+a|1 p: Egenskapen förs vidare i generna. Under lång tid och i isolering bildas nya arter.
+B|15. Näringsväv (3 p)
+q|I en trädgård finns en näringsväv med bland annat plommon, plommonbladlöss, nyckelpigor, korsspindlar, flugsnappare och sparvhökar. Nyckelpigorna äter bladlöss och blir själva uppätna av korsspindlar. Vad kan hända i näringsväven om alla nyckelpigor försvinner? Beskriv minst två följder och förklara varför en förändring i en del av näringsväven kan påverka många andra arter.
+a|1 p: Bladlössen blir fler och kan skada plommonträden, så att det blir färre plommon.
+a|1 p: Korsspindlar och andra djur som äter nyckelpigor får mindre mat och kan minska eller byta föda.
+a|1 p: Förklaring: arterna hänger ihop i många näringskedjor, så en förändring sprider sig genom väven.
+B|16. Miljögifter och bioackumulering (3 p)
+q|I Östersjön har man hittat mycket högre halter av miljögifter i havsörnar än i fiskarna som havsörnarna äter. Förklara varför. Använd orden fettvävnad, näringskedja och toppkonsument.
+a|1 p: Miljögifter bryts inte ner eller kissas ut, utan lagras i fettvävnaden.
+a|1 p: Varje djur äter många byten och samlar på sig allt deras gift, så halten ökar för varje steg i näringskedjan.
+a|1 p: Havsörnen är toppkonsument och äter många fiskar som redan innehåller gift, och får därför högst halt.
+B|17. Toppkonsumenter och revir (3 p)
+q|En varg behöver ett mycket större område att leva i än ett rådjur. Förklara varför toppkonsumenter behöver större områden än växtätare. Använd näringspyramiden och det du vet om hur mycket energi som går förlorad mellan nivåerna i en näringskedja.
+a|1 p: Ungefär 90 % av energin går förlorad mellan varje nivå, eftersom djuren använder den till att röra sig och hålla värmen.
+a|1 p: Därför finns det mycket mindre energi kvar högst upp i näringspyramiden.
+a|1 p: Vargen måste äta många växtätare, och de behöver i sin tur mycket växter. Det kräver ett stort område.

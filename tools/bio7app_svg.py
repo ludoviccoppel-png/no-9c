@@ -92,3 +92,23 @@ for i,(n,p) in enumerate([('schimpans',98),('mus',85),('kyckling',65),('banan',6
     y=60+i*50; b+=[t(150,y+24,n,15,'700','#222','end'),f'<rect x="165" y="{y}" width="{p*5}" height="32" rx="6" fill="{G}"/>',t(175+p*5,y+23,f'{p} %',14,'700','#222','start')]
 b.append(t(400,285,'Ju mer lika DNA, desto närmare släkt.',14,'400','#333'))
 save('bio7_dna.svg',b,800,300)
+
+# Näringsväv i en sjö (prov åk 7, fråga 15)
+N={'fiskgjuse':(400,90,'🦅'),'gädda':(400,195,'🐟'),'mört':(220,300,'🐠'),'abborre':(580,300,'🐟'),'djurplankton':(400,405,'🦐'),'växtplankton':(400,505,'🌿')}
+b=[title(400,'Näringsväv i en sjö'),'<rect x="0" y="40" width="800" height="510" fill="#eaf4fb"/>']
+def node(n):
+    x,y,ic=N[n]; return f'<rect x="{x-80}" y="{y-32}" width="160" height="64" rx="12" fill="#fff" stroke="#7aa6c4"/>'+t(x-45,y+10,ic,26)+t(x+18,y+6,n,15,'700')
+E=[('växtplankton','djurplankton'),('djurplankton','mört'),('djurplankton','abborre'),('mört','abborre'),('mört','gädda'),('abborre','gädda'),('gädda','fiskgjuse'),('abborre','fiskgjuse')]
+for a,c in E:
+    x1,y1,_=N[a]; x2,y2,_=N[c]
+    dx,dy=x2-x1,y2-y1; L=(dx*dx+dy*dy)**.5
+    if a=='abborre' and c=='fiskgjuse':
+        b.append(f'<path d="M660,285 C730,210 730,110 485,90" stroke="#3b6f95" stroke-width="3" fill="none" marker-end="url(#ar)"/>'); continue
+    if a=='mört' and c=='abborre':
+        b.append(ar(305,300,492,300,'#3b6f95')); continue
+    f=lambda: min(84/abs(dx) if dx else 9e9, 36/abs(dy) if dy else 9e9)
+    k=f(); sx,sy=x1+dx*k,y1+dy*k; ex,ey=x2-dx*k*1.08,y2-dy*k*1.08
+    b.append(ar(round(sx),round(sy),round(ex),round(ey),'#3b6f95'))
+b+= [node(n) for n in N]
+b.append(t(400,545,'Pilen pekar mot den som äter.',13,'400','#555'))
+save('bio7_naringsvav_sjo.svg',b,800,555)

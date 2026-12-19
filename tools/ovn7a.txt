@@ -1,0 +1,72 @@
+Q|Biotop, habitat och nisch. Vilka påståenden stämmer?
++|En biotop är en naturtyp, till exempel en äng eller en sjö.
++|Ett habitat är den livsmiljö en viss art behöver för att överleva och utvecklas.
+-|En art har alltid samma habitat under hela sitt liv.
+-|Två arter kan dela exakt samma nisch under lång tid utan problem.
++|En nisch beskriver allt en art behöver, till exempel föda, plats och lagom temperatur.
+Q|Vilka av följande är abiotiska faktorer?
++|Temperatur
+-|Svampar
++|Solljus
+-|Bakterier
+-|Myror
+Q|Opportunist, specialist och pionjär. Vilka påståenden stämmer?
++|En pionjär är bra på att etablera sig först efter en stor störning, till exempel en skogsbrand.
+-|En specialist kan lätt anpassa sig till nästan vilken miljö som helst.
+-|En pionjär har en mycket smal nisch och klarar bara en enda miljö.
+-|Specialiststrategin är alltid bättre än opportuniststrategin.
+-|Tallen växer helst på bördig mark och konkurrerar ut granen där.
+Q|Fotosyntes. Vilka påståenden stämmer?
++|Koldioxid + vatten + solenergi → druvsocker + syre
++|Vid fotosyntesen omvandlas solenergi till kemisk energi som lagras i socker.
+-|Växten tar upp koldioxid från marken med sina rötter.
+-|Vid fotosyntesen släpper växten ut koldioxid.
+-|Fotosyntesen förbrukar syre.
+Q|Cellandning. Vilka påståenden stämmer?
++|Druvsocker + syre → koldioxid + vatten + energi
+-|Energin som frigörs vid cellandningen försvinner helt och kan inte användas.
+-|Vid cellandningen bildas syre.
++|Kolatomerna i sockret lämnar kroppen som koldioxid när vi andas ut.
+-|Cellandning kräver inget syre.
+Q|Näringskedjor och näringspyramiden. Vilka påståenden stämmer?
++|En näringskedja börjar alltid med en producent, till exempel en växt.
++|Ungefär 90 % av energin går förlorad mellan två nivåer i näringskedjan.
+-|Det finns fler rovdjur än växtätare i ett ekosystem eftersom rovdjuren är starkare.
++|Energin går förlorad främst för att djuren använder den till att röra sig och hålla värmen.
+-|Toppkonsumenten finns längst ner i näringspyramiden.
+Q|Nedbrytare. Vilka påståenden stämmer?
++|Svampar och bakterier är viktiga nedbrytare.
++|Nedbrytare gör näringsämnen tillgängliga för växterna igen.
+-|Nedbrytare tillverkar sin egen föda genom fotosyntes.
+-|Nedbrytare finns bara i skogen.
+-|Nedbrytare räknas som en abiotisk faktor.
+Q|Vattnets och fosforns kretslopp. Vilka påståenden stämmer?
++|Atomer försvinner aldrig, utan återanvänds hela tiden i nya kombinationer.
+-|Fosfor finns som gas i luften.
+-|Moln bildas när vattenånga värms upp högt upp i luften.
++|Vittring innebär att regn och vind bryter ner berg så att fosfor frigörs.
+-|Grundvatten är smutsigare än havsvatten eftersom det har runnit genom jorden.
+Q|Biologisk mångfald och ekosystemtjänster. Vilka påståenden stämmer?
++|Biologisk mångfald omfattar variation inom arter, mångfald av arter och mångfald av ekosystem.
++|Pollinering är ett exempel på en ekosystemtjänst.
+-|Om alla individer i en art vore genetiskt identiska skulle arten tåla sjukdomar bättre.
+-|Ju färre arter det finns, desto bättre klarar naturen klimatförändringar.
+-|Ekosystemtjänster är bara sådant som vi kan köpa i affären.
+Q|Jordens och livets uppkomst. Vilka påståenden stämmer?
++|Universum bildades för ungefär 13,7 miljarder år sedan.
++|Jorden bildades för ungefär 4,6 miljarder år sedan.
+-|De första levande cellerna hade en cellkärna.
+-|Haven fanns redan när jorden var ett glödande klot.
+-|Livet uppstod samtidigt som jorden bildades.
+Q|Mutationer, naturligt och sexuellt urval. Vilka påståenden stämmer?
+-|Giraffens hals blev lång för att giraffen sträckte på sig och behövde den.
++|En mutation är en slumpmässig förändring i DNA.
++|En mutation i en könscell kan föras vidare till nästa generation.
++|Sexuellt urval avgör vilka individer som får para sig och få ungar.
+-|Evolutionen har ett mål: att skapa människan.
+Q|Vilka av följande är bevis för evolution?
++|Människan, hunden, fågeln och valen har samma sorts ben i armen, vingen eller fenan, fast de används till olika saker.
++|Fossil i djupare och äldre jordlager visar enklare organismer än fossil i yngre lager.
++|Foster av fisk, höna, gris och människa är mycket lika varandra i ett tidigt stadium.
+-|En hundvalp blir större och starkare under sitt första levnadsår.
+-|Djur som lever i samma skog äter ofta olika sorters föda.
