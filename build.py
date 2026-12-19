@@ -199,6 +199,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj=('
 <link rel="stylesheet" href="{prefix}style.css?v={CSS_V}">
 <link rel="icon" href="{prefix}img/favicon.svg">
 <script>{js}</script>
+<script src="{prefix}assets/lasupp.js?v={ASSET_V}" defer></script>
 </head><body style="--c:{color}">
 <header class="top"><button class="menu" onclick="document.body.classList.toggle('navopen')" aria-label="Meny">☰</button>{switcher(prefix)}</header>
 <div class="wrap">{navhtml}
