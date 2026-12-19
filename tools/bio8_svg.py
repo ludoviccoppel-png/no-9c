@@ -291,3 +291,14 @@ b = [title(330, 'Fostret i livmodern'),
      lab(190, 125, 520, 90, 'moderkaka', 'start'), lab(235, 230, 520, 150, 'navelsträng'), lab(420, 300, 520, 300, 'fostervatten'),
      lab(450, 200, 520, 230, 'fosterhinnor'), lab(470, 370, 520, 370, 'livmoderns vägg'), lab(300, 465, 520, 455, 'livmoderhals')]
 save('bio_foster.svg', b, 720, 490)
+
+# Växtcell med nummer (E-läxförhör)
+b=['<rect x="40" y="30" width="420" height="300" rx="28" fill="#3f8a3a"/>','<rect x="52" y="42" width="396" height="276" rx="20" fill="#dcedd5"/>',
+   '<rect x="62" y="52" width="376" height="256" rx="14" fill="#f3f9ef" stroke="#7fb06a" stroke-width="3"/>',
+   '<rect x="160" y="100" width="200" height="150" rx="38" fill="#d2e6f5" stroke="#5a8fc0" stroke-width="2"/>',
+   '<circle cx="400" cy="100" r="30" fill="#d9c8ef" stroke="#7a52b0" stroke-width="2"/>','<circle cx="400" cy="100" r="9" fill="#7a52b0"/>']
+for x,y in [(110,95),(240,68),(110,262),(405,148),(405,228)]:
+    b.append(f'<ellipse cx="{x}" cy="{y}" rx="22" ry="11" fill="#4f9a3f" stroke="#2f6b2a"/>')
+def num(n,px,py,y): return ln(px,py,560,y,'#333',1.5)+f'<circle cx="572" cy="{y}" r="13" fill="#1f6f8b"/>'+t(572,y+5,str(n),14,'700','#fff')
+b+=[num(1,446,52,45),num(2,430,100,100),num(3,360,195,155),num(4,427,228,210),num(5,437,295,265)]
+save('bio_vaxtcell_nummer.svg',b,600,345)
