@@ -43,6 +43,7 @@ SECTIONS = {
     'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
     'f2-tryck':      ('Tryck', '#2a8ab0', 'fys'),
     'f3-varme':      ('Värme', '#c0392b', 'fys'),
+    'f4-elektromagnetism': ('Elektromagnetism', '#6b3fb5', 'fys'),
 }
 SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
         'bio':  ('9C Biologi', '9C – Biologi', 'biologi.html'),
