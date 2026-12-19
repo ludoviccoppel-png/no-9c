@@ -85,7 +85,7 @@ def lax_block(topics):
             '<div id="lax-panel" style="display:none;margin-top:20px">\n<div class="scorebar">\n'
             '<div class="score-info"><span>Fråga <strong id="lax-q-num">0</strong></span><span>Rätt: <strong id="lax-score">0</strong><span class="muted"> / </span><strong id="lax-max">0</strong></span></div>\n'
             '<div class="pips" id="lax-pips"></div>\n'
-            '<button class="btn-ghost" id="lax-pt-btn" hidden onclick="Lax.togglePT()">🧪 Periodiska systemet</button>\n'
+            '<button class="btn-ghost" id="lax-pt-btn" hidden onclick="Lax.togglePT()">🧪 Periodiska systemet och joner</button>\n'
             '<button class="btn-ghost" onclick="closeLax()">✕ Stäng</button>\n</div>\n'
             '<div class="q-card" id="lax-q-card">\n<div class="q-meta"><span class="q-type-tag" id="lax-type-tag"></span><span class="q-area-tag" id="lax-area-tag"></span></div>\n'
             '<div class="q-text" id="lax-q-text"></div>\n<div id="lax-q-body"></div>\n'

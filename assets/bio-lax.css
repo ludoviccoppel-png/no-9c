@@ -630,3 +630,15 @@ body .pt-box, body .pt-zoom { --text:#dde4f0; --muted:#5a6a8a; font-family: 'DM 
 .pz-n {font-size:15px;color:#e6ecff}
 .pz-m {font-size:13px;color:#8d9bbb;margin-top:2px}
 .bio-lax .fb-img{display:block;max-width:100%;margin:12px auto 0;border-radius:10px;border:1px solid #e2e8e4;background:#fff}
+
+.pt-ions{margin-top:12px;font-family:Inter,system-ui,sans-serif;font-size:12px;color:#dde4f0}
+.pt-ions h4{margin:12px 0 4px;font-size:13px;color:#e6ecff}
+.pt-ions .pi-tip{border:1px solid #2a3558;border-radius:8px;padding:8px 10px;background:rgba(255,255,255,.04);line-height:1.5}
+.pt-ions table{border-collapse:collapse;width:100%}
+.pt-ions th,.pt-ions td{border:1px solid #2a3558;padding:3px 6px;text-align:left;vertical-align:top;line-height:1.35}
+.pt-ions th{color:#8d9bbb;font-weight:600}
+.pt-ions b{color:#fff}
+.pt-ions table,.pt-ions tr,.pt-ions th,.pt-ions td{background:transparent!important;color:#dde4f0!important;font-size:12px!important}
+.pt-ions th{color:#8d9bbb!important}
+.pt-ions tr:nth-child(even) td{background:rgba(255,255,255,.04)!important}
+.pt-ions td b{color:#fff!important}
