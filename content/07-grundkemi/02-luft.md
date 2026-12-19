@@ -1,6 +1,8 @@
 ---
 title: Luft
 ---
+<div class="bok-rad"><a class="bok bok-form" href="https://www.dinkemi.se/elearning/natur--miljo/luft-och-luftfororeningar#paragraph-1" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>Luft och luftföroreningar</b><br>Din kemi</span></a></div>
+
 Luft är en blandning av gaser. Ungefär **78 %** är kvävgas (N₂) och ungefär **21 %** är syrgas (O₂). Därefter kommer argon (Ar) med knappt 1 %.
 
 ![Torr luft](img/luft.svg)

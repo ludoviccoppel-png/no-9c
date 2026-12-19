@@ -1,6 +1,8 @@
 ---
 title: Vatten, vätebindning och partikelmodell
 ---
+<div class="bok-rad"><a class="bok bok-form" href="https://dinkemi.ntaskolutveckling.nu/sinnen/vatten/" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>Vatten</b><br>Din kemi</span></a></div>
+
 ## Elektronegativitet och dipol
 
 En vattenmolekyl (H₂O) består av en syreatom och två väteatomer. Syreatomen är starkt **elektronegativ** – den drar elektronerna till sig mer än väteatomerna gör. Det ger en ojämn laddningsfördelning:
