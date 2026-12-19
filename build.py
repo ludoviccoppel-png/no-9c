@@ -76,6 +76,7 @@ LAX_CARDS = {
     'kraft7': ('🚀', 'Kraft och rörelse åk 7', False),
     'tryck7': ('🌊', 'Tryck åk 7', False),
     'varme7': ('🔥', 'Värme åk 7', False),
+    'grundkemi7': ('🧪', 'Grundkemi åk 7', False),
     'sakerhet7': ('🥽', 'Kemisäkerhet', False),
     'el7': ('⚡', 'Elektricitet och elektromagnetism', False),
 }

@@ -2836,6 +2836,162 @@ const LAX_DATA = {
    "text": "Varför får man inte äta eller dricka i labbet?",
    "modelAnswer": "Man kan få i sig kemikalier från bänken, händerna eller kärlen och bli förgiftad."
   }
+ ],
+ "grundkemi7": [
+  {
+   "id": "grundkemi7-1",
+   "type": "open",
+   "points": 2,
+   "text": "Beskriv hur en atom är uppbyggd. Vilken laddning har protoner, neutroner och elektroner?",
+   "modelAnswer": "En atom har en kärna med positivt laddade protoner och oladdade neutroner. Runt kärnan rör sig negativt laddade elektroner. Atomen har lika många protoner som elektroner och är därför oladdad."
+  },
+  {
+   "id": "grundkemi7-2",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är skillnaden mellan ett grundämne och en kemisk förening? Ge ett exempel på vardera.",
+   "modelAnswer": "Ett grundämne består av ett enda atomslag, t.ex. syre (O₂) eller järn (Fe). En kemisk förening består av flera atomslag som sitter ihop, t.ex. vatten (H₂O) eller koldioxid (CO₂)."
+  },
+  {
+   "id": "grundkemi7-3",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är en molekyl? Vad betyder 2:an i H₂O?",
+   "modelAnswer": "En molekyl är en grupp atomer som sitter ihop med bindningar. I H₂O betyder 2:an att det finns två väteatomer (och en syreatom)."
+  },
+  {
+   "id": "grundkemi7-4",
+   "type": "open",
+   "points": 1,
+   "text": "Vad är en jon?",
+   "modelAnswer": "En atom (eller grupp av atomer) som har tagit upp eller lämnat ifrån sig elektroner och därför blivit elektriskt laddad."
+  },
+  {
+   "id": "grundkemi7-5",
+   "type": "open",
+   "points": 1,
+   "text": "Skriv de kemiska tecknen för kol, syre, väte, kväve, natrium, klor och järn.",
+   "modelAnswer": "Kol C, syre O, väte H, kväve N, natrium Na, klor Cl, järn Fe."
+  },
+  {
+   "id": "grundkemi7-6",
+   "type": "open",
+   "points": 1,
+   "text": "Vilka gaser består luften främst av, och ungefär hur stor del är varje gas?",
+   "modelAnswer": "Ungefär 78 % kvävgas (N₂), 21 % syrgas (O₂) och knappt 1 % argon (Ar). Koldioxid finns bara ca 0,04 %."
+  },
+  {
+   "id": "grundkemi7-7",
+   "type": "open",
+   "points": 1,
+   "text": "Varför är koldioxiden i luften viktig, fast det finns så lite av den?",
+   "modelAnswer": "Växterna behöver koldioxid till fotosyntesen. Koldioxid är också en växthusgas – redan små ökningar påverkar klimatet."
+  },
+  {
+   "id": "grundkemi7-8",
+   "type": "open",
+   "points": 1,
+   "text": "Varför är vattenmolekylen polär (en dipol)?",
+   "modelAnswer": "Elektronerna dras mer mot syreatomen än mot väteatomerna. Syresidan blir svagt negativ och vätesidan svagt positiv."
+  },
+  {
+   "id": "grundkemi7-9",
+   "type": "open",
+   "points": 2,
+   "text": "Ge två ovanliga egenskaper hos vatten och förklara varför de är viktiga för livet.",
+   "modelAnswer": "T.ex.: is är lättare än vatten och flyter, så sjöar fryser uppifrån och fiskar kan leva vid botten. Vatten värms och svalnar långsamt och jämnar ut temperaturen. Vatten löser många ämnen, t.ex. salter och syre."
+  },
+  {
+   "id": "grundkemi7-10",
+   "type": "open",
+   "points": 2,
+   "text": "Vad betyder ”lika löser lika”? Ge ett exempel.",
+   "modelAnswer": "Polära ämnen löser sig i polära lösningsmedel och opolära i opolära. Socker och salt löser sig i vatten, men olja löser sig inte i vatten – däremot i bensin."
+  },
+  {
+   "id": "grundkemi7-11",
+   "type": "open",
+   "points": 2,
+   "text": "Beskriv hur partiklarna rör sig i fast form, vätskeform och gasform.",
+   "modelAnswer": "Fast: tätt i ett mönster, vibrerar på plats. Vätska: rör sig huller om buller men håller ihop. Gas: rör sig fritt och snabbt med stora avstånd emellan."
+  },
+  {
+   "id": "grundkemi7-12",
+   "type": "open",
+   "points": 1,
+   "text": "Vad heter fasövergångarna fast → vätska, vätska → gas, gas → vätska och vätska → fast?",
+   "modelAnswer": "Smältning, kokning (eller avdunstning), kondensation och stelning."
+  },
+  {
+   "id": "grundkemi7-13",
+   "type": "open",
+   "points": 1,
+   "text": "Vad är den absoluta nollpunkten?",
+   "modelAnswer": "Den lägsta möjliga temperaturen, ca −273 °C. Då står partiklarna helt stilla."
+  },
+  {
+   "id": "grundkemi7-14",
+   "type": "open",
+   "points": 2,
+   "text": "Nämn tre regler som gäller i kemilabbet.",
+   "modelAnswer": "T.ex.: skyddsglasögon på, lukta genom att vifta mot näsan, värm provrör med mynningen bort, ät och drick aldrig i labbet, häll syra i vatten – inte tvärtom, säg till läraren om något händer."
+  },
+  {
+   "id": "grundkemi7-15",
+   "type": "open",
+   "points": 1,
+   "text": "Vad betyder faropiktogrammen med en flamma, en dödskalle och ”frätande”?",
+   "modelAnswer": "Flamma: brandfarligt. Dödskalle: akut giftigt. Frätande: kan fräta sönder hud, ögon och metall."
+  },
+  {
+   "id": "grundkemi7-16",
+   "type": "open",
+   "points": 1,
+   "text": "Vad gör du om du får en kemikalie i ögat?",
+   "modelAnswer": "Sköljer direkt med mycket vatten i ögonduschen i minst 15 minuter och säger till läraren."
+  },
+  {
+   "id": "grundkemi7-17",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är skillnaden mellan ett rent ämne och en blandning?",
+   "modelAnswer": "Ett rent ämne består av bara ett slags partiklar, t.ex. destillerat vatten. En blandning består av flera ämnen, t.ex. saltvatten eller luft."
+  },
+  {
+   "id": "grundkemi7-18",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är skillnaden mellan en lösning, en uppslamning och en emulsion? Ge exempel.",
+   "modelAnswer": "Lösning: ämnet har löst sig helt och blandningen är genomskinlig (saltvatten). Uppslamning: fasta partiklar svävar och sjunker till botten (lerigt vatten). Emulsion: små droppar av en vätska i en annan (mjölk, majonnäs)."
+  },
+  {
+   "id": "grundkemi7-19",
+   "type": "open",
+   "points": 2,
+   "text": "Förklara begreppen lösningsmedel, mättad lösning och koncentration.",
+   "modelAnswer": "Lösningsmedel är ämnet som löser (oftast vatten). En mättad lösning kan inte lösa mer av ämnet. Koncentration är hur mycket löst ämne det finns i en viss mängd lösning."
+  },
+  {
+   "id": "grundkemi7-20",
+   "type": "open",
+   "points": 2,
+   "text": "Hur kan du separera sand från vatten, och salt från saltvatten?",
+   "modelAnswer": "Sand från vatten: filtrering (eller dekantering). Salt från saltvatten: avdunstning – vattnet avdunstar och saltet blir kvar."
+  },
+  {
+   "id": "grundkemi7-21",
+   "type": "open",
+   "points": 2,
+   "text": "Hur får man rent vatten ur saltvatten med destillation?",
+   "modelAnswer": "Man värmer saltvattnet så att vattnet kokar. Ångan leds bort, kyls och kondenseras till rent vatten i ett annat kärl. Saltet blir kvar."
+  },
+  {
+   "id": "grundkemi7-22",
+   "type": "open",
+   "points": 1,
+   "text": "Vilken separationsmetod används för att se vilka färgämnen som finns i en tusch?",
+   "modelAnswer": "Kromatografi – färgämnena följer med lösningsmedlet olika långt på ett papper."
+  }
  ]
 };
 window.LAX_API_URL = "https://biologi-lgc.vercel.app/api/chat";
