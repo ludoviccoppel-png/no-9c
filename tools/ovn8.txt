@@ -1,0 +1,84 @@
+Q|Cellen
+-|Cellmembranet finns bara i växtceller.
++|Mitokondrierna är cellens kraftverk, där cellandningen sker.
++|Allt liv är uppbyggt av celler.
+-|Vid cellandningen bildas syre och socker.
++|Växtceller har kloroplaster, där fotosyntesen sker.
+V|Alla celler har cellmembran. Vid cellandningen förbrukas socker och syre, och det bildas energi, koldioxid och vatten.
+Q|Skelett, muskler och hud
++|Skelettet skyddar inre organ, till exempel skyddar skallen hjärnan.
+-|Glatt muskulatur finns främst i armar och ben.
++|Huden är kroppens största organ.
+-|Vi svettas för att värma upp kroppen.
+-|Skelettet består av döda celler utan blodkärl.
+V|Glatt muskulatur finns i till exempel tarmar och blodkärl. Svett kyler kroppen. Skelettet är levande och bildar blodkroppar i benmärgen.
+Q|Andning
+-|Luften går genom luftstrupen direkt in i hjärtat.
++|Lungblåsorna är omgivna av tunna blodkärl som kallas kapillärer.
+-|Syre och koldioxid transporteras i blodet av blodplättarna.
++|När vi andas ut lämnar koldioxid kroppen.
+-|Andningens viktigaste uppgift är att ge cellerna socker.
+V|Luften går till lungorna. Syre transporteras av de röda blodkropparna. Andningen ger cellerna syre och för bort koldioxid.
+Q|Blodomloppet
++|Hjärtat pumpar runt ungefär 5 liter blod i kroppen.
+-|Kapillärerna är kroppens största blodkärl.
++|Det lilla kretsloppet går mellan hjärtat och lungorna.
++|I det stora kretsloppet transporterar blodet syre, näring och hormoner ut till kroppens celler.
+-|Hjärtat är en enkel pump med bara ett kretslopp.
+V|Kapillärerna är de minsta blodkärlen. Hjärtat är en dubbelpump med två kretslopp.
+Q|Blod och blodgrupper
++|De vita blodkropparna ingår i immunförsvaret.
+-|Blodplasman består mest av röda blodkroppar.
+-|De röda blodkropparna hjälper till när ett sår ska läka.
+-|En person som är Rh− har Rh-proteinet på sina röda blodkroppar.
++|Blodgrupp AB har både A- och B-proteiner på de röda blodkropparna.
+V|Blodplasman består mest av vatten. Det är blodplättarna som hjälper vid sårläkning. Rh− betyder att man saknar proteinet.
+Q|Bakterier, virus och kroppens försvar
++|Bakterier är encelliga organismer, och de flesta är ofarliga eller till och med nyttiga.
+-|Alla bakterier orsakar sjukdomar.
+-|Virus kan föröka sig på egen hand, utan att ta över en levande cell.
+-|Vaccination fungerar genom att döda alla bakterier i kroppen.
+-|Flimmerhår och slemhinnor hör till kroppens inre försvar.
+V|De flesta bakterier är ofarliga. Virus måste ta över en cell för att föröka sig. Vaccin lär immunförsvaret att känna igen ett smittämne. Flimmerhår och slemhinnor är en del av det yttre försvaret.
+Q|Njurar, lever och lymfsystem
++|Lymfsystemet tar upp överskottsvätska från vävnaderna och för tillbaka den till blodet.
++|Urinen samlas i urinblåsan innan den lämnar kroppen.
+-|Levern tillverkar urin.
+-|Njurarna tillverkar galla som finfördelar fettet i maten.
++|I lymfkörtlarna renas lymfan av vita blodkroppar.
+V|Det är njurarna som bildar urin, och det är levern som tillverkar galla.
+Q|Nervsystemet och hormonsystemet
++|Storhjärnan tolkar sinnesintryck och styr de rörelser vi gör med viljan.
++|Hypotalamus reglerar hunger och törst och styr hormonsystemet via hypofysen.
+-|Ryggmärgen ingår inte i nervsystemet.
+-|Hormoner skickas som elektriska signaler genom nerverna.
+-|Hjärnstammen kontrollerar balansen och samordnar rörelserna.
+V|Nervsystemet består av hjärnan, ryggmärgen och nerverna. Hormoner sprids med blodet. Det är lillhjärnan som styr balansen.
+Q|Sinnen och droger
+-|Alkohol förstärker hjärnans signaler, så att man reagerar snabbare.
++|Smaksinnet kan bara registrera fem grundsmaker: sött, salt, surt, beskt och umami.
+-|Luktsinnet tröttnar aldrig, så man känner alltid lukten i sitt eget hem lika starkt.
++|Abstinens innebär att man mår dåligt, till exempel blir ångestfylld eller fysiskt sjuk, när drogen går ur kroppen.
+-|Stavarna i ögats näthinna gör att vi ser färger.
+V|Alkohol bedövar nervsystemet. Luktsinnet tröttnar (adaptation). Det är tapparna som ser färger, stavarna ser ljus och svartvitt.
+Q|Pubertet och fortplantning
++|Vid IVF (konstgjord befruktning) befruktas ägget av spermier i en odlingsskål.
+-|Enäggstvillingar bildas av två olika ägg som befruktas samtidigt.
++|Könshormonerna testosteron och östrogen sätter igång kroppens förändringar i puberteten.
+-|En graviditet varar ungefär 20 veckor.
++|När en spermie har trängt in i ägget ändras äggets yta, så att inga fler spermier kommer in.
+V|Enäggstvillingar bildas av ett ägg som delar sig. Två ägg ger tvåäggstvillingar. En graviditet varar ungefär 40 veckor.
+Q|Preventivmedel och könssjukdomar
++|Spiral och p-stav skyddar inte mot könssjukdomar.
+-|Hiv kan botas med antibiotika.
++|Klamydia orsakas av bakterier och kan botas med antibiotika.
+-|Att bara ha sex under ”säkra perioder” i menscykeln är en säker metod för att undvika graviditet.
+-|Kondom skyddar inte mot könssjukdomar vid oralsex.
+V|Hiv är ett virus, och antibiotika hjälper inte mot virus. Spermier kan leva flera dygn, så ”säkra perioder” är en mycket osäker metod. Kondom skyddar vid vaginala, anala och orala samlag.
+Q|Relationer, identitet och samtycke
+-|Om man har varit tillsammans länge behöver man inte bry sig om samtycke.
++|Samtycke betyder att båda vill och visar det.
+-|Om någon är så full att hen inte kan svara räknas det som ett ja.
++|Att kontrollera sin partners mobil och bestämma vem hen får träffa är tecken på en relation som inte är bra.
++|Könsidentitet handlar om ens inre upplevelse av vilket kön man har.
+V|Samtycke gäller alltid, även i långa relationer. Den som inte kan svara kan inte samtycka, och tystnad eller passivitet är aldrig ett ja.

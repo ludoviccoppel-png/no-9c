@@ -6,7 +6,7 @@ Provet har två delar:
 - **Del 1:** begrepp och förklaringsmodeller.
 - **Del 2:** systematisk undersökning (planera, förbättra, analysera) samt naturvetenskapligt resonemang.
 
-Träna med [övningsprovet](05-ovningsprov.html) och [lösningsförslaget](06-ovningsprov-losningsforslag.html).
+Träna med [övningsprovet](05-ovningsprov.html) – svaren och var du kan läsa mer finns under varje fråga.
 
 ## Människokroppen
 
