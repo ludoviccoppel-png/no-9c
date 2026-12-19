@@ -1,0 +1,72 @@
+Q|Ekosystem, population och samhälle. Vilka påståenden stämmer?
+-|En population består av flera olika arter.
++|Alla älgar i en skog bildar tillsammans en population.
+-|En individ är en grupp djur av samma art.
++|Ett ekosystem består av både de levande organismerna och miljön de lever i.
+-|Ett ekosystem kan aldrig vara mindre än en hel skog.
+Q|Vilka av följande är abiotiska faktorer i en sjö?
++|Hur mycket syre som finns i vattnet
+-|Gäddor
+-|Alger
++|Vattnets temperatur
++|Hur mycket solljus som når botten
+Q|Nisch, konkurrens och strategier. Vilka påståenden stämmer?
+-|En specialist klarar sig bäst i en miljö som ändras hela tiden.
+-|Pionjärarter är de sista arterna som kommer tillbaka efter en skogsbrand.
++|Om två arter har nästan samma nisch kommer de att konkurrera om resurserna.
+-|Konkurrens finns bara mellan djur, aldrig mellan växter.
++|Maskrosen sprids lätt och kan växa på många olika platser. Det är typiskt för en opportunist.
+Q|Fotosyntes. Vilka påståenden stämmer?
+-|Fotosyntesen pågår dygnet runt, även på natten.
++|Klorofyllet i kloroplasterna fångar upp solljuset.
++|Vattnet som växten använder vid fotosyntesen tas upp genom rötterna.
+-|Fotosyntesen gör att mängden koldioxid i luften ökar.
++|Nästan allt syre som vi andas in har bildats genom fotosyntes.
+Q|Cellandning. Vilka påståenden stämmer?
++|Cellandningen sker i cellernas mitokondrier.
+-|Cellandningen sker bara i lungorna.
++|När vi springer ökar cellandningen i musklerna.
+-|Energin vid cellandningen kommer från vinden.
++|Vid cellandningen bildas vatten.
+Q|Näringskedjor och näringsvävar. Tänk på kedjan gräs → hare → räv. Vilka påståenden stämmer?
+-|Räven är en producent.
++|Solen är energikällan för nästan alla näringskedjor.
+-|En näringsväv är bara ett annat ord för en näringskedja.
++|Haren är en konsument.
++|Om haren försvinner kan både gräset och räven påverkas.
+Q|Nedbrytare. Vilka påståenden stämmer?
+-|Nedbrytare finns bara på land, aldrig i vatten.
+-|Nedbrytare är producenter.
++|Maskar, svampar och bakterier hjälper till att bryta ner döda växter och djur.
++|Utan nedbrytare skulle döda löv och djur samlas på hög i naturen.
++|Nedbrytare släpper ut koldioxid när de bryter ner dött material.
+Q|Naturens kretslopp. Vilka påståenden stämmer?
++|Vatten som avdunstar från havet kan falla ner som regn över land.
+-|Kol kan bara finnas i levande organismer.
+-|Olja, stenkol och naturgas hör till kolets snabba kretslopp.
++|När vatten rinner genom sand och grus renas det.
++|Kolatomerna i din kropp kan en gång ha funnits i en dinosaurie.
+Q|Biologisk mångfald och ekosystemtjänster. Vilka påståenden stämmer?
++|Skogar som binder koldioxid gör en ekosystemtjänst.
+-|Biologisk mångfald betyder bara hur många djurarter som finns.
++|Ett ekosystem med många arter klarar oftast störningar bättre än ett med få arter.
+-|Det är dåligt för en art om individerna är olika varandra.
++|Bin som pollinerar äppelträd gör en ekosystemtjänst.
+Q|Jordens och livets historia. Vilka påståenden stämmer?
+-|Jorden är ungefär 4 600 år gammal.
++|Celler med fotosyntes gjorde att det började finnas syre i luften.
+-|Dinosaurierna och de första människorna levde på jorden samtidigt.
++|De första organismerna levde i haven.
+-|Flercelliga organismer fanns på jorden innan de första encelliga.
+Q|Naturligt och sexuellt urval. Vilka påståenden stämmer?
+-|En mutation är alltid skadlig.
+-|Egenskaper som en individ tränar upp under sitt liv går i arv till ungarna.
++|De individer som är bäst anpassade till miljön får oftast flest ungar.
++|Konkurrens om mat och boplatser är en del av det naturliga urvalet.
++|Hjortar som slåss om honorna är ett exempel på sexuellt urval.
+Q|Bevis för evolution och nya arter. Vilka påståenden stämmer?
+-|Darwins finkar fick olika näbbar för att varje fågel tränade sin näbb.
++|Fossil visar hur organismer såg ut för länge sedan.
+-|Att en hund och en varg liknar varandra bevisar att de är samma art.
++|Om två populationer av samma art lever isolerade på olika öar kan de med tiden bli olika arter.
++|Blindtarmen hos människan är en rest från tidigare utvecklingsstadier.

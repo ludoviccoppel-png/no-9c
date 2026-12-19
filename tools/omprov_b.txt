@@ -1,0 +1,28 @@
+B|13. Kolets kretslopp (4 p)
+q|En ko betar gräs på en äng. Beskriv hur en kolatom kan gå från luften, in i gräset, vidare in i kon och sedan tillbaka till luften. Använd orden fotosyntes, cellandning och nedbrytare. Förklara också varför mängden koldioxid i luften ökar när vi kör bil på bensin, och vad som är skillnaden mot kolet som kon andas ut.
+a|1 p: Gräset tar upp koldioxid ur luften vid fotosyntesen och bygger in kolet i socker och andra ämnen i bladen.
+a|1 p: Kon äter gräset. Vid cellandningen i kons celler bildas koldioxid som kon andas ut till luften.
+a|1 p: Det som inte andas ut (t.ex. i kospillning eller när kon dör) bryts ner av nedbrytare, som också släpper ut kolet som koldioxid.
+a|1 p: Bensin kommer från olja som bildades för miljontals år sedan (långsamma kretsloppet). När vi kör bil släpps gammalt kol ut snabbare än växterna hinner ta upp det. Kolet som kon andas ut togs nyss upp av gräset (snabba kretsloppet), så det ökar inte mängden koldioxid på samma sätt.
+B|14. Evolution (4 p)
+q|Björkmätaren är en fjäril som sitter stilla på trädstammar under dagen. Förr var nästan alla björkmätare i England ljusa, och de syntes dåligt mot de ljusa björkstammarna. När fabrikerna började släppa ut mycket sot blev stammarna svarta. Efter några decennier var de flesta björkmätarna i området mörka. Förklara hur det kan ha gått till att björkmätarna blev mörka. Använd begreppen variation, mutation, naturligt urval och arv. Beskriv också vad du tror hände när luften blev renare igen och stammarna blev ljusa.
+a|1 p: Det fanns variation i färg bland björkmätarna. Några var mörka, bland annat på grund av mutationer.
+a|1 p: På de sotiga stammarna syntes de ljusa fjärilarna och blev oftare uppätna av fåglar, medan de mörka klarade sig (naturligt urval).
+a|1 p: De mörka överlevde, fick fler ungar och förde vidare den mörka färgen genom arv. Efter många generationer var de flesta mörka.
+a|1 p: När stammarna blev ljusa igen syntes de mörka fjärilarna bättre och åts oftare. Då fick de ljusa fördel, och de ljusa blev vanliga igen.
+B|15. Näringsväv (3 p)
+q|I en skog finns denna näringsväv: blåbärsris äts av sorkar och harar. Sorkar äts av rävar och ugglor. Harar äts av rävar. Räven äter också blåbär. En vinter dör nästan alla sorkar av en sjukdom. Beskriv minst två saker som kan hända med de andra arterna och förklara varför.
+i|bio7_naringsvav_skog.svg
+a|1 p: Ugglorna får mycket mindre mat, eftersom de bara äter sorkar här. De kan bli färre eller flytta.
+a|1 p: Rävarna äter fler harar och mer blåbär i stället, så hararna kan bli färre.
+a|1 p: Blåbärsriset blir mindre uppätet och kan öka. Förklaring: arterna hänger ihop i flera näringskedjor, så en förändring sprider sig genom hela väven.
+B|16. Miljögifter och bioackumulering (3 p)
+q|På 1960-talet sprutade man insektsgiftet DDT på åkrar. Halten DDT i insekterna var låg. Ändå fick pilgrimsfalkarna, som äter småfåglar som äter insekter, så tunna äggskal att äggen gick sönder. Pilgrimsfalken var nära att försvinna från Sverige. Förklara varför just pilgrimsfalkarna drabbades så hårt. Använd orden fettvävnad, näringskedja och toppkonsument.
+a|1 p: DDT bryts inte ner och kissas inte ut, utan lagras i djurens fettvävnad.
+a|1 p: En småfågel äter massor av insekter och samlar allt deras gift. Halten ökar för varje steg i näringskedjan.
+a|1 p: Pilgrimsfalken är toppkonsument och äter många småfåglar som redan innehåller gift, så den får den högsta halten.
+B|17. Toppkonsumenter och område (3 p)
+q|Ett par kungsörnar behöver ett område på många kvadratkilometer för att hitta mat, medan en skogsmus klarar sig på ett mycket litet område. Förklara varför toppkonsumenter behöver större områden än djur längre ner i näringskedjan. Använd näringspyramiden och det du vet om hur mycket energi som går förlorad mellan nivåerna.
+a|1 p: Ungefär 90 % av energin går förlorad mellan varje nivå, eftersom djuren använder den till att röra sig och hålla värmen.
+a|1 p: Därför finns det mycket mindre energi kvar högst upp i näringspyramiden, och toppkonsumenterna är få.
+a|1 p: Kungsörnarna måste fånga många bytesdjur för att få tillräckligt med energi, och bytesdjuren behöver i sin tur mycket växter. Det kräver ett stort område.

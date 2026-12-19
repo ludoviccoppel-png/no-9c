@@ -112,3 +112,15 @@ for a,c in E:
 b+= [node(n) for n in N]
 b.append(t(400,545,'Pilen pekar mot den som äter.',13,'400','#555'))
 save('bio7_naringsvav_sjo.svg',b,800,555)
+
+# Näringsväv i en skog (omprov åk 7, fråga 15)
+N={'räv':(250,90,'🦊'),'uggla':(560,90,'🦉'),'hare':(170,280,'🐇'),'sork':(480,280,'🐭'),'blåbärsris':(330,450,'🫐')}
+b=[title(400,'Näringsväv i en skog'),'<rect x="0" y="40" width="800" height="470" fill="#eef7ea"/>']
+def node(n):
+    x,y,ic=N[n]; return f'<rect x="{x-80}" y="{y-32}" width="160" height="64" rx="12" fill="#fff" stroke="#8ab37a"/>'+t(x-45,y+10,ic,26)+t(x+18,y+6,n,15,'700')
+for a,c in [('blåbärsris','hare'),('blåbärsris','sork'),('sork','räv'),('sork','uggla'),('hare','räv'),('blåbärsris','räv')]:
+    x1,y1,_=N[a]; x2,y2,_=N[c]; dx,dy=x2-x1,y2-y1
+    k=min(84/abs(dx) if dx else 9e9, 36/abs(dy) if dy else 9e9)
+    b.append(ar(round(x1+dx*k),round(y1+dy*k),round(x2-dx*k*1.08),round(y2-dy*k*1.08),'#4d7a3d'))
+b+=[node(n) for n in N]+[t(400,500,'Pilen pekar mot den som äter.',13,'400','#555')]
+save('bio7_naringsvav_skog.svg',b,800,515)

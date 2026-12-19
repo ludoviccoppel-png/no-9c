@@ -55,3 +55,13 @@ intro=("Påståendena och de öppna frågorna på provet var andra, men de testa
 "- **Flervalsfrågor (12 poäng).** Varje fråga har 1–4 påståenden som stämmer. Kryssa i **alla** påståenden som du tycker stämmer. Du får 1 poäng om du har kryssat alla rätta och inga felaktiga.\n"
 "- **Öppna frågor (17 poäng).** Svara med hela meningar och använd biologiska begrepp.\n")
 open('/home/claude/site/content/b7-oversikt/05-ovningsprov.md','w').write(render('Övningsprov biologi åk 7',intro,qs,rA,B,rB))
+# Omprovet
+qs,B=parse('omprov_a.txt','omprov_b.txt')
+assert len(qs)==12 and len(B)==5
+rA=[['samband','ekosamm'],['samband'],['samband'],['foto'],['foto'],['modeller'],['samband','kretslopp'],['kretslopp'],['mangfald','tjanster'],['uppkomst'],['evol'],['bevis']]
+rB=[['kretslopp','foto'],['evol','app'],['modeller'],['modeller'],['modeller']]
+intro=("Det här är omprovet i biologi åk 7 (ekologi och evolution) med svar. Under varje svar står var i materialet du kan läsa mer.\n\n"
+"- **Del A (12 poäng):** flervalsfrågor. Varje fråga har 1–3 påståenden som stämmer. Du får 1 poäng om du har kryssat alla rätta och inga felaktiga, och 0,5 poäng om du har högst ett missat eller felaktigt kryss.\n"
+"- **Del B (17 poäng):** öppna frågor. Svara med hela meningar, använd biologiska begrepp och förklara gärna med exempel.\n\n"
+"Se också [provet med svar](06-provet-med-svar.html) och [övningsprovet](05-ovningsprov.html).\n")
+open('/home/claude/site/content/b7-oversikt/07-omprovet-med-svar.md','w').write(render('Omprovet biologi åk 7 – frågor och svar',intro,qs,rA,B,rB))
