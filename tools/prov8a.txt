@@ -1,0 +1,72 @@
+Q|Cellen. Vilka påståenden stämmer?
+-|Bara växtceller har mitokondrier.
++|Cellkärnan innehåller cellens arvsmassa (DNA).
+-|Cellandningen sker i cellkärnan.
+-|Alla djurceller har en cellvägg.
++|Cellmembranet styr vilka ämnen som går in i och ut ur cellen.
+Q|Skelett, muskler och hud. Vilka påståenden stämmer?
++|I benmärgen i de stora benen bildas nya blodkroppar.
+-|Leder är de ställen där musklerna fäster i huden.
++|Hjärtmuskeln och den glatta muskulaturen arbetar automatiskt, utan att vi styr dem med viljan.
+-|Huden består av två lager: överhuden och underhuden.
++|En muskel kan bara dra ihop sig, därför arbetar musklerna ofta i par, till exempel biceps och triceps.
+Q|Andning. Vilka påståenden stämmer?
+-|Luften vi andas ut innehåller inget syre alls.
+-|Gasutbytet mellan luft och blod sker i luftstrupen.
+-|Lungblåsornas väggar är tjocka för att skydda blodet.
++|I lungblåsorna går syre över till blodet, och koldioxid går från blodet till luften.
+-|Vi andas för att kroppens celler behöver få koldioxid.
+Q|Blodomloppet. Vilka påståenden stämmer?
+-|Artärerna leder blodet tillbaka till hjärtat.
++|Hjärtat är en dubbelpump: det lilla kretsloppet går till lungorna och det stora kretsloppet ut i kroppen.
++|Venerna leder blodet till hjärtat.
+-|I det stora kretsloppet går blodet bara till lungorna.
++|I kapillärerna lämnar syre och näring blodet och går ut till cellerna.
+Q|Blod och blodgrupper. Vilka påståenden stämmer?
+-|Blodplättarna bekämpar bakterier och virus.
+-|Vid en blodtransfusion spelar det ingen roll vilken blodgrupp givaren har.
++|Vilken blodgrupp man har avgörs av vilka proteiner som sitter på ytan av de röda blodkropparna.
++|De röda blodkropparna transporterar syre i kroppen.
+-|Blodgrupp 0 har både A- och B-proteiner på de röda blodkropparna.
+Q|Kroppens försvar. Vilka påståenden stämmer?
+-|Antibiotika hjälper mot sjukdomar som orsakas av virus, till exempel influensa.
+-|Hud, slemhinnor och saltsyra i magen hör till kroppens inre försvar.
+-|Ätarcellerna tillverkar antikroppar.
+-|Ett vaccin innehåller antibiotika som dödar smittämnet.
++|Vid vaccination lär sig immunförsvaret att känna igen smittämnet, och B-cellerna börjar tillverka antikroppar.
+Q|Njurar och lever. Vilka påståenden stämmer?
++|Njurarna renar blodet från avfallsämnen och bildar urin.
+-|Levern tillverkar insulin.
+-|Urinen bildas i urinblåsan.
++|Levern renar blodet från gifter, till exempel alkohol och mediciner.
+-|Njurarna tar upp näringsämnen från maten.
+Q|Nervsystemet och hormonsystemet. Vilka påståenden stämmer?
+-|Hjärnstammen ansvarar för vårt tänkande och medvetande.
++|Lillhjärnan kontrollerar balansen och samordnar våra rörelser.
++|Hormoner sprids med blodet och verkar långsammare än nervsignaler, men effekten varar ofta längre.
++|Hypofysen är en ”chefskörtel” som styr andra hormonkörtlar.
+-|Hormonsystemet skickar elektriska impulser genom nerverna.
+Q|Hälsa, droger och sömn. Vilka påståenden stämmer?
+-|Droger ger en svagare dopaminkick än naturliga belöningar som mat och motion.
++|Tolerans innebär att man behöver en större dos av drogen för att få samma effekt.
+-|Blått ljus från mobilen ökar utsöndringen av melatonin, så att man somnar lättare.
+-|Tillväxthormoner utsöndras främst när man är vaken och rör på sig.
++|Nikotin drar ihop blodkärlen och höjer blodtrycket.
+Q|Pubertet, menscykel och befruktning. Vilka påståenden stämmer?
+-|Mens är när ett befruktat ägg stöts ut ur livmodern.
++|Puberteten startar med hormoner från hypofysen.
++|Ägglossningen sker ungefär dag 14 i menscykeln.
+-|Befruktningen sker oftast i livmodern.
+-|Spermier kan bara leva några minuter inne i kroppen.
+Q|Graviditet, preventivmedel och könssjukdomar. Vilka påståenden stämmer?
++|Fostret får näring från moderkakan via navelsträngen.
+-|P-piller skyddar mot klamydia.
++|Kondom och femidom skyddar både mot graviditet och mot könssjukdomar.
+-|Man märker alltid om man har en könssjukdom, eftersom den alltid ger symtom.
++|Enligt smittskyddslagen måste man testa sig om man misstänker att man har smittats av vissa könssjukdomar.
+Q|Relationer, identitet och samtycke. Vilka påståenden stämmer?
+-|Om någon är tyst och inte säger nej räknas det som ett ja.
++|Sexuell läggning handlar om vem man blir kär i eller attraherad av.
+-|Det är okej att sprida en bild på någon om personen själv har skickat bilden till dig.
++|Man får alltid ändra sig, även om man först har sagt ja.
+-|Könsidentitet bestäms alltid av vilken kropp man har.
