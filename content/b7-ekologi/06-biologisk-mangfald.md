@@ -1,7 +1,7 @@
 ---
 title: Biologisk mångfald
 ---
-📺 Film: [Biologisk mångfald (YouTube)](https://www.youtube.com/watch?v=KSHRDdA91Gk) · Övningar och quiz: [Begreppa – Biologisk mångfald](https://app.begreppa.se/videos/biologi/natur-miljo-och-samhalle/biologisk-mangfald)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=KSHRDdA91Gk" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Biologisk mångfald</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/natur-miljo-och-samhalle/biologisk-mangfald" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film, övningar och quiz: Biologisk mångfald</b><br>Begreppa</span></a></div>
 
 **Biologisk mångfald** är ett samlingsnamn för hur stor variation av liv som finns på jorden. Den brukar delas in i tre nivåer:
 
