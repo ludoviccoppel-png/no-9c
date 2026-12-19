@@ -36,8 +36,8 @@ SECTIONS = {
     'b3-ekologi':    ('Ekologi', '#5b9a2a', ('bio', 'bio8')),
     'b4-manniskokroppen': ('Människokroppen', '#c2455a', 'bio'),
     'b8-manniskokroppen': ('Människokroppen', '#c2455a', 'bio8'),
-    'k8-reaktioner': ('2) Kemiska reaktioner', '#7b3fb5', 'kemi8'),
-    'k8-organisk':   ('3) Organisk kemi', '#3a8a4a', 'kemi8'),
+    'k8-reaktioner': ('Kemiska reaktioner', '#7b3fb5', 'kemi8'),
+    'k8-organisk':   ('Organisk kemi', '#3a8a4a', 'kemi8'),
     'b7-evolution':  ('Evolution', '#2f8f5b', 'bio7'),
     'b7-ekologi':    ('Ekologi', '#5b9a2a', 'bio7'),
     'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
@@ -192,11 +192,16 @@ def md(text):
 CSS = open(os.path.join(ROOT, 'style.css'), encoding='utf-8').read() if os.path.exists(os.path.join(ROOT, 'style.css')) else ''
 
 
+def secname(n):
+    m = re.match(r'^(\d+\) )(.*)$', n)
+    return f'<span class="sec-nr">{html.escape(m.group(1))}</span>{html.escape(m.group(2))}' if m else html.escape(n)
+
+
 def nav(secs, cur_dir=None, cur_file=None, prefix='../'):
     h = ['<nav class="side">' + switcher(prefix)]
     for s in secs:
         open_ = ' open' if s['dir'] == cur_dir else ''
-        h.append(f'<details class="sec d-{s["dir"]} {" ".join("s-" + x for x in s["subj"])}"{open_} style="--c:{s["color"]}"><summary>{html.escape(s["name"])}</summary><ul>')
+        h.append(f'<details class="sec d-{s["dir"]} {" ".join("s-" + x for x in s["subj"])}"{open_} style="--c:{s["color"]}"><summary>{secname(s["name"])}</summary><ul>')
         for p in s['pages']:
             cls = ' class="cur"' if (s['dir'] == cur_dir and p['file'] == cur_file) else ''
             h.append(f'<li><a{cls} href="{prefix}{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>')
@@ -284,7 +289,7 @@ def build():
             if i < n - 1:
                 q = s['pages'][i + 1]; pn.append(f'<a class="next" href="{q["file"]}">{html.escape(q["title"])} →</a>')
             body += '<div class="pn">' + ''.join(pn) + '</div>'
-            crumbs = f'<div class="crumb"><a href="index.html">{html.escape(s["name"])}</a></div>'
+            crumbs = f'<div class="crumb"><a href="index.html">{secname(s["name"])}</a></div>'
             open(os.path.join(OUT, s['dir'], p['file']), 'w', encoding='utf-8').write(
                 page(p['title'], body, nav(secs, s['dir'], p['file']), color=s['color'], crumbs=crumbs, subj=s['subj']))
         # avsnittets startsida
@@ -298,7 +303,7 @@ def build():
             if subj not in s['subj']:
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
-            cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{html.escape(s["name"])}</a></h2><ul>{lis}</ul></section>'
+            cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{secname(s["name"])}</a></h2><ul>{lis}</ul></section>'
         amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten', 'bio7': 'biologiavsnitten', 'bio8': 'biologiavsnitten', 'kemi7': 'kemiavsnitten'}[subj]
         if subj == 'kemi8':
             intro = ('<p class="lead">Här finns kemiavsnitten från 8D:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
