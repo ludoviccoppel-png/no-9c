@@ -53,6 +53,9 @@ SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
         'kemi7': ('7B Kemi', '7B – Kemi', 'kemi7b.html'),
         'kemi8': ('8D Kemi', '8D – Kemi', 'kemi8d.html'),
         'bio8': ('8D Biologi', '8D – Biologi', 'biologi8d.html')}
+# Sidor som ska ligga först i ett avsnitt (i denna ordning), övriga sorteras på filnamn
+PAGE_FIRST = {'07-grundkemi': ['00-det-har-ska-du-kunna.md', '07-laxforhor-grundkemi.md', '00-kemisakerhet.md']}
+
 CLASS = {'kemi': '9C', 'bio': '9C', 'fys': '7B', 'bio7': '7B', 'kemi7': '7B', 'kemi8': '8D', 'bio8': '8D'}
 SITE = '9C – Kemi'
 import hashlib as _h
@@ -143,7 +146,9 @@ def collect():
         if d not in present:
             continue
         pages = []
-        for f in sorted(os.listdir(os.path.join(SRC, d))):
+        first = PAGE_FIRST.get(d, [])
+        files = sorted(os.listdir(os.path.join(SRC, d)))
+        for f in [x for x in first if x in files] + [x for x in files if x not in first]:
             if f.endswith('.md'):
                 title, body = read_page(os.path.join(SRC, d, f))
                 pages.append({'file': f[:-3] + '.html', 'title': title, 'body': body})
