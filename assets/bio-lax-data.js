@@ -2740,6 +2740,102 @@ const LAX_DATA = {
    "text": "Varför har kraftledningar mycket hög spänning, och vad gör en transformator?",
    "modelAnswer": "En transformator kan höja eller sänka spänningen. Med hög spänning blir strömmen liten, så ledningarna blir inte så varma och mindre energi går förlorad som värme."
   }
+ ],
+ "sakerhet7": [
+  {
+   "id": "sakerhet7-1",
+   "type": "mc",
+   "points": 1,
+   "text": "När ska du ha skyddsglasögon i labbet?",
+   "opts": {
+    "A": "Bara när du själv värmer något",
+    "B": "Hela tiden när någon i salen arbetar med kemikalier eller värme",
+    "C": "Bara när läraren tittar",
+    "D": "Bara när du arbetar med syror"
+   },
+   "correct": "B"
+  },
+  {
+   "id": "sakerhet7-2",
+   "type": "open",
+   "points": 1,
+   "text": "Hur ska du lukta på en kemikalie?",
+   "modelAnswer": "Vifta försiktigt ångorna mot näsan med handen. Stick aldrig ner näsan i kärlet."
+  },
+  {
+   "id": "sakerhet7-3",
+   "type": "open",
+   "points": 2,
+   "text": "Du ska värma vätska i ett provrör. Hur gör du för att det ska vara säkert?",
+   "modelAnswer": "Håll provröret med en provrörshållare och rikta mynningen bort från dig själv och andra. Använd skyddsglasögon och värm försiktigt."
+  },
+  {
+   "id": "sakerhet7-4",
+   "type": "mc",
+   "points": 1,
+   "text": "Hur späder man en stark syra?",
+   "opts": {
+    "A": "Häller vatten i syran",
+    "B": "Häller syran i vattnet",
+    "C": "Blandar dem snabbt samtidigt",
+    "D": "Värmer syran först"
+   },
+   "correct": "B"
+  },
+  {
+   "id": "sakerhet7-5",
+   "type": "mc",
+   "points": 1,
+   "text": "Vad betyder faropiktogrammet med en flamma?",
+   "opts": {
+    "A": "Frätande",
+    "B": "Giftigt",
+    "C": "Brandfarligt",
+    "D": "Miljöfarligt"
+   },
+   "correct": "C"
+  },
+  {
+   "id": "sakerhet7-6",
+   "type": "mc",
+   "points": 1,
+   "text": "Vilket piktogram finns oftast på avloppsrensare?",
+   "opts": {
+    "A": "Frätande",
+    "B": "Explosivt",
+    "C": "Gas under tryck",
+    "D": "Oxiderande"
+   },
+   "correct": "A"
+  },
+  {
+   "id": "sakerhet7-7",
+   "type": "open",
+   "points": 1,
+   "text": "Vad betyder piktogrammet med en flamma över en ring?",
+   "modelAnswer": "Oxiderande – ämnet kan ge ifrån sig syre och göra en brand mycket värre."
+  },
+  {
+   "id": "sakerhet7-8",
+   "type": "open",
+   "points": 2,
+   "text": "Vad gör du om du får en kemikalie i ögat?",
+   "modelAnswer": "Skölj direkt med mycket vatten i ögonduschen i minst 15 minuter och säg till läraren."
+  },
+  {
+   "id": "sakerhet7-9",
+   "type": "open",
+   "points": 1,
+   "text": "Varför ska man aldrig blanda olika rengöringsmedel hemma?",
+   "modelAnswer": "De kan reagera med varandra och bilda giftiga gaser, till exempel klorgas."
+  },
+  {
+   "id": "sakerhet7-10",
+   "type": "open",
+   "points": 1,
+   "text": "Varför får man inte äta eller dricka i labbet?",
+   "modelAnswer": "Man kan få i sig kemikalier från bänken, händerna eller kärlen och bli förgiftad."
+  }
  ]
 };
 window.LAX_API_URL = "https://biologi-lgc.vercel.app/api/chat";
