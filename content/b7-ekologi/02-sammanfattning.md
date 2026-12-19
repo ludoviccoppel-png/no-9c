@@ -37,6 +37,12 @@ Energi försvinner som värme, men stabila **miljögifter** stannar kvar i djure
 - **Positiv återkoppling:** förstärker en förändring, så att ett system snabbt kan ändras helt.
 - **Resiliens:** ett ekosystems förmåga att återhämta sig efter en störning.
 
+## Energiflöde och miljögifter i en bild
+
+<a href="../img/ekologi_energi_miljogifter.jpg" target="_blank"><img src="../img/ekologi_energi_miljogifter.jpg" alt="Infografik: Ekosystemets energiflöde och miljögifter" style="width:100%;border-radius:10px"></a>
+
+*Klicka på bilden för att se den större.*
+
 ## Träna med AI-läxförhör
 
 <!--LAX ekologi7-->
