@@ -1,7 +1,7 @@
 ---
 title: Ekologiska modeller
 ---
-<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Biologi, sid. 106–107</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=krdVaQ0_uOs" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Näringskedja och näringsväv</b><br>YouTube</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 106–107</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=krdVaQ0_uOs" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Näringskedja och näringsväv</b><br>YouTube</span></a></div>
 
 Biologer använder **modeller** för att göra det lättare att förstå hur naturen fungerar. **Näringskedja**, **näringsväv** och **näringspyramid** är modeller som visar vem som äter vem – och hur energin rör sig i ett ekosystem.
 

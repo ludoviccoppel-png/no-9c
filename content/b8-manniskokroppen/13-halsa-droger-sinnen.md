@@ -1,7 +1,7 @@
 ---
 title: 10. Hälsa, droger och beroende, sinnen, sömn
 ---
-<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Biologi, sid. 185–204</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read?position=epubcfi(%2F6%2F14%5Bitemref_6%5D!%2F4%2F426%5Btext_067a%5D~10.699496)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/kost-och-halsa/hur-paverkas-kroppen-av-tobak-alkohol-och-narkotika" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Tobak, alkohol och narkotika</b><br>Begreppa</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 185–204</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read?position=epubcfi(%2F6%2F14%5Bitemref_6%5D!%2F4%2F426%5Btext_067a%5D~10.699496)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/kost-och-halsa/hur-paverkas-kroppen-av-tobak-alkohol-och-narkotika" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Tobak, alkohol och narkotika</b><br>Begreppa</span></a></div>
 
 ## Livsstil och hälsa
 

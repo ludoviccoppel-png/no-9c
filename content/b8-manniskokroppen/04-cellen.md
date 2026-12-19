@@ -1,7 +1,7 @@
 ---
 title: 1. Cellen
 ---
-<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Biologi, sid. 12–15, 26, 206–209</span></div><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=AUyQAAis4Us" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Cellspecialisering och stamceller</b><br>Binogi (YouTube)</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 12–15, 26, 206–209</span></div><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=AUyQAAis4Us" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Cellspecialisering och stamceller</b><br>Binogi (YouTube)</span></a></div>
 
 Fördjupning: [Celler och vävnader på 1177](https://www.1177.se/stockholm/liv--halsa/sa-fungerar-kroppen/celler-och-vavnader/) · Ugglans NO: [cellen](https://biologi.ugglansno.se/cellen/), [stamceller](https://biologi.ugglansno.se/celler/), [begreppsövningar](https://biologi.ugglansno.se/cellen-ovningar/)
 

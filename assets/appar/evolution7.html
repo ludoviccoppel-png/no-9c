@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Läxförhör evolution åk 7 – träna</title>
+<style>
+:root{--g:#2f8f5b;--g2:#e6f4ea;--ink:#1d2a24;--mut:#5d6b64;--bg:#f4f7f5;--card:#fff;--red:#c0453f;--yel:#e0a21a;--blue:#2f6fae}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--g);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{font-size:1.15rem;margin:0;flex:1}
+header a{color:#fff;opacity:.9;font-size:.9rem}
+main{max-width:860px;margin:0 auto;padding:18px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:10px}
+.mode{background:var(--card);border-radius:16px;padding:18px;border:2px solid transparent;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:left;font:inherit;color:inherit}
+.mode:hover{border-color:var(--g)}
+.mode .ic{font-size:2rem}.mode b{display:block;font-size:1.1rem;margin:6px 0 4px}.mode span{color:var(--mut);font-size:.92rem}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.prog{flex:1;height:10px;background:#dde6e1;border-radius:6px;overflow:hidden;min-width:120px}.prog i{display:block;height:100%;background:var(--g);transition:width .3s}
+.btn{border:0;border-radius:10px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;background:var(--g);color:#fff}
+.btn.sec{background:#e3ebe6;color:var(--ink)}.btn.red{background:var(--red)}.btn.yel{background:var(--yel)}
+.btn:disabled{opacity:.5;cursor:default}
+.card{background:var(--card);border-radius:18px;box-shadow:0 3px 14px rgba(0,0,0,.08);padding:22px;min-height:260px}
+.term{font-size:1.5rem;font-weight:800;color:var(--g);margin:0 0 6px}
+.q{font-size:1.15rem;font-weight:600;margin:0 0 14px}
+.ans{font-size:1.05rem;line-height:1.55}
+.ans ul{margin:.4em 0 0 1.1em;padding:0}
+.ans img{display:block;max-width:100%;margin:14px auto 0;border-radius:10px;border:1px solid #e2e8e4;background:#fff}
+.hint{color:var(--mut);font-size:.9rem}
+.flip{cursor:pointer;user-select:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid #dbe4de;border-radius:12px;padding:12px 14px;margin:8px 0;font:inherit;cursor:pointer;line-height:1.4}
+.opt:hover{border-color:var(--g)}.opt:disabled{color:var(--ink);cursor:default}.opt.ok{border-color:var(--g);background:var(--g2)}.opt.bad{border-color:var(--red);background:#fbe9e7}
+textarea{width:100%;min-height:110px;border-radius:12px;border:2px solid #dbe4de;padding:12px;font:inherit;font-size:1rem}
+.kw{display:inline-block;background:var(--g2);color:#1d5e3b;border-radius:20px;padding:3px 10px;margin:3px 4px 3px 0;font-size:.9rem}
+.kw.hit{background:var(--g);color:#fff}
+.res{font-size:1.2rem}.big{font-size:3rem;font-weight:800;color:var(--g)}
+.list{columns:2;gap:20px}@media(max-width:600px){.list{columns:1}}
+.tag{font-size:.8rem;background:#eef2ef;border-radius:8px;padding:2px 8px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><h1>🦎 Läxförhör evolution åk 7 – träna</h1><a href="../../b7-evolution/01-laxforhor.html">← Till läxförhöret</a></header>
+<main id="app"></main>
+<script>
+const IMG='../../img/';
+const CARDS=[
+{t:'Biologi',q:'Vad är biologi?',a:'Läran om allt levande – hur organismer är byggda, fungerar, samspelar och utvecklas.',kw:['levande'],img:'bio_mangfald.svg'},
+{t:'Livets grundläggande egenskaper',q:'Vilka egenskaper har alla levande organismer gemensamt?',a:'Alla organismer:<ul><li>får i sig energi och näring</li><li>förändras över flera generationer så att nya arter blir till</li><li>kan föröka sig (fortplanta sig, få avkomma)</li><li>är uppbyggda av celler</li></ul>',kw:['energi','näring','förändras','föröka','celler'],img:'bio7_egenskaper.svg'},
+{t:'Livets uppkomst',q:'Hur bildades jorden och hur kan livet ha uppstått?',a:'<ul><li>Universum bildades för ca 14 miljarder år sedan genom en kraftig expansion (big bang).</li><li>Solsystemet och jorden bildades för knappt 5 miljarder år sedan av partiklar som drogs samman av gravitationskraften.</li><li>Jorden var först ett glödande klot som träffades av andra himlakroppar, bl.a. kometer med is som blev vattenånga.</li><li>När temperaturen sjönk kondenserade vattnet och haven bildades.</li><li>En teori är att enkla ämnen i vattnet, med hjälp av mycket energi (t.ex. blixtar), byggde den första självkopierande molekylen – och livet var igång.</li></ul>',kw:['big bang','gravitation','kometer','hav','blixt','självkopierande'],img:'bio7_uppkomst.svg'},
+{t:'Fotosyntes',q:'Skriv fotosyntesen med ord.',a:'<b>koldioxid + vatten + solenergi → socker + syre</b><br>Sker i växternas kloroplaster.',kw:['koldioxid','vatten','solenergi','socker','syre'],img:'bio_fotosyntes.svg'},
+{t:'Cellandning',q:'Skriv cellandningen med ord.',a:'<b>socker + syre → energi + koldioxid + vatten</b><br>Sker i cellernas mitokondrier – hos både djur och växter.',kw:['socker','syre','energi','koldioxid','vatten'],img:'cellandning.svg'},
+{t:'Energiomvandling i fotosyntes och cellandning',q:'Vilka energiomvandlingar sker vid fotosyntes och cellandning?',a:'Vid fotosyntesen lagras solenergin i sockermolekyler som <b>kemisk energi</b>. Vid cellandningen frigörs energin när sockret förbränns med syre, och den omvandlas till exempelvis <b>rörelseenergi</b> eller <b>värmeenergi</b>.',kw:['solenergi','kemisk','rörelseenergi','värme'],img:'bio7_energi.svg'},
+{t:'Kolets kretslopp',q:'Hur går kolet runt i fotosyntes och cellandning?',a:'Vid fotosyntesen tas kolatomer i koldioxidmolekyler upp från atmosfären, och kolet bygger sockermolekyler. Vid cellandningen bildar kolatomerna från sockret koldioxid tillsammans med syreatomer, och koldioxiden släpps ut i atmosfären igen.',kw:['koldioxid','socker','atmosfär','fotosyntes','cellandning'],img:'bio_kolets_kretslopp.svg'},
+{t:'Evolution',q:'Vad är evolution?',a:'En process där organismer förändras över många generationer, vilket ger upphov till nya arter.',kw:['förändr','generationer','nya arter'],img:'bio_evolution_pelare.svg'},
+{t:'Mutation',q:'Vad är en mutation?',a:'Ett kopieringsfel i DNA när en cell delar sig. Sker det i en könscell kan egenskaperna hos avkomman (barnen) förändras.',kw:['kopiering','DNA','cell','könscell','avkomma'],img:'bio7_mutation.svg'},
+{t:'Naturligt urval',q:'Vad menas med naturligt urval (naturlig selektion)?',a:'En mutation kan ge en nackdel (nästan alltid) eller en fördel. De individer som har de egenskaper som passar bäst i miljön har större chans att överleva och föra vidare egenskaperna till kommande generationer.',kw:['mutation','fördel','överleva','miljö','generation'],img:'bio_giraff.svg'},
+{t:'Sexuellt urval',q:'Vad menas med sexuellt urval?',a:'Urvalet som avgör vilka individer som får ungar. Vissa egenskaper gör att en individ lättare hittar en partner och får avkomma, som sprider egenskaperna vidare.',kw:['partner','ungar','avkomma','egenskap'],img:'bio7_sexuellt_urval.svg'},
+{t:'Anpassning',q:'Vad är anpassning?',a:'Förmågan att klara sig i en viss miljö – att kunna överleva, skaffa föda och skydd och hitta en partner.',kw:['miljö','överleva','föda','skydd'],img:'bio7_anpassning.svg'},
+{t:'Bevis för evolution: fossil',q:'Hur visar fossil att evolution har skett?',a:'Fossil är avtryck eller rester av döda växter och djur. Ju äldre fossil, desto enklare organismer. Det visar att organismer har utvecklats till allt mer komplicerade former.',kw:['avtryck','äldre','enklare','komplicerade'],img:'bio7_fossil.svg'},
+{t:'Bevis för evolution: likheter i anatomi',q:'Hur visar likheter i anatomi att evolution har skett?',a:'Stora likheter i kroppens byggnad inom djurgrupper visar på ett gemensamt ursprung. Till exempel har alla däggdjur tydliga likheter i skelettet, som samma ben i arm, vinge och fena.',kw:['kropp','skelett','gemensamt ursprung','däggdjur'],img:'bio_homologa.svg'},
+{t:'Bevis för evolution: likheter i fosterutveckling',q:'Hur visar fosterutvecklingen att evolution har skett?',a:'Fosterutvecklingen visar hur organismer är släkt med varandra. I ett tidigt stadium är det svårt att skilja foster av fisk, höna, gris, kanin och människa åt.',kw:['foster','tidigt','släkt','fisk','människa'],img:'bio7_foster.svg'},
+{t:'Bevis för evolution: DNA',q:'Hur visar DNA att evolution har skett?',a:'DNA innehåller den genetiska informationen som styr hur organismer fungerar. Ju mer likt DNA två organismer har, desto närmare släkt är de.',kw:['genetisk','likheter','släkt'],img:'bio7_dna.svg'}
+];
+const $=s=>document.querySelector(s), app=$('#app');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('evo7_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('evo7_'+k,JSON.stringify(v))}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const ansHTML=c=>`<div class="ans">${c.a}<img src="${IMG+c.img}" alt="Bild: ${c.t}" loading="lazy"></div>`;
+const plain=h=>h.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+function home(){
+  const known=store.get('known',{}); const n=Object.values(known).filter(x=>x).length;
+  app.innerHTML=`<p>Träna på de 16 begreppen i läxförhöret. Alla svar har en bild som hjälper dig att minnas. <span class="tag">Du kan ${n} av ${CARDS.length}</span></p>
+  <div class="modes">
+   <button class="mode" onclick="flash(CARDS)"><div class="ic">🃏</div><b>Kort</b><span>Vänd korten, se svaret och bilden. Markera vad du kan.</span></button>
+   <button class="mode" onclick="quiz()"><div class="ic">✅</div><b>Flerval</b><span>Välj rätt begrepp till förklaringen – eller tvärtom.</span></button>
+   <button class="mode" onclick="skriv(shuffle(CARDS))"><div class="ic">✍️</div><b>Skriv själv</b><span>Svara med egna ord och jämför med facit och nyckelorden.</span></button>
+   <button class="mode" onclick="overview()"><div class="ic">📋</div><b>Alla svar</b><span>Läs alla frågor, svar och bilder på en sida.</span></button>
+  </div>
+  ${n?'<div class="row"><button class="btn sec" onclick="store.set(\'known\',{});home()">Nollställ mina markeringar</button></div>':''}`;
+}
+function bar(i,n){return `<div class="bar"><button class="btn sec" onclick="home()">⌂ Meny</button><div class="prog"><i style="width:${100*i/n}%"></i></div><span>${i}/${n}</span></div>`}
+function flash(list){
+  let i=0, miss=[]; list=shuffle(list);
+  const show=(back)=>{ if(i>=list.length) return done();
+    const c=list[i];
+    app.innerHTML=bar(i,list.length)+`<div class="card flip" id="fc"><p class="term">${c.t}</p><p class="q">${c.q}</p>${back?ansHTML(c):'<p class="hint">Tänk ut svaret – klicka sedan på kortet för att vända det.</p>'}</div>
+    <div class="row">${back?`<button class="btn" id="k">✓ Jag kunde</button><button class="btn red" id="n">✗ Inte än</button>`:`<button class="btn" id="v">Vänd kortet</button>`}</div>`;
+    if(!back){ $('#fc').onclick=$('#v').onclick=()=>show(true); }
+    else { $('#k').onclick=()=>mark(c,true); $('#n').onclick=()=>mark(c,false); }
+  };
+  const mark=(c,ok)=>{const k=store.get('known',{});k[c.t]=ok;store.set('known',k); if(!ok)miss.push(c); i++; show(false)};
+  const done=()=>{ app.innerHTML=bar(1,1)+`<div class="card"><p class="res">Klart! Du kunde <b>${list.length-miss.length}</b> av ${list.length}.</p>
+    ${miss.length?`<p>Öva mer på: ${miss.map(c=>'<span class="kw">'+c.t+'</span>').join('')}</p>`:'<p class="big">🎉</p>'}
+    <div class="row">${miss.length?`<button class="btn" id="again">Öva på de ${miss.length} igen</button>`:''}<button class="btn sec" onclick="home()">Till menyn</button></div></div>`;
+    if(miss.length) $('#again').onclick=()=>flash(miss); };
+  show(false);
+}
+function quiz(){
+  const qs=shuffle(CARDS).map(c=>({c,rev:Math.random()<.5}));
+  let i=0,score=0,miss=[];
+  const show=()=>{ if(i>=qs.length) return done();
+    const {c,rev}=qs[i]; const others=shuffle(CARDS.filter(x=>x!==c)).slice(0,3); const opts=shuffle([c,...others]);
+    app.innerHTML=bar(i,qs.length)+`<div class="card"><p class="hint">${rev?'Vilket begrepp förklaras?':'Vilken förklaring är rätt?'}</p>
+     <p class="q">${rev?plain(c.a).replace(new RegExp(c.t.split(':').pop().trim(),'ig'),'____'):c.t}</p>
+     <div id="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${rev?o.t:plain(o.a)}</button>`).join('')}</div><div id="fb"></div></div>`;
+    document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+      const pick=opts[+b.dataset.k]; const ok=pick===c;
+      document.querySelectorAll('.opt').forEach(x=>{x.disabled=true; if(opts[+x.dataset.k]===c)x.classList.add('ok')});
+      if(!ok){b.classList.add('bad');miss.push(c)}else score++;
+      $('#fb').innerHTML=`<p class="res">${ok?'✅ Rätt!':'❌ Inte riktigt.'}</p><p class="term" style="font-size:1.1rem">${c.t}</p>${ansHTML(c)}<div class="row"><button class="btn" id="nx">Nästa →</button></div>`;
+      $('#nx').onclick=()=>{i++;show()}; $('#nx').scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  };
+  const done=()=>{ app.innerHTML=bar(1,1)+`<div class="card"><p class="big">${score}/${qs.length}</p><p class="res">rätt på flervalsfrågorna.</p>
+    ${miss.length?`<p>Läs igen: ${miss.map(c=>'<span class="kw">'+c.t+'</span>').join('')}</p>`:''}
+    <div class="row">${miss.length?'<button class="btn" id="fl">Öva felen som kort</button>':''}<button class="btn sec" onclick="quiz()">Ny omgång</button><button class="btn sec" onclick="home()">Till menyn</button></div></div>`;
+    if(miss.length) $('#fl').onclick=()=>flash(miss); };
+  show();
+}
+function skriv(list){
+  let i=0,miss=[];
+  const show=()=>{ if(i>=list.length) return done(); const c=list[i];
+    app.innerHTML=bar(i,list.length)+`<div class="card"><p class="term">${c.t}</p><p class="q">${c.q}</p>
+     <textarea id="ta" placeholder="Skriv ditt svar här…"></textarea><div class="row"><button class="btn" id="chk">Visa facit</button></div><div id="fb"></div></div>`;
+    $('#ta').focus();
+    $('#chk').onclick=()=>{ const txt=$('#ta').value.toLowerCase(); const hits=c.kw.filter(k=>txt.includes(k.toLowerCase()));
+      $('#chk').disabled=true;
+      $('#fb').innerHTML=`<p><b>Nyckelord</b> (${hits.length}/${c.kw.length} finns i ditt svar): ${c.kw.map(k=>`<span class="kw ${hits.includes(k)?'hit':''}">${k}</span>`).join('')}</p>
+       <p><b>Facit:</b></p>${ansHTML(c)}<p class="hint">Bedöm dig själv:</p>
+       <div class="row"><button class="btn" data-v="2">✓ Rätt</button><button class="btn yel" data-v="1">≈ Nästan</button><button class="btn red" data-v="0">✗ Fel</button></div>`;
+      document.querySelectorAll('#fb .btn').forEach(b=>b.onclick=()=>{const v=+b.dataset.v;const k=store.get('known',{});k[c.t]=v===2;store.set('known',k);if(v<2)miss.push(c);i++;show()});
+    };
+  };
+  const done=()=>{ app.innerHTML=bar(1,1)+`<div class="card"><p class="res">Klart! ${list.length-miss.length} av ${list.length} rätt.</p>
+    ${miss.length?`<p>Öva mer på: ${miss.map(c=>'<span class="kw">'+c.t+'</span>').join('')}</p>`:'<p class="big">🎉</p>'}
+    <div class="row">${miss.length?'<button class="btn" id="ag">Skriv dem igen</button>':''}<button class="btn sec" onclick="home()">Till menyn</button></div></div>`;
+    if(miss.length) $('#ag').onclick=()=>skriv(miss); };
+  show();
+}
+function overview(){
+  app.innerHTML=`<div class="bar"><button class="btn sec" onclick="home()">⌂ Meny</button></div>`+CARDS.map((c,k)=>`<div class="card" style="min-height:0;margin-bottom:14px"><p class="term">${k+1}. ${c.t}</p><p class="q">${c.q}</p>${ansHTML(c)}</div>`).join('');
+}
+home();
+</script>
+</body>
+</html>

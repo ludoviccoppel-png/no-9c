@@ -1,7 +1,7 @@
 ---
 title: 5. Blod och blodgrupper
 ---
-<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Biologi, sid. 228–231</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read?position=epubcfi(%2F6%2F14%5Bitemref_6%5D!%2F4%2F24%5Btext_05b0%5D~11.106307)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/manniskokroppen/vad-innehaller-blodet" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad innehåller blodet?</b><br>Begreppa</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 228–231</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read?position=epubcfi(%2F6%2F14%5Bitemref_6%5D!%2F4%2F24%5Btext_05b0%5D~11.106307)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/manniskokroppen/vad-innehaller-blodet" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad innehåller blodet?</b><br>Begreppa</span></a></div>
 
 Fördjupning: [Blodgrupper på 1177](https://www.1177.se/Stockholm/liv--halsa/sa-fungerar-kroppen/blodgrupper/)
 

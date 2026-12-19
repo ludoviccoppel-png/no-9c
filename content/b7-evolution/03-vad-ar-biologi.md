@@ -1,7 +1,7 @@
 ---
 title: Vad är biologi?
 ---
-<div class="bok-rad"><div class="bok"><span style="font-size:1.6rem">📖</span><span><b>Läs i boken:</b><br>Titano Biologi, sid. 11</span></div><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=gEL8tbjDS1E" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad är biologi?</b><br>YouTube</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 11</span></div><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=gEL8tbjDS1E" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad är biologi?</b><br>YouTube</span></a></div>
 
 - Biologi är läran om livet. Inom biologi studerar man allt som lever, hur de samspelar med varandra och miljön, och hur de utvecklas och evolverar.
 - Tillsammans med fysiken och kemin beskriver den hur vår omvärld ser ut.

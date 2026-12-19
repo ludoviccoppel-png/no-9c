@@ -133,7 +133,8 @@ import hashlib
 def _asset_v():
     h=hashlib.md5()
     d=os.path.join(ROOT,'assets')
-    for f in sorted(os.listdir(d)): h.update(open(os.path.join(d,f),'rb').read())
+    for f in sorted(os.listdir(d)):
+        if os.path.isfile(os.path.join(d,f)): h.update(open(os.path.join(d,f),'rb').read())
     return h.hexdigest()[:8]
 ASSET_V=_asset_v()
 
