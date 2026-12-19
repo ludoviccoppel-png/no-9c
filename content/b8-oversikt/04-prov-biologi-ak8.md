@@ -99,7 +99,7 @@ Träna med [övningsprovet](05-ovningsprov.html) – svaren och var du kan läsa
 
 Träna på människokroppen, och på att resonera och planera undersökningar inför del 2. Resonera- och planerakorten är gjorda för åk 9 men tränar samma förmågor.
 
-<!--LAX manniska8 resonera9 planera9-->
+<!--LAX biologi8 manniska8 resonera9 planera9-->
 
 ## Inför provet
 

@@ -67,6 +67,8 @@ LAX_CARDS = {
     'manniska8': ('🫀', 'Människokroppen', False),
     'resonera9': ('🧠', 'Resonera åk 9', True),
     'planera9': ('🧪', 'Planera undersökningar åk 9', False),
+    'biologi7': ('🌿', 'Prov biologi åk 7 – övning', False),
+    'biologi8': ('🩺', 'Prov biologi åk 8 – övning', False),
     'kraft7': ('🚀', 'Kraft och rörelse åk 7', False),
     'tryck7': ('🌊', 'Tryck åk 7', False),
 }

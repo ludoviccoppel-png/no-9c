@@ -647,119 +647,119 @@ const LAX_DATA = {
   }
  ],
  "evolution7": [
- {
-  "id": "evolution7-1",
-  "type": "open",
-  "text": "Vad är biologi?",
-  "modelAnswer": "Läran om allt levande – hur organismer är byggda, fungerar, samspelar och utvecklas.",
-  "answerImage": "bio_mangfald.svg"
- },
- {
-  "id": "evolution7-2",
-  "type": "open",
-  "text": "Vilka egenskaper har alla levande organismer gemensamt?",
-  "modelAnswer": "Alla organismer: • får i sig energi och näring • förändras över flera generationer så att nya arter blir till • kan föröka sig (fortplanta sig, få avkomma) • är uppbyggda av celler",
-  "answerImage": "bio7_egenskaper.svg"
- },
- {
-  "id": "evolution7-3",
-  "type": "open",
-  "text": "Hur bildades jorden och hur kan livet ha uppstått?",
-  "modelAnswer": "• Universum bildades för ca 14 miljarder år sedan genom en kraftig expansion (big bang). • Solsystemet och jorden bildades för knappt 5 miljarder år sedan av partiklar som drogs samman av gravitationskraften. • Jorden var först ett glödande klot som träffades av andra himlakroppar, bl.a. kometer med is som blev vattenånga. • När temperaturen sjönk kondenserade vattnet och haven bildades. • En teori är att enkla ämnen i vattnet, med hjälp av mycket energi (t.ex. blixtar), byggde den första självkopierande molekylen – och livet var igång.",
-  "answerImage": "bio7_uppkomst.svg"
- },
- {
-  "id": "evolution7-4",
-  "type": "open",
-  "text": "Skriv fotosyntesen med ord.",
-  "modelAnswer": "koldioxid + vatten + solenergi → socker + syre Sker i växternas kloroplaster.",
-  "answerImage": "bio_fotosyntes.svg"
- },
- {
-  "id": "evolution7-5",
-  "type": "open",
-  "text": "Skriv cellandningen med ord.",
-  "modelAnswer": "socker + syre → energi + koldioxid + vatten Sker i cellernas mitokondrier – hos både djur och växter.",
-  "answerImage": "cellandning.svg"
- },
- {
-  "id": "evolution7-6",
-  "type": "open",
-  "text": "Vilka energiomvandlingar sker vid fotosyntes och cellandning?",
-  "modelAnswer": "Vid fotosyntesen lagras solenergin i sockermolekyler som kemisk energi . Vid cellandningen frigörs energin när sockret förbränns med syre, och den omvandlas till exempelvis rörelseenergi eller värmeenergi .",
-  "answerImage": "bio7_energi.svg"
- },
- {
-  "id": "evolution7-7",
-  "type": "open",
-  "text": "Hur går kolet runt i fotosyntes och cellandning?",
-  "modelAnswer": "Vid fotosyntesen tas kolatomer i koldioxidmolekyler upp från atmosfären, och kolet bygger sockermolekyler. Vid cellandningen bildar kolatomerna från sockret koldioxid tillsammans med syreatomer, och koldioxiden släpps ut i atmosfären igen.",
-  "answerImage": "bio_kolets_kretslopp.svg"
- },
- {
-  "id": "evolution7-8",
-  "type": "open",
-  "text": "Vad är evolution?",
-  "modelAnswer": "En process där organismer förändras över många generationer, vilket ger upphov till nya arter.",
-  "answerImage": "bio_evolution_pelare.svg"
- },
- {
-  "id": "evolution7-9",
-  "type": "open",
-  "text": "Vad är en mutation?",
-  "modelAnswer": "Ett kopieringsfel i DNA när en cell delar sig. Sker det i en könscell kan egenskaperna hos avkomman (barnen) förändras.",
-  "answerImage": "bio7_mutation.svg"
- },
- {
-  "id": "evolution7-10",
-  "type": "open",
-  "text": "Vad menas med naturligt urval (naturlig selektion)?",
-  "modelAnswer": "En mutation kan ge en nackdel (nästan alltid) eller en fördel. De individer som har de egenskaper som passar bäst i miljön har större chans att överleva och föra vidare egenskaperna till kommande generationer.",
-  "answerImage": "bio_giraff.svg"
- },
- {
-  "id": "evolution7-11",
-  "type": "open",
-  "text": "Vad menas med sexuellt urval?",
-  "modelAnswer": "Urvalet som avgör vilka individer som får ungar. Vissa egenskaper gör att en individ lättare hittar en partner och får avkomma, som sprider egenskaperna vidare.",
-  "answerImage": "bio7_sexuellt_urval.svg"
- },
- {
-  "id": "evolution7-12",
-  "type": "open",
-  "text": "Vad är anpassning?",
-  "modelAnswer": "Förmågan att klara sig i en viss miljö – att kunna överleva, skaffa föda och skydd och hitta en partner.",
-  "answerImage": "bio7_anpassning.svg"
- },
- {
-  "id": "evolution7-13",
-  "type": "open",
-  "text": "Hur visar fossil att evolution har skett?",
-  "modelAnswer": "Fossil är avtryck eller rester av döda växter och djur. Ju äldre fossil, desto enklare organismer. Det visar att organismer har utvecklats till allt mer komplicerade former.",
-  "answerImage": "bio7_fossil.svg"
- },
- {
-  "id": "evolution7-14",
-  "type": "open",
-  "text": "Hur visar likheter i anatomi att evolution har skett?",
-  "modelAnswer": "Stora likheter i kroppens byggnad inom djurgrupper visar på ett gemensamt ursprung. Till exempel har alla däggdjur tydliga likheter i skelettet, som samma ben i arm, vinge och fena.",
-  "answerImage": "bio_homologa.svg"
- },
- {
-  "id": "evolution7-15",
-  "type": "open",
-  "text": "Hur visar fosterutvecklingen att evolution har skett?",
-  "modelAnswer": "Fosterutvecklingen visar hur organismer är släkt med varandra. I ett tidigt stadium är det svårt att skilja foster av fisk, höna, gris, kanin och människa åt.",
-  "answerImage": "bio7_foster.svg"
- },
- {
-  "id": "evolution7-16",
-  "type": "open",
-  "text": "Hur visar DNA att evolution har skett?",
-  "modelAnswer": "DNA innehåller den genetiska informationen som styr hur organismer fungerar. Ju mer likt DNA två organismer har, desto närmare släkt är de.",
-  "answerImage": "bio7_dna.svg"
- }
-],
+  {
+   "id": "evolution7-1",
+   "type": "open",
+   "text": "Vad är biologi?",
+   "modelAnswer": "Läran om allt levande – hur organismer är byggda, fungerar, samspelar och utvecklas.",
+   "answerImage": "bio_mangfald.svg"
+  },
+  {
+   "id": "evolution7-2",
+   "type": "open",
+   "text": "Vilka egenskaper har alla levande organismer gemensamt?",
+   "modelAnswer": "Alla organismer: • får i sig energi och näring • förändras över flera generationer så att nya arter blir till • kan föröka sig (fortplanta sig, få avkomma) • är uppbyggda av celler",
+   "answerImage": "bio7_egenskaper.svg"
+  },
+  {
+   "id": "evolution7-3",
+   "type": "open",
+   "text": "Hur bildades jorden och hur kan livet ha uppstått?",
+   "modelAnswer": "• Universum bildades för ca 14 miljarder år sedan genom en kraftig expansion (big bang). • Solsystemet och jorden bildades för knappt 5 miljarder år sedan av partiklar som drogs samman av gravitationskraften. • Jorden var först ett glödande klot som träffades av andra himlakroppar, bl.a. kometer med is som blev vattenånga. • När temperaturen sjönk kondenserade vattnet och haven bildades. • En teori är att enkla ämnen i vattnet, med hjälp av mycket energi (t.ex. blixtar), byggde den första självkopierande molekylen – och livet var igång.",
+   "answerImage": "bio7_uppkomst.svg"
+  },
+  {
+   "id": "evolution7-4",
+   "type": "open",
+   "text": "Skriv fotosyntesen med ord.",
+   "modelAnswer": "koldioxid + vatten + solenergi → socker + syre Sker i växternas kloroplaster.",
+   "answerImage": "bio_fotosyntes.svg"
+  },
+  {
+   "id": "evolution7-5",
+   "type": "open",
+   "text": "Skriv cellandningen med ord.",
+   "modelAnswer": "socker + syre → energi + koldioxid + vatten Sker i cellernas mitokondrier – hos både djur och växter.",
+   "answerImage": "cellandning.svg"
+  },
+  {
+   "id": "evolution7-6",
+   "type": "open",
+   "text": "Vilka energiomvandlingar sker vid fotosyntes och cellandning?",
+   "modelAnswer": "Vid fotosyntesen lagras solenergin i sockermolekyler som kemisk energi . Vid cellandningen frigörs energin när sockret förbränns med syre, och den omvandlas till exempelvis rörelseenergi eller värmeenergi .",
+   "answerImage": "bio7_energi.svg"
+  },
+  {
+   "id": "evolution7-7",
+   "type": "open",
+   "text": "Hur går kolet runt i fotosyntes och cellandning?",
+   "modelAnswer": "Vid fotosyntesen tas kolatomer i koldioxidmolekyler upp från atmosfären, och kolet bygger sockermolekyler. Vid cellandningen bildar kolatomerna från sockret koldioxid tillsammans med syreatomer, och koldioxiden släpps ut i atmosfären igen.",
+   "answerImage": "bio_kolets_kretslopp.svg"
+  },
+  {
+   "id": "evolution7-8",
+   "type": "open",
+   "text": "Vad är evolution?",
+   "modelAnswer": "En process där organismer förändras över många generationer, vilket ger upphov till nya arter.",
+   "answerImage": "bio_evolution_pelare.svg"
+  },
+  {
+   "id": "evolution7-9",
+   "type": "open",
+   "text": "Vad är en mutation?",
+   "modelAnswer": "Ett kopieringsfel i DNA när en cell delar sig. Sker det i en könscell kan egenskaperna hos avkomman (barnen) förändras.",
+   "answerImage": "bio7_mutation.svg"
+  },
+  {
+   "id": "evolution7-10",
+   "type": "open",
+   "text": "Vad menas med naturligt urval (naturlig selektion)?",
+   "modelAnswer": "En mutation kan ge en nackdel (nästan alltid) eller en fördel. De individer som har de egenskaper som passar bäst i miljön har större chans att överleva och föra vidare egenskaperna till kommande generationer.",
+   "answerImage": "bio_giraff.svg"
+  },
+  {
+   "id": "evolution7-11",
+   "type": "open",
+   "text": "Vad menas med sexuellt urval?",
+   "modelAnswer": "Urvalet som avgör vilka individer som får ungar. Vissa egenskaper gör att en individ lättare hittar en partner och får avkomma, som sprider egenskaperna vidare.",
+   "answerImage": "bio7_sexuellt_urval.svg"
+  },
+  {
+   "id": "evolution7-12",
+   "type": "open",
+   "text": "Vad är anpassning?",
+   "modelAnswer": "Förmågan att klara sig i en viss miljö – att kunna överleva, skaffa föda och skydd och hitta en partner.",
+   "answerImage": "bio7_anpassning.svg"
+  },
+  {
+   "id": "evolution7-13",
+   "type": "open",
+   "text": "Hur visar fossil att evolution har skett?",
+   "modelAnswer": "Fossil är avtryck eller rester av döda växter och djur. Ju äldre fossil, desto enklare organismer. Det visar att organismer har utvecklats till allt mer komplicerade former.",
+   "answerImage": "bio7_fossil.svg"
+  },
+  {
+   "id": "evolution7-14",
+   "type": "open",
+   "text": "Hur visar likheter i anatomi att evolution har skett?",
+   "modelAnswer": "Stora likheter i kroppens byggnad inom djurgrupper visar på ett gemensamt ursprung. Till exempel har alla däggdjur tydliga likheter i skelettet, som samma ben i arm, vinge och fena.",
+   "answerImage": "bio_homologa.svg"
+  },
+  {
+   "id": "evolution7-15",
+   "type": "open",
+   "text": "Hur visar fosterutvecklingen att evolution har skett?",
+   "modelAnswer": "Fosterutvecklingen visar hur organismer är släkt med varandra. I ett tidigt stadium är det svårt att skilja foster av fisk, höna, gris, kanin och människa åt.",
+   "answerImage": "bio7_foster.svg"
+  },
+  {
+   "id": "evolution7-16",
+   "type": "open",
+   "text": "Hur visar DNA att evolution har skett?",
+   "modelAnswer": "DNA innehåller den genetiska informationen som styr hur organismer fungerar. Ju mer likt DNA två organismer har, desto närmare släkt är de.",
+   "answerImage": "bio7_dna.svg"
+  }
+ ],
  "ekologi7": [
   {
    "id": "ekologi7-1",
@@ -1835,6 +1835,552 @@ const LAX_DATA = {
    "points": 3,
    "text": "När man öppnar frysen, tar ut något och stänger igen hörs ofta ett pysande ljud, och det bildas is på insidan. Förklara.",
    "modelAnswer": "Varm, fuktig luft kommer in när dörren är öppen. När dörren stängs kyls luften, trycket sjunker och det blir undertryck i frysen. Luft utifrån pyser in genom tätningen tills trycket är lika. Fukten i luften fryser till is på de kalla väggarna."
+  }
+ ],
+ "biologi7": [
+  {
+   "id": "biologi7-k1",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Ekologiska begrepp: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Alla gäddor i en sjö bildar tillsammans en population.",
+    "B": "Ett samhälle är alla individer av en och samma art.",
+    "C": "Ett ekosystem kan vara så litet som en stubbe eller ett akvarium.",
+    "D": "En art består av individer som kan få ungar som själva kan få ungar.",
+    "E": "Ekologi är läran om hur man tillverkar mediciner av växter."
+   },
+   "correct": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": "biologi7-k2",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Vilka av följande är biotiska faktorer? Kryssa i alla som stämmer.",
+   "opts": {
+    "A": "Nederbörd",
+    "B": "Maskar",
+    "C": "Vind",
+    "D": "Salthalt i havet",
+    "E": "Mineralämnen i berggrunden"
+   },
+   "correct": [
+    "B"
+   ]
+  },
+  {
+   "id": "biologi7-k3",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Konkurrens och nisch: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Konkurrens uppstår eftersom resurser som mat och boplatser är begränsade.",
+    "B": "Konkurrens betyder alltid att djuren slåss med varandra.",
+    "C": "Två arter med olika nischer kan leva sida vid sida i samma ekosystem.",
+    "D": "Arter som lätt hittar nya boplatser och anpassar sig till nya miljöer kallas specialister.",
+    "E": "Konkurrens finns bara mellan olika arter, aldrig inom samma art."
+   },
+   "correct": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": "biologi7-k4",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Fotosyntes: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Syret som bildas vid fotosyntesen släpps ut i luften.",
+    "B": "Växten tar upp vattnet till fotosyntesen från luften genom bladen.",
+    "C": "Sockret används av växten både som byggmaterial och som energi.",
+    "D": "Fotosyntes kan ske i totalt mörker.",
+    "E": "Det är kolet från luftens koldioxid som bygger upp trädstammar och löv."
+   },
+   "correct": [
+    "A",
+    "C",
+    "E"
+   ]
+  },
+  {
+   "id": "biologi7-k5",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Cellandning och energi: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Vid cellandningen omvandlas kemisk energi i socker till till exempel rörelseenergi och värmeenergi.",
+    "B": "Vid cellandningen tar kroppen upp koldioxid.",
+    "C": "Vi andas in syre för att kunna förbränna socker i cellerna.",
+    "D": "Vid cellandningen tillverkas socker.",
+    "E": "Solenergi omvandlas direkt till rörelseenergi i våra muskler."
+   },
+   "correct": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": "biologi7-k6",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Näringskedjor och näringsvävar: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "En näringsväv består av många näringskedjor som hänger ihop.",
+    "B": "Ett djur kan bara ha en roll i en näringsväv, antingen växtätare eller rovdjur.",
+    "C": "Toppkonsumenter är de djur som kommer sist i en näringskedja.",
+    "D": "Växterna är konsumenter i en näringskedja.",
+    "E": "Pilarna i en näringskedja visar åt vilket håll näringen går."
+   },
+   "correct": [
+    "A",
+    "C",
+    "E"
+   ]
+  },
+  {
+   "id": "biologi7-k7",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Näringspyramiden och miljögifter: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Halten av miljögifter är oftast högst längst ner i näringskedjan.",
+    "B": "Miljögifter lagras ofta i djurens fett.",
+    "C": "Det krävs mycket växter för att försörja ett litet antal rovdjur.",
+    "D": "Energi och miljögifter försvinner på samma sätt mellan nivåerna i en näringskedja.",
+    "E": "Människor kan vara toppkonsumenter."
+   },
+   "correct": [
+    "B",
+    "C",
+    "E"
+   ]
+  },
+  {
+   "id": "biologi7-k8",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Kolets och vattnets kretslopp: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "När vi eldar ved släpps kolet i veden tillbaka till luften som koldioxid.",
+    "B": "Olja, stenkol och naturgas har bildats av växter och djur som dog för miljontals år sedan.",
+    "C": "När havsvatten avdunstar följer saltet med upp i molnen.",
+    "D": "Kolets snabba kretslopp tar alltid miljontals år.",
+    "E": "Växterna tar upp mineralämnen ur luften."
+   },
+   "correct": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "biologi7-k9",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Biologisk mångfald och ekosystemtjänster: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Våtmarker som renar vatten är ett exempel på en ekosystemtjänst.",
+    "B": "Genetisk variation uppstår bland annat genom sexuell förökning och mutationer.",
+    "C": "En regnskog har oftast låg biologisk mångfald.",
+    "D": "Om en art försvinner påverkar det aldrig andra arter.",
+    "E": "Fisk och trä från naturen räknas inte som ekosystemtjänster."
+   },
+   "correct": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "biologi7-k10",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Livet och dess uppkomst: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Alla organismer är uppbyggda av celler.",
+    "B": "När en organism växer är det samma sak som evolution.",
+    "C": "Flytande vatten är en förutsättning för att liv ska kunna uppstå.",
+    "D": "De första organismerna på jorden var flercelliga djur.",
+    "E": "Jorden ligger på lagom avstånd från solen, vilket ger en temperatur som passar liv."
+   },
+   "correct": [
+    "A",
+    "C",
+    "E"
+   ]
+  },
+  {
+   "id": "biologi7-k11",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Naturligt och sexuellt urval: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "De flesta arter får fler ungar än det finns resurser för att alla ska överleva.",
+    "B": "En individ kan ändra sina gener genom att träna mycket.",
+    "C": "Påfågelhanens stora och färggranna stjärt kan förklaras med sexuellt urval.",
+    "D": "De flesta mutationer är till fördel för individen.",
+    "E": "Evolutionen strävar efter att arterna ska bli så perfekta som möjligt."
+   },
+   "correct": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": "biologi7-k12",
+   "type": "multi",
+   "halfCredit": true,
+   "text": "Vilka av följande är bevis för evolution? Kryssa i alla som stämmer.",
+   "opts": {
+    "A": "Människan har en svanskota, en rest av en kroppsdel som hade en funktion hos våra förfäder.",
+    "B": "Likheter i DNA visar hur nära släkt olika organismer är med varandra.",
+    "C": "En katt kan få ungar med olika pälsfärg i samma kull.",
+    "D": "Människor kan lära sig nya saker under livet.",
+    "E": "Vissa djur sover på vintern."
+   },
+   "correct": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "biologi7-13",
+   "type": "open",
+   "points": 4,
+   "text": "Kolets kretslopp (4 p): En gammal tall i skogen dör och faller omkull. Beskriv vad som händer med kolet i trädet efter att det har dött, och hur kolet sedan kan bli en del av ett nytt träd. Förklara också varför ved som eldas räknas till kolets snabba kretslopp, medan olja räknas till det långsamma kretsloppet.",
+   "modelAnswer": "1 p: Nedbrytare (svampar, bakterier, maskar) bryter ner det döda trädet. 1 p: Vid nedbrytningen andas nedbrytarna ut kolet som koldioxid till luften. 1 p: Ett nytt träd tar upp koldioxiden vid fotosyntesen och bygger socker, stam och löv av kolet. 1 p: Ved har nyss tagit upp kolet från luften (snabba kretsloppet, upp till ca 100 år). Olja bildades av växter och djur för miljontals år sedan, så kolet har varit fastlåst länge (långsamma kretsloppet)."
+  },
+  {
+   "id": "biologi7-14",
+   "type": "open",
+   "points": 4,
+   "text": "Evolution (4 p): Fjällharen har brun päls på sommaren och vit päls på vintern. Förklara hur det kan ha gått till när fjällharen under många generationer fick vit vinterpäls. Använd begreppen variation, mutation, naturligt urval och anpassning. Beskriv också vad som kan hända med fjällharen om snön kommer allt senare på hösten på grund av ett varmare klimat.",
+   "modelAnswer": "1 p: Det finns variation i pälsfärg mellan harar, bland annat genom mutationer. 1 p: Harar med ljusare vinterpäls syntes sämre i snön och blev mer sällan tagna av rovdjur (naturligt urval). 1 p: De överlevde, fick fler ungar och förde vidare generna. Efter många generationer blev arten anpassad med vit vinterpäls. 1 p: Om snön kommer senare syns de vita hararna på den bruna marken och blir lättare byten. Arten kan minska, eller så gynnas harar som byter päls senare om den variationen finns."
+  },
+  {
+   "id": "biologi7-15",
+   "type": "open",
+   "points": 3,
+   "text": "Näringsväv (3 p): I en sjö finns denna näringsväv: växtplankton äts av djurplankton. Djurplankton äts av både mört och abborre. Abborren äter också mört. Gäddan äter både mört och abborre. Fiskgjusen fångar gädda och abborre. Tänk dig att människor fiskar upp nästan alla gäddor i sjön. Beskriv minst två saker som kan hända med de andra arterna och förklara varför.",
+   "modelAnswer": "1 p: Mört och abborre blir fler, eftersom färre gäddor äter dem. 1 p: Fler mörtar och abborrar äter mer djurplankton. Djurplankton minskar och växtplankton kan öka. 1 p: Fiskgjusen får färre gäddor att fånga, men kan äta fler abborrar. Förklaring: arterna hänger ihop i flera näringskedjor, så förändringen sprider sig i väven."
+  },
+  {
+   "id": "biologi7-16",
+   "type": "open",
+   "points": 3,
+   "text": "Miljögifter och bioackumulering (3 p): I en sjö har det kommit ut en liten mängd miljögift. Anna äter ofta gädda från sjön. Erik äter mest grönsaker som odlats vid sjön. Vem av dem riskerar att få i sig mest miljögift? Förklara varför, och förklara varför miljögiftet inte försvinner på vägen genom näringskedjan på samma sätt som energin gör.",
+   "modelAnswer": "1 p: Anna riskerar mest, eftersom gäddan är en toppkonsument högt upp i näringskedjan. 1 p: Varje djur äter många byten och samlar på sig allt deras gift, så halten ökar för varje steg. 1 p: Energin förbrukas när djuren rör sig och håller värmen, men miljögiftet kan inte förbrännas eller kissas ut. Det lagras i fettet."
+  },
+  {
+   "id": "biologi7-17",
+   "type": "open",
+   "points": 3,
+   "text": "Toppkonsumenter och område (3 p): Ett lodjur behöver ett mycket större område att leva i än en skogshare. Förklara varför toppkonsumenter behöver större områden än växtätare. Använd näringspyramiden och det du vet om hur mycket energi som går förlorad mellan nivåerna i en näringskedja.",
+   "modelAnswer": "1 p: Ungefär 90 % av energin går förlorad mellan varje nivå, eftersom djuren använder den till att röra sig och hålla värmen. 1 p: Därför finns det mycket mindre energi kvar högst upp i näringspyramiden, och det finns färre rovdjur än växtätare. 1 p: Lodjuret måste äta många harar för att få tillräckligt med energi, och hararna behöver i sin tur mycket växter. Det kräver ett stort område."
+  }
+ ],
+ "biologi8": [
+  {
+   "id": "biologi8-k1",
+   "type": "multi",
+   "text": "Cellen: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Cellmembranet finns bara i växtceller.",
+    "B": "Mitokondrierna är cellens kraftverk, där cellandningen sker.",
+    "C": "Allt liv är uppbyggt av celler.",
+    "D": "Vid cellandningen bildas syre och socker.",
+    "E": "Växtceller har kloroplaster, där fotosyntesen sker."
+   },
+   "correct": [
+    "B",
+    "C",
+    "E"
+   ],
+   "expl": "Varför: Alla celler har cellmembran. Vid cellandningen förbrukas socker och syre, och det bildas energi, koldioxid och vatten."
+  },
+  {
+   "id": "biologi8-k2",
+   "type": "multi",
+   "text": "Skelett, muskler och hud: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Skelettet skyddar inre organ, till exempel skyddar skallen hjärnan.",
+    "B": "Glatt muskulatur finns främst i armar och ben.",
+    "C": "Huden är kroppens största organ.",
+    "D": "Vi svettas för att värma upp kroppen.",
+    "E": "Skelettet består av döda celler utan blodkärl."
+   },
+   "correct": [
+    "A",
+    "C"
+   ],
+   "expl": "Varför: Glatt muskulatur finns i till exempel tarmar och blodkärl. Svett kyler kroppen. Skelettet är levande och bildar blodkroppar i benmärgen."
+  },
+  {
+   "id": "biologi8-k3",
+   "type": "multi",
+   "text": "Andning: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Luften går genom luftstrupen direkt in i hjärtat.",
+    "B": "Lungblåsorna är omgivna av tunna blodkärl som kallas kapillärer.",
+    "C": "Syre och koldioxid transporteras i blodet av blodplättarna.",
+    "D": "När vi andas ut lämnar koldioxid kroppen.",
+    "E": "Andningens viktigaste uppgift är att ge cellerna socker."
+   },
+   "correct": [
+    "B",
+    "D"
+   ],
+   "expl": "Varför: Luften går till lungorna. Syre transporteras av de röda blodkropparna. Andningen ger cellerna syre och för bort koldioxid."
+  },
+  {
+   "id": "biologi8-k4",
+   "type": "multi",
+   "text": "Blodomloppet: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Hjärtat pumpar runt ungefär 5 liter blod i kroppen.",
+    "B": "Kapillärerna är kroppens största blodkärl.",
+    "C": "Det lilla kretsloppet går mellan hjärtat och lungorna.",
+    "D": "I det stora kretsloppet transporterar blodet syre, näring och hormoner ut till kroppens celler.",
+    "E": "Hjärtat är en enkel pump med bara ett kretslopp."
+   },
+   "correct": [
+    "A",
+    "C",
+    "D"
+   ],
+   "expl": "Varför: Kapillärerna är de minsta blodkärlen. Hjärtat är en dubbelpump med två kretslopp."
+  },
+  {
+   "id": "biologi8-k5",
+   "type": "multi",
+   "text": "Blod och blodgrupper: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "De vita blodkropparna ingår i immunförsvaret.",
+    "B": "Blodplasman består mest av röda blodkroppar.",
+    "C": "De röda blodkropparna hjälper till när ett sår ska läka.",
+    "D": "En person som är Rh− har Rh-proteinet på sina röda blodkroppar.",
+    "E": "Blodgrupp AB har både A- och B-proteiner på de röda blodkropparna."
+   },
+   "correct": [
+    "A",
+    "E"
+   ],
+   "expl": "Varför: Blodplasman består mest av vatten. Det är blodplättarna som hjälper vid sårläkning. Rh− betyder att man saknar proteinet."
+  },
+  {
+   "id": "biologi8-k6",
+   "type": "multi",
+   "text": "Bakterier, virus och kroppens försvar: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Bakterier är encelliga organismer, och de flesta är ofarliga eller till och med nyttiga.",
+    "B": "Alla bakterier orsakar sjukdomar.",
+    "C": "Virus kan föröka sig på egen hand, utan att ta över en levande cell.",
+    "D": "Vaccination fungerar genom att döda alla bakterier i kroppen.",
+    "E": "Flimmerhår och slemhinnor hör till kroppens inre försvar."
+   },
+   "correct": [
+    "A"
+   ],
+   "expl": "Varför: De flesta bakterier är ofarliga. Virus måste ta över en cell för att föröka sig. Vaccin lär immunförsvaret att känna igen ett smittämne. Flimmerhår och slemhinnor är en del av det yttre försvaret."
+  },
+  {
+   "id": "biologi8-k7",
+   "type": "multi",
+   "text": "Njurar, lever och lymfsystem: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Lymfsystemet tar upp överskottsvätska från vävnaderna och för tillbaka den till blodet.",
+    "B": "Urinen samlas i urinblåsan innan den lämnar kroppen.",
+    "C": "Levern tillverkar urin.",
+    "D": "Njurarna tillverkar galla som finfördelar fettet i maten.",
+    "E": "I lymfkörtlarna renas lymfan av vita blodkroppar."
+   },
+   "correct": [
+    "A",
+    "B",
+    "E"
+   ],
+   "expl": "Varför: Det är njurarna som bildar urin, och det är levern som tillverkar galla."
+  },
+  {
+   "id": "biologi8-k8",
+   "type": "multi",
+   "text": "Nervsystemet och hormonsystemet: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Storhjärnan tolkar sinnesintryck och styr de rörelser vi gör med viljan.",
+    "B": "Hypotalamus reglerar hunger och törst och styr hormonsystemet via hypofysen.",
+    "C": "Ryggmärgen ingår inte i nervsystemet.",
+    "D": "Hormoner skickas som elektriska signaler genom nerverna.",
+    "E": "Hjärnstammen kontrollerar balansen och samordnar rörelserna."
+   },
+   "correct": [
+    "A",
+    "B"
+   ],
+   "expl": "Varför: Nervsystemet består av hjärnan, ryggmärgen och nerverna. Hormoner sprids med blodet. Det är lillhjärnan som styr balansen."
+  },
+  {
+   "id": "biologi8-k9",
+   "type": "multi",
+   "text": "Sinnen och droger: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Alkohol förstärker hjärnans signaler, så att man reagerar snabbare.",
+    "B": "Smaksinnet kan bara registrera fem grundsmaker: sött, salt, surt, beskt och umami.",
+    "C": "Luktsinnet tröttnar aldrig, så man känner alltid lukten i sitt eget hem lika starkt.",
+    "D": "Abstinens innebär att man mår dåligt, till exempel blir ångestfylld eller fysiskt sjuk, när drogen går ur kroppen.",
+    "E": "Stavarna i ögats näthinna gör att vi ser färger."
+   },
+   "correct": [
+    "B",
+    "D"
+   ],
+   "expl": "Varför: Alkohol bedövar nervsystemet. Luktsinnet tröttnar (adaptation). Det är tapparna som ser färger, stavarna ser ljus och svartvitt."
+  },
+  {
+   "id": "biologi8-k10",
+   "type": "multi",
+   "text": "Pubertet och fortplantning: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Vid IVF (konstgjord befruktning) befruktas ägget av spermier i en odlingsskål.",
+    "B": "Enäggstvillingar bildas av två olika ägg som befruktas samtidigt.",
+    "C": "Könshormonerna testosteron och östrogen sätter igång kroppens förändringar i puberteten.",
+    "D": "En graviditet varar ungefär 20 veckor.",
+    "E": "När en spermie har trängt in i ägget ändras äggets yta, så att inga fler spermier kommer in."
+   },
+   "correct": [
+    "A",
+    "C",
+    "E"
+   ],
+   "expl": "Varför: Enäggstvillingar bildas av ett ägg som delar sig. Två ägg ger tvåäggstvillingar. En graviditet varar ungefär 40 veckor."
+  },
+  {
+   "id": "biologi8-k11",
+   "type": "multi",
+   "text": "Preventivmedel och könssjukdomar: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Spiral och p-stav skyddar inte mot könssjukdomar.",
+    "B": "Hiv kan botas med antibiotika.",
+    "C": "Klamydia orsakas av bakterier och kan botas med antibiotika.",
+    "D": "Att bara ha sex under ”säkra perioder” i menscykeln är en säker metod för att undvika graviditet.",
+    "E": "Kondom skyddar inte mot könssjukdomar vid oralsex."
+   },
+   "correct": [
+    "A",
+    "C"
+   ],
+   "expl": "Varför: Hiv är ett virus, och antibiotika hjälper inte mot virus. Spermier kan leva flera dygn, så ”säkra perioder” är en mycket osäker metod. Kondom skyddar vid vaginala, anala och orala samlag."
+  },
+  {
+   "id": "biologi8-k12",
+   "type": "multi",
+   "text": "Relationer, identitet och samtycke: Kryssa i alla påståenden som är rätta.",
+   "opts": {
+    "A": "Om man har varit tillsammans länge behöver man inte bry sig om samtycke.",
+    "B": "Samtycke betyder att båda vill och visar det.",
+    "C": "Om någon är så full att hen inte kan svara räknas det som ett ja.",
+    "D": "Att kontrollera sin partners mobil och bestämma vem hen får träffa är tecken på en relation som inte är bra.",
+    "E": "Könsidentitet handlar om ens inre upplevelse av vilket kön man har."
+   },
+   "correct": [
+    "B",
+    "D",
+    "E"
+   ],
+   "expl": "Varför: Samtycke gäller alltid, även i långa relationer. Den som inte kan svara kan inte samtycka, och tystnad eller passivitet är aldrig ett ja."
+  },
+  {
+   "id": "biologi8-13a",
+   "type": "open",
+   "points": 2,
+   "text": "Blodet består av fyra delar. Nämn dem och beskriv vad var och en gör. (2 p)",
+   "modelAnswer": "Blodplasma: en vätska som mest består av vatten och transporterar näring och andra ämnen. Röda blodkroppar: transporterar syre. Vita blodkroppar: bekämpar bakterier och virus. Blodplättar: hjälper till vid sårläkning. Poängsättning: 1 p om två delar är rätt nämnda och beskrivna, 2 p om alla fyra delar är rätt nämnda och beskrivna."
+  },
+  {
+   "id": "biologi8-13b",
+   "type": "open",
+   "points": 2,
+   "text": "Beskriv blodets väg i det lilla och det stora kretsloppet. Berätta vad som händer med blodet i lungorna och i kapillärerna ute i kroppen. (2 p)",
+   "modelAnswer": "1 p – lilla kretsloppet: hjärtat pumpar blodet till lungorna, där blodet tar upp syre och lämnar koldioxid, och blodet går sedan tillbaka till hjärtat. 1 p – stora kretsloppet: hjärtat pumpar ut det syrerika blodet i artärerna till kroppen. I kapillärerna lämnar syre och näring blodet och går till cellerna, och koldioxid och avfall tas upp. Blodet går tillbaka till hjärtat i venerna."
+  },
+  {
+   "id": "biologi8-13c",
+   "type": "open",
+   "points": 1,
+   "text": "Lisa har blodgrupp A och har förlorat mycket blod i en olycka. Förklara varför hon inte kan få blod från vem som helst. (1 p)",
+   "modelAnswer": "Blodgruppen avgörs av proteiner på de röda blodkropparna. Om Lisa får blod som inte passar ihop med hennes blodgrupp kan kroppen reagera mot blodet, och det kan vara livsfarligt. Givarens och mottagarens blodgrupper måste passa ihop."
+  },
+  {
+   "id": "biologi8-14a",
+   "type": "open",
+   "points": 1,
+   "text": "Förklara skillnaden mellan bakterier och virus. (1 p)",
+   "modelAnswer": "Bakterier är encelliga levande organismer. Virus räknas inte som levande, eftersom de måste ta över en levande cell för att föröka sig. Antibiotika hjälper mot bakterier men inte mot virus."
+  },
+  {
+   "id": "biologi8-14b",
+   "type": "open",
+   "points": 2,
+   "text": "Förklara hur en vaccination gör att man blir immun mot en sjukdom. Använd begreppen smittämne, B-celler, antikroppar och minne. (2 p)",
+   "modelAnswer": "1 p: Vid vaccination sprutas en liten mängd av ett smittämne in i kroppen. Immunförsvaret lär sig känna igen det, och B-cellerna börjar tillverka antikroppar. 1 p: Kroppen skapar ett minne (med hjälp av T- och B-celler). Om man senare möter det riktiga smittämnet är försvaret redo direkt, och man blir inte sjuk. Då är man immun."
+  },
+  {
+   "id": "biologi8-14c",
+   "type": "open",
+   "points": 1,
+   "text": "Ge två orsaker till att allt fler bakterier blir resistenta mot antibiotika. (1 p)",
+   "modelAnswer": "Två av följande: antibiotika skrivs ut i onödan, till exempel mot virusinfektioner; djur får antibiotika i fodret för att växa snabbare; fabriker som tillverkar antibiotika släpper ut rester i naturen. För 1 p ska två orsaker vara rätt angivna."
+  },
+  {
+   "id": "biologi8-15a",
+   "type": "open",
+   "points": 1,
+   "text": "Vad startar puberteten, och vilka hormoner gör att kroppen förändras? (1 p)",
+   "modelAnswer": "Puberteten startar med hormoner från hypofysen. De gör att könshormonerna testosteron och östrogen börjar bildas, och de sätter igång kroppens förändringar."
+  },
+  {
+   "id": "biologi8-15b",
+   "type": "open",
+   "points": 1,
+   "text": "Beskriv spermiernas väg efter ett samlag och var befruktningen sker. (1 p)",
+   "modelAnswer": "Spermierna simmar från slidan, genom livmodern och upp i äggledarna. Befruktningen sker i äggledaren, där en spermie kan möta ett moget ägg."
+  },
+  {
+   "id": "biologi8-15c",
+   "type": "open",
+   "points": 2,
+   "text": "Beskriv hur fostret får näring och skydd under graviditeten. Använd begreppen moderkaka, navelsträng och fostervatten. (2 p)",
+   "modelAnswer": "1 p: Fostret får näring och syre från moderkakan via navelsträngen. 1 p: Fostret svävar i fostervatten innanför fosterhinnorna, som skyddar det."
+  },
+  {
+   "id": "biologi8-16a",
+   "type": "open",
+   "points": 1,
+   "text": "Sam och Robin träffas på en fest. Robin har druckit mycket alkohol. Förklara hur alkohol påverkar nervsystemet och omdömet. (1 p)",
+   "modelAnswer": "Alkohol bedövar nervsystemet genom att förstärka bromsande signaler. Omdömet och minnet blir sämre, och risken för olyckor ökar."
+  },
+  {
+   "id": "biologi8-16b",
+   "type": "open",
+   "points": 1,
+   "text": "Sam och Robin träffas på en fest och Robin har druckit mycket alkohol. Sam vill ha sex med Robin. Förklara med hjälp av samtyckeslagen varför Sam inte kan anta att Robin samtycker. (1 p)",
+   "modelAnswer": "Enligt samtyckeslagen ska sex vara frivilligt, och båda måste vilja och visa det. Den som är kraftigt berusad kan inte ge ett riktigt samtycke, och tystnad eller passivitet är inte ett ja."
+  },
+  {
+   "id": "biologi8-16c",
+   "type": "open",
+   "points": 1,
+   "text": "En person på en fest har haft sex utan kondom med en ny partner, men har inga symtom. Förklara varför hen ändå bör testa sig, och vad smittskyddslagen säger. (1 p)",
+   "modelAnswer": "Många könssjukdomar ger inga symtom, så man kan vara smittad och sprida smittan utan att veta om det. Enligt smittskyddslagen måste man testa sig vid misstanke om smitta, och vården kontaktar dem man haft sex med så att smittspridningen stoppas."
+  },
+  {
+   "id": "biologi8-16d",
+   "type": "open",
+   "points": 1,
+   "text": "Ge två exempel på vad som kännetecknar en bra relation. (1 p)",
+   "modelAnswer": "Två exempel, till exempel: man respekterar varandra, man litar på varandra, man kan säga vad man tycker och känner, ingen kontrollerar eller pressar den andra."
   }
  ]
 };

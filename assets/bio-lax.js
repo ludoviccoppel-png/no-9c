@@ -243,7 +243,7 @@ const Lax = (() => {
       const wrap = document.createElement("div");
       wrap.className = "q-image-wrap";
       const img = document.createElement("img");
-      img.src = "public/images/" + q.image;
+      img.src = "../img/" + q.image;
       img.alt = "Bild till frågan";
       wrap.appendChild(img);
       box.appendChild(wrap);

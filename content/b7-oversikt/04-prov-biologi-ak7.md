@@ -24,4 +24,4 @@ Här testas om du kan planera, förbättra och analysera en undersökning samt r
 
 Svara på frågorna, få ditt svar bedömt och be om tips.
 
-<!--LAX evolution7 ekologi7-->
+<!--LAX biologi7 evolution7 ekologi7-->
