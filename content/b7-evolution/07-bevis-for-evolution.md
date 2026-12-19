@@ -1,7 +1,7 @@
 ---
 title: Bevis för evolution
 ---
-<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=u_nMnpHFv8Y" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Evolutionens bevis</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=JcsSN2Co5I4" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Bevis för evolution</b><br>YouTube</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 307–322</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=u_nMnpHFv8Y" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Evolutionens bevis</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=JcsSN2Co5I4" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Bevis för evolution</b><br>YouTube</span></a></div>
 
 ## Charles Darwin
 
