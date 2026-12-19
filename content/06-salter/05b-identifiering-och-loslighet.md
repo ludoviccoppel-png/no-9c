@@ -45,6 +45,8 @@ Om två saltlösningar (som är lättlösliga i vatten) blandas med varandra kan
 
 Ett salt består av en positiv och en negativ jon. Med två enkla test kan man ta reda på vilka joner ett okänt salt innehåller.
 
+<div class="video-short"><iframe src="https://www.youtube-nocookie.com/embed/idWQLCwW_FU" title="Identifiering av salter" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+
 ### Den positiva jonen – lågfärg
 
 Salters positiva joner är nästan alltid metalljoner. Metalljoner ger ifrån sig olika färger när de upphettas. Detta utnyttjas i fyrverkerier. En bengalisk eld kan t.ex. få grön färg av bariumjoner eller röd färg av strontiumjoner.
