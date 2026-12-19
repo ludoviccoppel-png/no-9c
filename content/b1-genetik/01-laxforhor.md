@@ -1,6 +1,8 @@
 ---
 title: Läxförhör genetik
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/laxforhor-genetik.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxförhöret som PDF</b><br>skriv ut eller ladda ner</span></a></div>
+
 Klicka på en fråga för att se svaret. Längst ned finns ett interaktivt läxförhör där ditt svar bedöms.
 
 ## Celler och gener
