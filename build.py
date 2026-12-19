@@ -18,13 +18,19 @@ SECTIONS = {
     'b8-oversikt':   ('Översikt', '#c9a227', 'bio8'),
     '00a-resonera':  ('RESONERA', '#b0428f', ('kemi', 'bio', 'kemi8', 'bio8')),
     '00b-undersoka': ('UNDERSÖKA', '#c99a12', ('kemi', 'bio', 'kemi8', 'bio8')),
+    'f00-planering': ('Planering', '#e0b43a', ('fys', 'bio7', 'kemi7')),
+    'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
+    'b7-oversikt':   ('Översikt', '#c9a227', 'bio7'),
+    'k7-oversikt':   ('Översikt', '#c9a227', 'kemi7'),
+    'f0a-resonera':  ('RESONERA', '#b0428f', ('fys', 'bio7', 'kemi7')),
+    'f0b-planera':   ('UNDERSÖKA', '#c99a12', ('fys', 'bio7', 'kemi7')),
     '01-periodiska': ('1) Periodiska systemet och kemisk bindning', '#2b7bb9', ('kemi', 'kemi8')),
     '02-reaktioner': ('2) Kemiska reaktioner', '#7b3fb5', 'kemi'),
-    '03-syror':      ('3) Syror och baser', '#c0392b', 'kemi'),
+    '03-syror':      ('3) Syror och baser', '#c0392b', ('kemi', 'kemi7')),
     '04-miljo':      ('4) Miljökemi', '#2e9e5b', 'kemi'),
     '05-vatten':     ('5) Rep. Vatten och organisk kemi', '#178f9e', 'kemi'),
     '06-salter':     ('6) Salter', '#d4762c', 'kemi'),
-    '07-grundkemi':  ('Grundkemi (åk 7)', '#5a6b7b', 'kemi'),
+    '07-grundkemi':  ('Grundkemi (åk 7)', '#5a6b7b', ('kemi', 'kemi7')),
     'b1-genetik':    ('Genetik', '#7a4fc0', 'bio'),
     'b2-evolution':  ('Evolution', '#2f8f5b', 'bio'),
     'b3-ekologi':    ('Ekologi', '#5b9a2a', ('bio', 'bio8')),
@@ -32,11 +38,6 @@ SECTIONS = {
     'b8-manniskokroppen': ('Människokroppen', '#c2455a', 'bio8'),
     'k8-reaktioner': ('2) Kemiska reaktioner', '#7b3fb5', 'kemi8'),
     'k8-organisk':   ('3) Organisk kemi', '#3a8a4a', 'kemi8'),
-    'f00-planering': ('Planering', '#e0b43a', ('fys', 'bio7')),
-    'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
-    'b7-oversikt':   ('Översikt', '#c9a227', 'bio7'),
-    'f0a-resonera':  ('RESONERA', '#b0428f', ('fys', 'bio7')),
-    'f0b-planera':   ('UNDERSÖKA', '#c99a12', ('fys', 'bio7')),
     'b7-evolution':  ('Evolution', '#2f8f5b', 'bio7'),
     'b7-ekologi':    ('Ekologi', '#5b9a2a', 'bio7'),
     'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
@@ -46,9 +47,10 @@ SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
         'bio':  ('9C Biologi', '9C – Biologi', 'biologi.html'),
         'fys':  ('7B Fysik', '7B – Fysik', 'fysik.html'),
         'bio7': ('7B Biologi', '7B – Biologi', 'biologi7b.html'),
+        'kemi7': ('7B Kemi', '7B – Kemi', 'kemi7b.html'),
         'kemi8': ('8D Kemi', '8D – Kemi', 'kemi8d.html'),
         'bio8': ('8D Biologi', '8D – Biologi', 'biologi8d.html')}
-CLASS = {'kemi': '9C', 'bio': '9C', 'fys': '7B', 'bio7': '7B', 'kemi8': '8D', 'bio8': '8D'}
+CLASS = {'kemi': '9C', 'bio': '9C', 'fys': '7B', 'bio7': '7B', 'kemi7': '7B', 'kemi8': '8D', 'bio8': '8D'}
 SITE = '9C – Kemi'
 import hashlib as _h
 CSS_V = _h.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'style.css'), 'rb').read()).hexdigest()[:8]
@@ -161,7 +163,7 @@ def nav(secs, cur_dir=None, cur_file=None, prefix='../'):
     h = ['<nav class="side">' + switcher(prefix)]
     for s in secs:
         open_ = ' open' if s['dir'] == cur_dir else ''
-        h.append(f'<details class="sec {" ".join("s-" + x for x in s["subj"])}"{open_} style="--c:{s["color"]}"><summary>{html.escape(s["name"])}</summary><ul>')
+        h.append(f'<details class="sec d-{s["dir"]} {" ".join("s-" + x for x in s["subj"])}"{open_} style="--c:{s["color"]}"><summary>{html.escape(s["name"])}</summary><ul>')
         for p in s['pages']:
             cls = ' class="cur"' if (s['dir'] == cur_dir and p['file'] == cur_file) else ''
             h.append(f'<li><a{cls} href="{prefix}{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>')
@@ -259,12 +261,12 @@ def build():
     # startsidor: index.html (kemi) och biologi.html (biologi)
     for subj, (label, site, fname) in SUBJ.items():
         cards = ''
-        for s in secs:
+        for s in (sorted(secs, key=lambda x: {'07-grundkemi': 1, '03-syror': 2}.get(x['dir'], 0)) if subj == 'kemi7' else secs):
             if subj not in s['subj']:
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
             cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{html.escape(s["name"])}</a></h2><ul>{lis}</ul></section>'
-        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten', 'bio7': 'biologiavsnitten', 'bio8': 'biologiavsnitten'}[subj]
+        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten', 'bio7': 'biologiavsnitten', 'bio8': 'biologiavsnitten', 'kemi7': 'kemiavsnitten'}[subj]
         if subj == 'kemi8':
             intro = ('<p class="lead">Här finns kemiavsnitten från 8D:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
@@ -273,9 +275,9 @@ def build():
                      '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-8d.html" data-book="8d">Laddar veckans planering …</div>'
                      '<a href="k8-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
-        elif subj in ('bio7', 'bio8'):
-            kl, src, book, plan = ('7B', 'veckoplanering-7b.html', '7b', 'f00-planering') if subj == 'bio7' else ('8D', 'veckoplanering-8d.html', '8d', 'k8-planering')
-            intro = (f'<p class="lead">Här finns biologiavsnitten från {kl}:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
+        elif subj in ('bio7', 'bio8', 'kemi7'):
+            kl, src, book, plan = ('7B', 'veckoplanering-7b.html', '7b', 'f00-planering') if subj in ('bio7', 'kemi7') else ('8D', 'veckoplanering-8d.html', '8d', 'k8-planering')
+            intro = (f'<p class="lead">Här finns {amne} från {kl}:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
                      'Planering, RESONERA och UNDERSÖKA är gemensamma med de andra NO-ämnena i klassen.</p>'
                      '<p class="note">Filmerna från Begreppa och SLI kräver inloggning via skolan.</p>'

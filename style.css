@@ -189,7 +189,8 @@ html[data-subj="bio"] nav.side details.sec:not(.s-bio),
 html[data-subj="fys"] nav.side details.sec:not(.s-fys),
 html[data-subj="kemi8"] nav.side details.sec:not(.s-kemi8),
 html[data-subj="bio7"] nav.side details.sec:not(.s-bio7),
-html[data-subj="bio8"] nav.side details.sec:not(.s-bio8) { display: none; }
+html[data-subj="bio8"] nav.side details.sec:not(.s-bio8),
+html[data-subj="kemi7"] nav.side details.sec:not(.s-kemi7) { display: none; }
 html[data-subj="bio7"] .subj-switch .sw-bio7 { background: #3f9a4f; color: #fff !important; }
 html[data-subj="bio8"] .subj-switch .sw-bio8 { background: #2a8a6a; color: #fff !important; }
 @media (max-width: 860px) { .subj-switch { flex-wrap: wrap; } }
@@ -217,3 +218,9 @@ h2:hover .lu-btn,h3:hover .lu-btn,.lu-btn:focus{opacity:1}
 .lu-current{background:#fff3b0 !important;border-radius:6px;box-shadow:0 0 0 4px #fff3b0;transition:background .2s}
 .lu-sel{position:absolute;z-index:60;border:0;border-radius:999px;background:#1d2a24;color:#fff;padding:7px 12px;font:inherit;font-size:.9rem;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.2)}
 @media print{.lu-bar,.lu-btn,.lu-sel{display:none!important}}
+
+html[data-subj="kemi7"] .subj-switch .sw-kemi7 { background: #5a6b7b; color: #fff !important; }
+@media (min-width: 861px) { html[data-subj="kemi7"] nav.side { display: flex; flex-direction: column; } }
+@media (max-width: 860px) { html[data-subj="kemi7"] body.navopen nav.side { display: flex; flex-direction: column; } }
+html[data-subj="kemi7"] nav.side .d-07-grundkemi { order: 1; }
+html[data-subj="kemi7"] nav.side .d-03-syror { order: 2; }

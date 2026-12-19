@@ -121,7 +121,7 @@
 
     // 🔊 vid varje rubrik: läs avsnittet
     main.querySelectorAll('h2,h3').forEach(function (h) {
-      if (h.closest(SKIP)) return;
+      if (h.closest(SKIP) || h.closest('.card')) return;
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'lu-btn'; b.textContent = '🔊';
       b.title = 'Läs upp avsnittet'; b.setAttribute('aria-label', 'Läs upp avsnittet ' + h.textContent);
