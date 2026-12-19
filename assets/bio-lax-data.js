@@ -2504,6 +2504,97 @@ const LAX_DATA = {
    "text": "Ge två exempel på vad som kännetecknar en bra relation. (1 p)",
    "modelAnswer": "Två exempel, till exempel: man respekterar varandra, man litar på varandra, man kan säga vad man tycker och känner, ingen kontrollerar eller pressar den andra."
   }
+ ],
+ "varme7": [
+  {
+   "id": "varme7-1",
+   "type": "open",
+   "points": 1,
+   "text": "Vad är värme?",
+   "modelAnswer": "Värme är energi som överförs från ett område med högre temperatur till ett område med lägre temperatur."
+  },
+  {
+   "id": "varme7-2",
+   "type": "open",
+   "points": 1,
+   "text": "Vad är temperatur ett mått på?",
+   "modelAnswer": "Temperatur är ett mått på hur snabbt partiklarna vibrerar och rör sig. Ju varmare, desto snabbare rör de sig."
+  },
+  {
+   "id": "varme7-3",
+   "type": "open",
+   "points": 2,
+   "text": "Beskriv hur partiklarna rör sig i fast form, vätskeform och gasform.",
+   "modelAnswer": "Fast form: partiklarna sitter tätt och vibrerar på plats. Vätskeform: partiklarna sitter nära varandra men kan glida förbi varandra. Gasform: partiklarna är långt ifrån varandra och rör sig fritt och snabbt."
+  },
+  {
+   "id": "varme7-4",
+   "type": "mc",
+   "points": 1,
+   "text": "Vad kallas den lägsta temperatur som finns, ungefär −273 °C?",
+   "opts": {
+    "A": "Fryspunkten",
+    "B": "Den absoluta nollpunkten",
+    "C": "Kokpunkten",
+    "D": "Smältpunkten"
+   },
+   "correct": "B"
+  },
+  {
+   "id": "varme7-5",
+   "type": "open",
+   "points": 3,
+   "text": "Redogör för de tre olika sätt som värme sprids på. Ge ett exempel på varje.",
+   "modelAnswer": "Ledning: partiklarna knuffar på varandra och för vidare rörelsen, t.ex. stekpannans handtag blir varmt. Strömning: varm vätska eller gas blandas med kall, t.ex. elementet värmer luften i rummet. Strålning: ljus (fotoner) från en varm källa omvandlas till värme när det träffar ett föremål, t.ex. solen."
+  },
+  {
+   "id": "varme7-6",
+   "type": "mc",
+   "points": 1,
+   "text": "Vilka material leder värme bäst?",
+   "opts": {
+    "A": "Trä",
+    "B": "Plast",
+    "C": "Metaller",
+    "D": "Luft"
+   },
+   "correct": "C"
+  },
+  {
+   "id": "varme7-7",
+   "type": "open",
+   "points": 1,
+   "text": "Ge två exempel på material som leder värme dåligt.",
+   "modelAnswer": "Till exempel trä, luft, plast, ull eller frigolit."
+  },
+  {
+   "id": "varme7-8",
+   "type": "open",
+   "points": 2,
+   "text": "Varför känns en järnstav kallare än en trästav, fast de har samma temperatur?",
+   "modelAnswer": "Järn är en bra värmeledare och leder snabbt bort värmen från handen, så handen kyls och det känns kallt. Trä leder värme dåligt, så värmen leds bort långsamt."
+  },
+  {
+   "id": "varme7-9",
+   "type": "open",
+   "points": 1,
+   "text": "Varför håller en fleecetröja dig varm?",
+   "modelAnswer": "Mellan fibrerna finns luft, och luft är en dålig värmeledare. Därför leds värmen från kroppen inte så lätt ut till den kalla luften."
+  },
+  {
+   "id": "varme7-10",
+   "type": "open",
+   "points": 2,
+   "text": "Vad menas med specifik värmekapacitet? Vilket ämne har hög värmekapacitet?",
+   "modelAnswer": "Det är hur mycket energi ett ämne kan lagra när temperaturen ändras. Vatten har hög värmekapacitet – det krävs mycket värme för att höja vattnets temperatur."
+  },
+  {
+   "id": "varme7-11",
+   "type": "open",
+   "points": 2,
+   "text": "Varför ändrar havet temperatur långsammare än land?",
+   "modelAnswer": "Vatten har hög värmekapacitet. Det tar mycket energi att värma vattnet och det avger mycket energi när det svalnar, så havet värms och svalnar långsammare än land."
+  }
  ]
 };
 window.LAX_API_URL = "https://biologi-lgc.vercel.app/api/chat";
