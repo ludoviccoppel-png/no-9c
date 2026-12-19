@@ -36,6 +36,7 @@ SECTIONS = {
     'b3-ekologi':    ('Ekologi', '#5b9a2a', ('bio', 'bio8')),
     'b4-manniskokroppen': ('Människokroppen', '#c2455a', 'bio'),
     'b8-manniskokroppen': ('Människokroppen', '#c2455a', 'bio8'),
+    'k7-reaktioner': ('Kemiska reaktioner', '#7b3fb5', 'kemi7'),
     'k8-reaktioner': ('Kemiska reaktioner', '#7b3fb5', 'kemi8'),
     'k8-organisk':   ('Organisk kemi', '#3a8a4a', 'kemi8'),
     'b7-evolution':  ('Evolution', '#2f8f5b', 'bio7'),
@@ -193,8 +194,10 @@ CSS = open(os.path.join(ROOT, 'style.css'), encoding='utf-8').read() if os.path.
 
 
 def secname(n):
-    m = re.match(r'^(\d+\) )(.*)$', n)
-    return f'<span class="sec-nr">{html.escape(m.group(1))}</span>{html.escape(m.group(2))}' if m else html.escape(n)
+    m = re.match(r'^(\d+\) )?(.*?)( \(åk 7\))?$', n)
+    pre, mid, suf = m.group(1), m.group(2), m.group(3)
+    return ((f'<span class="sec-nr">{html.escape(pre)}</span>' if pre else '') + html.escape(mid)
+            + (f'<span class="sec-ak">{html.escape(suf)}</span>' if suf else ''))
 
 
 def nav(secs, cur_dir=None, cur_file=None, prefix='../'):
@@ -299,7 +302,7 @@ def build():
     # startsidor: index.html (kemi) och biologi.html (biologi)
     for subj, (label, site, fname) in SUBJ.items():
         cards = ''
-        for s in (sorted(secs, key=lambda x: {'07-grundkemi': 1, '03-syror': 2}.get(x['dir'], 0)) if subj == 'kemi7' else secs):
+        for s in (sorted(secs, key=lambda x: {'07-grundkemi': 1, '03-syror': 2, 'k7-reaktioner': 3}.get(x['dir'], 0)) if subj == 'kemi7' else secs):
             if subj not in s['subj']:
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
