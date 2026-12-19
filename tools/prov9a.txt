@@ -1,0 +1,72 @@
+Q|DNA, gener och kromosomer. Vilka påståenden stämmer?
+En gen är en del av en DNA-molekyl som innehåller instruktioner för att tillverka ett visst protein.
+I DNA kan alla kvävebaser binda till varandra.
+En kromosom består av tätt packat DNA.
+En människas könsceller innehåller 46 kromosomer.
+En gen är uppbyggd av aminosyror.
+Q|Celldelning. Vilka påståenden stämmer?
+Vid vanlig celldelning (mitos) får de två dottercellerna samma genetiska information som ursprungscellen.
+Reduktionsdelning (meios) sker när kroppen växer och när sår läker.
+Vid reduktionsdelning halveras antalet kromosomer.
+Innan en cell delar sig öppnas DNA-molekylen som ett blixtlås, och varje sträng används som mall för en ny sträng.
+En mutation i en hudcell förs vidare till personens barn.
+Q|Dominanta och recessiva anlag. Brun ögonfärg (B) dominerar över blå (b). Vilka påståenden stämmer?
+En person med anlagen Bb har bruna ögon.
+Två blåögda föräldrar kan få ett brunögt barn.
+Två brunögda föräldrar kan få ett blåögt barn.
+En person med blå ögon har anlagen bb.
+Ett recessivt anlag syns alltid, även om personen bara har det i enkel uppsättning.
+Q|Könsbundet arv. Vilka påståenden stämmer om röd-grön färgblindhet?
+Anlaget för färgblindhet sitter på X-kromosomen.
+Färgblindhet är vanligare hos män, eftersom män bara har en X- kromosom.
+En kvinna som har anlaget på en av sina X-kromosomer är alltid färgblind.
+En son ärver alltid sin X-kromosom från sin pappa.
+En färgblind pappa för alltid över färgblindhet till sina söner.
+Q|Proteinsyntesen. Vilka påståenden stämmer?
+En kopia av genen i form av RNA förs ut från cellkärnan till ribosomerna.
+Två kvävebaser i rad motsvarar en aminosyra.
+Proteiner tillverkas inne i mitokondrierna.
+Alla celler i kroppen tillverkar exakt samma proteiner hela tiden.
+Proteinets form avgör vilken uppgift det får i kroppen, till exempel som enzym eller hormon.
+Q|Genteknik och epigenetik. Vilka påståenden stämmer?
+En GMO är en organism vars DNA har förändrats med genteknik.
+Bakterier kan med genteknik fås att tillverka mänskligt insulin.
+Epigenetik innebär att ordningen på kvävebaserna i DNA ändras.
+Livsstil som kost, rökning och stress kan påverka vilka gener som är påslagna.
+Enäggstvillingar har olika DNA.
+Q|Evolutionens drivkrafter. Vilka påståenden stämmer?
+Naturligt urval innebär att de individer som är bäst anpassade till miljön har störst chans att överleva och få ungar.
+En individ kan få nya egenskaper som går i arv genom att anstränga sig mycket.
+Genetisk variation uppstår genom mutationer och sexuell förökning.
+Evolutionen har ett mål och strävar mot mer komplicerade varelser.
+Sexuellt urval kan förklara egenskaper som inte hjälper individen att överleva, som påfågelns stora stjärt.
+Q|Bevis för evolution och artbildning. Vilka påståenden stämmer?
+Människans arm, valens fena och fågelns vinge har liknande skelett, vilket tyder på ett gemensamt ursprung.
+Ju mer lika två arters DNA är, desto närmare släkt är de.
+En ny art bildas oftast när två populationer av samma art lever tillsammans och parar sig med varandra.
+Svanskotan hos människan är en rest av en kroppsdel som hade en funktion hos våra förfäder.
+Yngre fossil ligger oftast djupare i marken än äldre fossil.
+Q|Fotosyntes och cellandning. Vilka påståenden stämmer?
+Fotosyntesen sker i kloroplasterna, och cellandningen sker i mitokondrierna.
+Växter har bara fotosyntes, inte cellandning.
+Ämnena som bildas vid fotosyntesen används vid cellandningen, och tvärtom.
+Vid cellandningen omvandlas solenergi direkt till rörelseenergi.
+Djur hade inte kunnat finnas på jorden innan det fanns organismer med fotosyntes.
+Q|Människokroppens organsystem. Vilka påståenden stämmer?
+Flera liknande celler som samarbetar bildar en vävnad, och flera vävnader kan bilda ett organ.
+De röda blodkropparna transporterar syre till kroppens celler.
+Gasutbytet mellan luft och blod sker i lungblåsorna.
+Hjärtmuskeln styrs med viljan, precis som skelettmusklerna.
+Näringsämnena från maten tas främst upp i tjocktarmen.
+Q|Näringspyramiden. Vilka påståenden stämmer?
+Ungefär 90 % av energin går förlorad mellan varje nivå i näringspyramiden.
+Energin går främst förlorad som värme och rörelse.
+Det finns oftast fler toppkonsumenter än växtätare i ett ekosystem.
+Det krävs mycket växter för att försörja ett litet antal rovdjur.
+Toppkonsumenterna får mest energi av alla nivåer i näringspyramiden.
+Q|Miljögifter och bioackumulering. Vilka påståenden stämmer?
+Stabila miljögifter bryts inte ner, utan lagras i djurens fettvävnad.
+Halten av miljögifter är högst hos producenterna.
+Toppkonsumenter får högst halt, eftersom de äter många byten som redan innehåller gift.
+Miljögifter försvinner som värme mellan nivåerna i näringskedjan, precis som energi.
+Människor som ofta äter rovfisk kan få i sig mer miljögifter än människor som mest äter växter.

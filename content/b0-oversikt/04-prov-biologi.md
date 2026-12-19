@@ -1,6 +1,8 @@
 ---
 title: Prov biologi åk 9
 ---
+Se också [provet med svar](05-provet-med-svar.html) och [omprovet med svar](06-omprovet-med-svar.html) – under varje fråga står var i materialet du kan läsa mer.
+
 ## Prov del 2
 
 - Resonera naturvetenskapligt kring miljö- och hälsofrågor.
@@ -9,7 +11,7 @@ title: Prov biologi åk 9
 - Analysera resultatet av en systematisk undersökning och dra slutsatser.
 - Läs miljökemi (alla undersidor): [4) Miljökemi](../04-miljo/index.html). Du har tillgång till [sammanfattningen i miljökemi](../04-miljo/06-sammanfattning.html) under delprovet.
 - Träna vidare med [resonemangsfrågor](../00a-resonera/02-exempel.html) – och med AI-läxförhöret längst ned på den här sidan.
-- Träna på att planera systematiska undersökningar: [Planera åk 9 på biologi-lgc](https://biologi-lgc.vercel.app/#planera9).
+- Träna på att planera systematiska undersökningar: kortet **Planera undersökningar åk 9** längst ned på sidan, [exempel på uppgifter](../00b-undersoka/06-exempel-pa-uppgifter.html) och [Planera åk 9 på biologi-lgc](https://biologi-lgc.vercel.app/#planera9).
 
 ## Prov del 1 – teori, begrepp och förklaringsmodeller
 
@@ -85,4 +87,4 @@ Provet har två delar: flervalsfrågor där flera svar kan vara rätt, och öppn
 
 ## Träna med AI-läxförhör
 
-<!--LAX biologi9 resonera9-->
+<!--LAX biologi9 resonera9 planera9-->

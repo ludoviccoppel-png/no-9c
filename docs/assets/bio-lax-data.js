@@ -1406,6 +1406,72 @@ const LAX_DATA = {
    "modelAnswer": "En del av populationen isoleras på ön och kan inte para sig med fastlandsfåglarna → mutationer och variation uppstår slumpmässigt i varje grupp → miljön på ön skiljer sig från fastlandets, så olika egenskaper gynnas och sprids genom naturligt urval → efter många generationer har grupperna blivit så olika att de inte längre kan få fertil avkomma → de har blivit olika arter."
   }
  ],
+ "planera9": [
+  {
+   "id": "planera9-1",
+   "type": "open",
+   "points": 3,
+   "text": "Planera en systematisk undersökning av hur temperaturen påverkar jäsningen hos jäst. Skriv frågeställning, hypotes, material, hur du gör steg för steg, vad du mäter och vilka variabler du håller konstanta.",
+   "modelAnswer": "Frågeställning: Hur påverkar temperaturen hur mycket koldioxid jästen bildar? Hypotes med motivering (t.ex. mer gas vid ljummet vatten eftersom jästsvampar trivs i värme, men de dör om det blir för varmt). Material: provrör/flaskor, jäst, socker, vatten, ballonger, termometer, vattenbad, måttband. Utförande: samma mängd vatten, jäst och socker i varje flaska; bara temperaturen ändras (t.ex. 5, 20, 35, 60 °C); ballong över öppningen; lika lång tid (t.ex. 15 min); mät ballongens omkrets. Konstanta variabler: mängd jäst, socker, vatten, tid, flaskstorlek. Gärna upprepa försöket för säkrare resultat.",
+   "graderNote": "Bedöm som en planering på prov: E = genomförbar plan där en variabel ändras, C = dessutom kontrollerade variabler och mätbart resultat, A = dessutom upprepning, motivering och tydlig koppling till frågeställningen."
+  },
+  {
+   "id": "planera9-2",
+   "type": "open",
+   "points": 3,
+   "text": "Planera en undersökning som tar reda på hur pulsen förändras före och efter muskelarbete. Vad mäter du, hur gör du, och hur gör du undersökningen rättvis och tillförlitlig?",
+   "modelAnswer": "Mät vilopulsen (slag per minut) efter att personen suttit still några minuter. Låt personen göra ett bestämt arbete, t.ex. springa i trappan i 1 minut eller göra 30 knäböj. Mät pulsen direkt efteråt, gärna också efter 1, 2 och 3 minuter för att se återhämtningen. Samma sätt att mäta pulsen (15 s × 4 eller pulsklocka), samma arbete och tid för alla. Tillförlitlighet: flera personer och upprepade mätningar, beräkna medelvärde. Redovisa i tabell eller diagram.",
+   "graderNote": "Kräv att en variabel (arbete/vila) jämförs, att mätmetoden är tydlig och att arbetet är lika för alla. Upprepning/medelvärde ger högre nivå."
+  },
+  {
+   "id": "planera9-3",
+   "type": "open",
+   "points": 3,
+   "text": "En elev vill undersöka om koldioxidhalten i utandningsluften ökar efter arbete. Eleven blåser i BTB-lösning efter vila och efter att ha sprungit och tittar på färgen. Ge minst två förslag på hur metoden kan förbättras och förklara varför varje förbättring behövs.",
+   "modelAnswer": "Mät tiden (i sekunder) tills BTB byter färg från blå till gul/grön i stället för att bara titta – då blir resultatet mätbart och jämförbart. Använd samma mängd BTB-lösning och samma sorts sugrör/flaska varje gång. Blås lika hårt/lika långa andetag. Upprepa och låt flera personer göra försöket, räkna medelvärde. Varje förbättring ska motiveras: annars kan skillnaden bero på något annat än arbetet.",
+   "graderNote": "Ett förslag utan motivering ger mindre poäng. Förslag som bara säger 'var noggrannare' ger 0 p."
+  },
+  {
+   "id": "planera9-4",
+   "type": "open",
+   "points": 3,
+   "text": "Två elever undersöker hur ljus påverkar fotosyntesen hos vattenpest. De räknar syrgasbubblor under en minut. Lampan på 10 cm avstånd: 24 bubblor. 30 cm: 11 bubblor. 50 cm: 4 bubblor. Analysera resultatet: vilken slutsats kan de dra, och varför är det bra att upprepa försöket?",
+   "modelAnswer": "Ju närmare lampan, desto mer ljus och desto fler bubblor, alltså mer fotosyntes och mer syre bildas. Slutsats: ljusstyrkan påverkar fotosyntesen – mer ljus ger snabbare fotosyntes. Upprepning behövs eftersom det är svårt att räkna bubblor exakt och enstaka mätningar kan bli fel av slumpen; med flera mätningar och medelvärde blir slutsatsen säkrare. Lampan kan också värma vattnet – temperaturen bör hållas konstant.",
+   "graderNote": "Slutsatsen ska grundas i datan (sambandet ljus–bubblor) och kopplas till fotosyntes/syre. Felkällor och upprepning höjer nivån."
+  },
+  {
+   "id": "planera9-5",
+   "type": "open",
+   "points": 3,
+   "text": "Planera en undersökning av hur salthalten i vatten påverkar potatisbitar (osmos). Vad ändrar du, vad mäter du, och vad håller du lika?",
+   "modelAnswer": "Ändra salthalten: t.ex. 0 %, 2 %, 5 % och 10 % saltlösning i olika bägare. Skär lika stora potatisbitar (samma form), väg eller mät längden på varje bit innan. Lägg en bit i varje bägare lika länge (t.ex. 30 min eller över natten). Torka av och väg/mät igen och beräkna förändringen. Lika: samma potatissort, storlek, mängd vätska, temperatur och tid. Upprepa med flera bitar per lösning.",
+   "graderNote": "Godkänn även andra mätbara resultat (hårdhet beskriven med skala ger lägre nivå än vägning/mätning)."
+  },
+  {
+   "id": "planera9-6",
+   "type": "open",
+   "points": 3,
+   "text": "Vad är skillnaden mellan oberoende variabel, beroende variabel och kontrollerade variabler? Ge ett exempel från en biologisk undersökning.",
+   "modelAnswer": "Oberoende variabel = det man själv ändrar (t.ex. temperatur). Beroende variabel = det man mäter, som påverkas (t.ex. hur stor ballongen blir/mängden koldioxid). Kontrollerade variabler = det som hålls lika för att undersökningen ska bli rättvis (t.ex. mängd jäst, socker, vatten och tid).",
+   "graderNote": "Alla tre begrepp förklarade + rimligt exempel = full poäng."
+  },
+  {
+   "id": "planera9-7",
+   "type": "open",
+   "points": 3,
+   "text": "En elev har undersökt om rädisfrön gror bättre i ljus eller mörker. Hen lade 3 frön i en kruka i fönstret och 3 frön i en kruka i ett skåp. I fönstret grodde 2 frön och i skåpet 3. Eleven drar slutsatsen att frön gror bäst i mörker. Granska undersökningen och slutsatsen.",
+   "modelAnswer": "För få frön – med bara 3 frön kan skillnaden bero på slumpen (ett frö kan vara dåligt). Fler frön och flera krukor behövs. Andra variabler kan skilja: temperaturen är troligen högre/annorlunda i fönstret, och jorden kan torka ut snabbare i solen – vatten, jord och temperatur måste vara lika. Slutsatsen är därför inte säker; man kan bara säga att försöket inte visade någon tydlig skillnad.",
+   "graderNote": "Kräv minst två brister med förklaring och en bedömning av slutsatsens tillförlitlighet."
+  },
+  {
+   "id": "planera9-8",
+   "type": "open",
+   "points": 3,
+   "text": "Varför ska man skriva en hypotes innan man gör en undersökning, och vad är skillnaden mellan en hypotes och en slutsats?",
+   "modelAnswer": "En hypotes är en gissning om vad som kommer att hända, gärna med en motivering byggd på det man vet. Den hjälper en att planera vad man ska mäta. En slutsats skrivs efteråt och bygger på resultatet – den säger om hypotesen stämde eller inte och svarar på frågeställningen.",
+   "graderNote": "Full poäng när både syftet med hypotesen och skillnaden mot slutsatsen förklaras."
+  }
+ ],
  "kraft7": [
   {
    "id": "kraft7-1",
