@@ -57,6 +57,18 @@ Träna också med läxförhören och AI-läxförhören längst ned på sidan.
 - Jag kan skilja på lösning, slamning och emulsion, och på utspädd, koncentrerad och mättad lösning.
 - Jag vet att fasta ämnen oftast löser sig bättre i varmt vatten och gaser bättre i kallt.
 
+## Organisk kemi
+
+**Material:** [Organisk kemi](../05-vatten/02-organisk-kemi.html)
+
+- Jag vet att en kolatom alltid bildar fyra bindningar och kan rita strukturformler för enkla kolväten.
+- Jag kan förklara vad isomerer är, till exempel butan och isobutan.
+- Jag kan förklara skillnaden mellan mättade och omättade kolväten (enkel-, dubbel- och trippelbindning).
+- Jag kan känna igen alkoholer på hydroxylgruppen (–OH) och organiska syror på karboxylgruppen (–COOH).
+- Jag kan förklara hur en alkohol kan bli en organisk syra, till exempel etanol → ättiksyra.
+- Jag kan förklara varför alkoholer och organiska syror har högre kokpunkt än alkaner av samma storlek.
+- Jag kan förklara varför korta alkoholer löser sig i vatten men långa kolkedjor inte gör det (lika löser lika).
+
 ## Salter
 
 **Material:** [Sammanfattning – salter](../06-salter/02-sammanfattning.html) · [1. Salter består av joner](../06-salter/04-salter-bestar-av-joner.html) · [2. Framställning av salter](../06-salter/05-framstallning-av-salter.html) · [Joner och periodiska systemet](../06-salter/06-joner-och-periodiska-systemet.html)
@@ -72,7 +84,7 @@ Träna också med läxförhören och AI-läxförhören längst ned på sidan.
 ## Inför provet
 
 - Jag har gått igenom läxförhören och kan svara på frågorna utan att titta.
-- Jag har övat på att skriva formler för salter och balansera reaktionsformler.
+- Jag har övat på att skriva formler för salter, balansera reaktionsformler och rita strukturformler.
 - Jag vet hur jontabellerna och periodiska systemet är upplagda, så att jag hittar snabbt i dem.
 - Jag vet att det kan finnas flera rätta svar på flervalsfrågorna.
 - Jag svarar först kort på alla frågor och går sedan tillbaka och utvecklar svaren.
@@ -83,4 +95,4 @@ Träna också med läxförhören och AI-läxförhören längst ned på sidan.
 
 ## Interaktiva övningar
 
-<!--APP periodiska jonbildning molekyl-->
+<!--APP periodiska jonbildning molekyl organisk-->

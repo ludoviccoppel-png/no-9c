@@ -2,15 +2,13 @@
 import html
 R={'atom':'1) Periodiska systemet → 1. Atomen','ps':'1) → 2. Periodiska systemet','bind':'1) → 3. Kemisk bindning','sam1':'1) → Sammanfattning',
    'reak':'2) Kemiska reaktioner','form':'2) → Reaktionsformler','syra':'3) Syror och baser','ph':'3) → pH visar hur surt det är','ind':'3) → Indikatorer',
-   'jon':'3) → Surt och basiskt beror på joner','bas':'3) → Baser bildar hydroxidjoner','vatten':'5) Vatten, vätebindning och partikelmodell',
+   'jon':'3) → Surt och basiskt beror på joner','bas':'3) → Baser bildar hydroxidjoner','vatten':'5) Vatten, vätebindning och partikelmodell','org':'5) → Organisk kemi',
    'salt1':'6) → 1. Salter består av joner','salt2':'6) → 2. Framställning av salter','salt3':'6) → 3. Identifiering och löslighet','tab':'6) → Joner och periodiska systemet (tabellerna)'}
 A=[
 ("Atomen. Vilka påståenden stämmer?",["Atomnumret talar om hur många protoner atomen har.","Neutronerna i atomkärnan är negativt laddade.","En natriumatom har 11 elektroner.","Valenselektronerna är elektronerna i det innersta skalet.","Alla atomer av samma grundämne har lika många neutroner."],"AC",
  "Neutroner är oladdade. Valenselektronerna sitter i det yttersta skalet. Atomer av samma grundämne har lika många protoner, men antalet neutroner kan variera (isotoper).",['atom','sam1']),
-("Periodiska systemet. Vilka påståenden stämmer?",["Perioden (raden) visar hur många elektronskal atomen har.","Grundämnen i samma grupp har lika många valenselektroner.","Ädelgaserna reagerar lätt, eftersom de har ett fullt yttersta skal.","Klor och fluor är alkalimetaller.","Metallerna står längst till höger i periodiska systemet."],"AB",
- "Ädelgaserna reagerar nästan inte alls just för att skalet är fullt. Klor och fluor är halogener. Metallerna står till vänster och i mitten.",['ps','sam1']),
-("Alkalimetaller och halogener. Vilka påståenden stämmer?",["Kalium reagerar häftigare med vatten än litium.","Halogenerna tar gärna upp en elektron.","Natrium förvaras i fotogen, eftersom det reagerar med luftens syre och fukt.","Halogenerna bildar positiva joner.","Alkalimetallerna har två valenselektroner."],"ABC",
- "Längre ned i gruppen sitter valenselektronen längre från kärnan och släpper lättare. Halogenerna bildar negativa joner (t.ex. Cl⁻). Alkalimetallerna har en valenselektron.",['ps','sam1']),
+("Periodiska systemet och grundämnesfamiljer. Vilka påståenden stämmer?",["Perioden (raden) visar hur många elektronskal atomen har.","Kalium reagerar häftigare med vatten än litium.","Halogenerna tar gärna upp en elektron.","Ädelgaserna reagerar lätt, eftersom de har ett fullt yttersta skal.","Alkalimetallerna har två valenselektroner."],"ABC",
+ "Längre ned i gruppen sitter valenselektronen längre från kärnan och släpper lättare. Ädelgaserna reagerar nästan inte alls just för att skalet är fullt. Alkalimetallerna har en valenselektron.",['ps','sam1']),
 ("Kemisk bindning. Vilka påståenden stämmer?",["I natriumklorid hålls jonerna ihop av jonbindning.","I en vattenmolekyl delar atomerna på elektronpar (molekylbindning).","I en metallbindning delar atomerna elektronpar två och två.","Jonbindning bildas oftast mellan två icke-metaller.","I en kvävemolekyl (N₂) delar atomerna på tre elektronpar (trippelbindning)."],"ABE",
  "I en metallbindning finns ett gemensamt ”moln” av fria elektroner. Jonbindning bildas mellan en metall och en icke-metall.",['bind','sam1']),
 ("Joner. Vilka påståenden stämmer?",["En magnesiumatom som lämnar ifrån sig två elektroner blir jonen Mg²⁺.","En kloratom som tar upp en elektron blir jonen Cl⁻.","En jon är alltid oladdad.","Sulfatjonen består av en enda atom.","En positiv jon har fler elektroner än protoner."],"AB",
@@ -18,13 +16,15 @@ A=[
 ("Kemiska reaktioner. Vilka påståenden stämmer?",["När magnesium brinner bildas ett nytt ämne, magnesiumoxid.","När is smälter sker en kemisk reaktion.","I en kemisk reaktion finns lika många atomer av varje slag före och efter reaktionen.","När kol brinner med gott om syre bildas koldioxid.","Koloxid (kolmonoxid) är ofarlig att andas in."],"ACD",
  "Smältning är en fysikalisk omvandling – det är fortfarande vatten. Koloxid är mycket giftig, eftersom den fastnar på de röda blodkropparna i stället för syret.",['reak']),
 ("Reaktionsformler. Vilka reaktionsformler är rätt balanserade?",["2H₂ + O₂ → 2H₂O","Mg + O₂ → MgO","C + O₂ → CO₂","Na + Cl₂ → NaCl","H₂ + O₂ → H₂O"],"AC",
- "Räkna atomerna på båda sidor. Rätt är 2Mg + O₂ → 2MgO och 2Na + Cl₂ → 2NaCl. I E finns två syreatomer före men bara en efter.",['form']),
+ "Räkna atomerna på båda sidor. Rätt är 2Mg + O₂ → 2MgO och 2Na + Cl₂ → 2NaCl. I H₂ + O₂ → H₂O finns två syreatomer före men bara en efter.",['form']),
 ("Syror och baser. Vilka påståenden stämmer?",["Syror ger vätejoner (H⁺) när de löses i vatten.","Baser ger vätejoner (H⁺) när de löses i vatten.","En lösning med pH 3 är surare än en lösning med pH 5.","Ättiksyra är en stark syra.","BTB blir gul i en basisk lösning."],"AC",
  "Baser ger hydroxidjoner (OH⁻). Ättiksyra är en svag syra, eftersom bara en del av molekylerna delas upp i joner. BTB är gul i sur, grön i neutral och blå i basisk lösning.",['jon','bas','ph','ind']),
 ("Neutralisation. Vilka påståenden stämmer?",["Vid en neutralisation reagerar vätejoner och hydroxidjoner och bildar vatten.","En neutral lösning har pH 7.","En utspädd syra är alltid en svag syra.","När man blandar saltsyra och natriumhydroxid bildas natriumklorid och vatten.","pH-skalan går från 0 till 7."],"ABD",
  "Utspädd/koncentrerad handlar om hur mycket vatten syran är löst i, stark/svag om hur mycket den delas upp i joner. pH-skalan går från 0 till 14.",['bas','ph','salt2']),
 ("Vatten. Vilka påståenden stämmer?",["Vattenmolekylen är en dipol – den har en svagt positiv och en svagt negativ sida.","Vätebindningar gör att vatten har ovanligt hög kokpunkt.","Is har högre densitet än flytande vatten.","Olja löser sig i vatten, eftersom båda är vätskor.","Fasta ämnen löser sig oftast bättre i kallt vatten än i varmt."],"AB",
  "Is har lägre densitet och flyter. Olja är opolär och löser sig inte i det polära vattnet (lika löser lika). Fasta ämnen löser sig oftast bättre i varmt vatten.",['vatten','salt3']),
+("Organisk kemi. Vilka påståenden stämmer?",["En kolatom bildar alltid fyra bindningar.","Eten (C₂H₄) är ett mättat kolväte.","Butan och isobutan är isomerer – de har samma molekylformel men olika struktur.","Alkoholer känns igen på karboxylgruppen (–COOH).","När etanol reagerar med luftens syre kan det bildas ättiksyra (etansyra)."],"ACE",
+ "Eten har en dubbelbindning och är omättat. Alkoholer har en hydroxylgrupp (–OH) – karboxylgruppen finns i de organiska syrorna.",['org']),
 ("Salter. Vilka påståenden stämmer?",["Salter består av positiva och negativa joner.","Formeln för kalciumklorid är CaCl₂.","Salter av svavelsyra kallas nitrater.","Syra + metall → salt + vätgas.","En fast saltkristall leder elektrisk ström."],"ABD",
  "Svavelsyra ger sulfater, salpetersyra ger nitrater. Jonerna i en fast kristall sitter fast och kan inte röra sig – först när saltet löses i vatten leder lösningen ström.",['salt1','salt2','tab']),
 ("Lösningar och identifiering av salter. Vilka påståenden stämmer?",["En lösning är genomskinlig, men den kan vara färgad.","I en slamning är jonerna jämnt fördelade i vätskan.","Lågfärgen kan avslöja vilken positiv jon ett salt innehåller.","Silvernitrat ger en vit fällning med kloridjoner.","Gaser löser sig bättre i varmt vatten än i kallt."],"ACD",
@@ -43,9 +43,9 @@ B=[
   "1 p: Svavelsyra + kopparoxid → kopparsulfat + vatten.<br>1 p: H₂SO₄ + CuO → CuSO₄ + H₂O (eller med joner: 2H⁺ + SO₄²⁻ + CuO → Cu²⁺ + SO₄²⁻ + H₂O)."),
  ("b) Kopparsulfatet är löst i vattnet. Hur får du fram fasta kristaller? Hur kan du visa att lösningen innehåller sulfatjoner? (2 p)",
   "1 p: Låt vattnet avdunsta (t.ex. värm försiktigt) så att kristaller bildas.<br>1 p: Tillsätt bariumklorid – det bildas en vit fällning av bariumsulfat (BaSO₄) om det finns sulfatjoner.")],['salt2','salt3']),
-("16. Vatten löser salt men inte olja (3 p)","Om du rör ner koksalt i vatten försvinner kornen, men om du häller olja i vatten lägger oljan sig ovanpå.",None,[
- ("Förklara skillnaden. Använd begreppen dipol (polär), joner och ”lika löser lika”. (3 p)",
-  "1 p: Vattenmolekylen är en dipol – syresidan är svagt negativ och vätesidan svagt positiv.<br>1 p: Saltet består av joner. Vattenmolekylernas poler dras till de laddade jonerna och drar loss dem ur kristallen, så att saltet löses.<br>1 p: Olja är opolär och kan inte bryta vattnets vätebindningar. Polära ämnen löser polära ämnen och opolära löser opolära – lika löser lika.")],['vatten','salt3']),
+("16. Vatten, alkoholer och löslighet (3 p)","Etanol (C₂H₅OH) blandas lätt med vatten, men om du häller olja i vatten lägger oljan sig ovanpå.",None,[
+ ("Förklara skillnaden. Använd begreppen dipol (polär), vätebindning och ”lika löser lika”. (3 p)",
+  "1 p: Vattenmolekylen är en dipol (polär) och vattenmolekylerna håller ihop med vätebindningar.<br>1 p: Etanol har en hydroxylgrupp (–OH) som är polär och kan bilda vätebindningar med vattnet. Kolkedjan är kort, så etanolen löser sig bra.<br>1 p: Olja består av långa opolära kolkedjor som inte kan bilda vätebindningar med vattnet. Polärt löser polärt och opolärt löser opolärt – lika löser lika.")],['vatten','org']),
 ("17. Neutralisation (3 p)","I en bägare finns saltsyra med några droppar BTB. Du droppar försiktigt i natriumhydroxid och rör om.",None,[
  ("Beskriv hur färgen ändras och förklara vad som händer med jonerna. Skriv också reaktionsformeln. (3 p)",
   "1 p: Färgen går från gul (sur) till grön (neutral, pH 7) och blir blå om man droppar i för mycket bas.<br>1 p: Vätejonerna från syran reagerar med hydroxidjonerna från basen och bildar vatten: H⁺ + OH⁻ → H₂O. Natrium- och kloridjonerna blir kvar i lösningen (natriumklorid).<br>1 p: HCl + NaOH → NaCl + H₂O (eller H⁺ + Cl⁻ + Na⁺ + OH⁻ → Na⁺ + Cl⁻ + H₂O).")],['ind','bas','salt2']),
@@ -57,7 +57,7 @@ CSS='''body{font:11pt/1.45 Arial,sans-serif;color:#000;margin:0}h1{font-size:17p
 def doc(facit):
     o=[f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body>',
        '<h1>Prov kemi åk 9'+(' – facit och bedömning' if facit else '')+'</h1>',
-       '<p class="intro">Periodiska systemet och kemisk bindning · Kemiska reaktioner · Syror och baser · Vatten · Salter</p>']
+       '<p class="intro">Periodiska systemet och kemisk bindning · Kemiska reaktioner · Syror och baser · Vatten och organisk kemi · Salter</p>']
     if not facit: o.append('<p>Namn: ______________________________ &nbsp; Klass: ________</p>')
     o.append('<p class="intro">Provet har två delar och ger totalt 29 poäng. Du får använda periodiska systemet och tabellerna över joner, syror och baser.<br><b>Del A (12 poäng):</b> Flervalsfrågor. Varje fråga har 1–3 påståenden som stämmer. Kryssa i alla påståenden som du tycker stämmer. Du får 1 poäng om du har kryssat alla rätta och inga felaktiga, och 0,5 poäng om du har högst ett missat eller felaktigt kryss.<br><b>Del B (17 poäng):</b> Öppna frågor. Svara med hela meningar och använd kemiska begrepp.</p>')
     o.append('<h2>Del A – Flervalsfrågor</h2>')
@@ -74,7 +74,15 @@ def doc(facit):
         if facit: o.append(f'<div class="ref">Läs: {" · ".join(R[r] for r in refs)}</div>')
     if facit: o.append('<h2>Betygsgränser (förslag)</h2><p>Anpassa efter era vanliga gränser. Förslag: E ≈ 12 p, C ≈ 18 p, A ≈ 24 p, där en del av poängen för C och A bör komma från Del B.</p>')
     return '\n'.join(o)+'</body></html>'
-assert sum(len(x[2])>=1 for x in A)==12
+import random
+_rng=random.Random(9)
+_A=[]
+for t,alts,rt,why,refs in A:
+    idx=list(range(5)); _rng.shuffle(idx)
+    nalts=[alts[i] for i in idx]; nrt=''.join(sorted('ABCDE'[k] for k,i in enumerate(idx) if 'ABCDE'[i] in rt))
+    _A.append((t,nalts,nrt,why,refs))
+A=_A
+print([x[2] for x in A])
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page()
