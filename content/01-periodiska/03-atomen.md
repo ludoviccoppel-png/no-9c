@@ -77,3 +77,9 @@ Vill man visa vilken isotop det gäller skriver man **masstalet** uppe till vän
 ![Två isotoper av helium](img/isotoper.svg)
 
 ![Så skrivs heliumisotoperna](img/he_not.svg)
+
+## Träna med AI-läxförhör
+
+Träna på atomens byggstenar och elektronskal. Placera elektronerna i skalen och använd periodiska systemet.
+
+<!--LAX elektronskal9-->

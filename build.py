@@ -57,6 +57,7 @@ CSS_V = _h.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'st
 
 # Interaktiva läxförhör (biologi-lgc): <!--LAX ämne1 ämne2-->
 LAX_CARDS = {
+    'elektronskal9': ('⚛️', 'Atom och elektronskal', True),
     'periodiska9': ('⚛️', 'Periodiska systemet åk 7–9', False),
     'salter9': ('🧂', 'Salter och kemisk bindning åk 9', True),
     'genetik': ('🧬', 'Genetik åk 9', False),
