@@ -302,7 +302,7 @@ def build():
     # startsidor: index.html (kemi) och biologi.html (biologi)
     for subj, (label, site, fname) in SUBJ.items():
         cards = ''
-        for s in (sorted(secs, key=lambda x: {'07-grundkemi': 1, '03-syror': 2, 'k7-reaktioner': 3}.get(x['dir'], 0)) if subj == 'kemi7' else secs):
+        for s in (sorted(secs, key=lambda x: {'07-grundkemi': 1, 'k7-reaktioner': 2, '03-syror': 3}.get(x['dir'], 0)) if subj == 'kemi7' else secs):
             if subj not in s['subj']:
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
