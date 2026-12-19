@@ -1,6 +1,8 @@
 ---
 title: Sammanfattning – Miljökemi
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/miljokemi-sammanfattning.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Sammanfattningen som PDF</b><br>häfte, 4 sidor – skriv ut eller ladda ner</span></a></div>
+
 Kretslopp, växthuseffekt, havsförsurning, övergödning, miljögifter och metaller.
 
 > **Grundregel:** Atomer försvinner aldrig och skapas aldrig. De återanvänds hela tiden i nya kombinationer – därför handlar allt om kretslopp.
