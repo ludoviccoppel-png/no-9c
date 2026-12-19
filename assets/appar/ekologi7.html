@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Läxförhör ekologi åk 7 – träna</title>
+<style>
+:root{--g:#2f8f5b;--g2:#e6f4ea;--ink:#1d2a24;--mut:#5d6b64;--bg:#f4f7f5;--card:#fff;--red:#c0453f;--yel:#e0a21a;--blue:#2f6fae}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--g);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{font-size:1.15rem;margin:0;flex:1}
+header a{color:#fff;opacity:.9;font-size:.9rem}
+main{max-width:860px;margin:0 auto;padding:18px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:10px}
+.mode{background:var(--card);border-radius:16px;padding:18px;border:2px solid transparent;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:left;font:inherit;color:inherit}
+.mode:hover{border-color:var(--g)}
+.mode .ic{font-size:2rem}.mode b{display:block;font-size:1.1rem;margin:6px 0 4px}.mode span{color:var(--mut);font-size:.92rem}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.prog{flex:1;height:10px;background:#dde6e1;border-radius:6px;overflow:hidden;min-width:120px}.prog i{display:block;height:100%;background:var(--g);transition:width .3s}
+.btn{border:0;border-radius:10px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;background:var(--g);color:#fff}
+.btn.sec{background:#e3ebe6;color:var(--ink)}.btn.red{background:var(--red)}.btn.yel{background:var(--yel)}
+.btn:disabled{opacity:.5;cursor:default}
+.card{background:var(--card);border-radius:18px;box-shadow:0 3px 14px rgba(0,0,0,.08);padding:22px;min-height:260px}
+.term{font-size:1.5rem;font-weight:800;color:var(--g);margin:0 0 6px}
+.q{font-size:1.15rem;font-weight:600;margin:0 0 14px}
+.ans{font-size:1.05rem;line-height:1.55}
+.ans ul{margin:.4em 0 0 1.1em;padding:0}
+.ans img{display:block;max-width:100%;margin:14px auto 0;border-radius:10px;border:1px solid #e2e8e4;background:#fff}
+.hint{color:var(--mut);font-size:.9rem}
+.flip{cursor:pointer;user-select:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid #dbe4de;border-radius:12px;padding:12px 14px;margin:8px 0;font:inherit;cursor:pointer;line-height:1.4}
+.opt:hover{border-color:var(--g)}.opt:disabled{color:var(--ink);cursor:default}.opt.ok{border-color:var(--g);background:var(--g2)}.opt.bad{border-color:var(--red);background:#fbe9e7}
+textarea{width:100%;min-height:110px;border-radius:12px;border:2px solid #dbe4de;padding:12px;font:inherit;font-size:1rem}
+.kw{display:inline-block;background:var(--g2);color:#1d5e3b;border-radius:20px;padding:3px 10px;margin:3px 4px 3px 0;font-size:.9rem}
+.kw.hit{background:var(--g);color:#fff}
+.res{font-size:1.2rem}.big{font-size:3rem;font-weight:800;color:var(--g)}
+.list{columns:2;gap:20px}@media(max-width:600px){.list{columns:1}}
+.tag{font-size:.8rem;background:#eef2ef;border-radius:8px;padding:2px 8px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><h1>🌳 Läxförhör ekologi åk 7 – träna</h1><a href="../../b7-ekologi/01-laxforhor.html">← Till läxförhöret</a></header>
+<main id="app"></main>
+<script>
+const IMG='../../img/';
+const CARDS=[
+{t:'Biotop och habitat',q:'Vad skiljer en biotop från ett habitat?',a:'En <b>biotop</b> är en typ av natur, t.ex. en äng eller en sjö, med de växter och djur som brukar finnas där. Ett <b>habitat</b> är den miljö som en viss art behöver för att leva och föröka sig. Samma art kan behöva olika habitat under året – tänk på flyttfåglar.',kw:['natur','äng','sjö','art','leva','föröka'],img:'bio7e_biotop_habitat.svg'},
+{t:'Konkurrens',q:'Varför råder det ständig konkurrens i ett ekosystem?',a:'Alla organismer försöker överleva och få så många ungar som möjligt. Då behöver de mat, ljus, vatten och plats – men det finns bara en begränsad mängd av allt detta.',kw:['överleva','ungar','mat','ljus','plats','begränsad'],img:'bio7e_konkurrens.svg'},
+{t:'Ekologisk nisch',q:'Varför kan två arter inte dela samma ekologiska nisch någon längre tid?',a:'Om två arter har exakt samma krav tävlar de hela tiden om samma resurser. Den art som är lite bättre på att klara sig tränger till slut undan den andra.',kw:['samma','resurser','konkurr','tränger undan'],img:'bio7e_nisch.svg'},
+{t:'Tall och gran',q:'Varför växer tallen oftare på hällmarker och myrar än på bördig mark?',a:'Tallen klarar sig på mager mark där andra träd har svårt att växa. På näringsrik mark växer granen snabbare och skuggar ut tallen – där förlorar tallen konkurrensen.',kw:['mager','gran','skugga','konkurrens'],img:'bio7e_tall_gran.svg'},
+{t:'Opportunist, specialist och pionjär',q:'Vilka fördelar har en opportunist, en specialist och en pionjär?',a:'<b>Opportunisten</b> anpassar sig lätt till nya miljöer, som kråkfåglar och duvor i städer. <b>Specialisten</b> är mycket bra i just sin miljö och slår ut konkurrenter där. <b>Pionjären</b> är först på plats efter t.ex. en skogsbrand eller ett jordskred. Ingen strategi är bäst överallt.',kw:['anpassar','nya miljöer','sin miljö','först','skogsbrand'],img:'bio7e_strategier.svg'},
+{t:'Konkurrens och evolution',q:'Hur bidrar konkurrensen till att evolutionen ständigt pågår?',a:'Individer med egenskaper som gör dem bättre på att konkurrera överlever och får fler ungar. Därför förändras arterna hela tiden – nya arter kan bildas och andra dö ut.',kw:['egenskaper','överlever','ungar','förändras','nya arter'],img:'bio_finkar.svg'},
+{t:'Fotosyntesen i ekosystemet',q:'Varför är fotosyntesen grunden för näringen i nästan alla ekosystem?',a:'Gröna växter tillverkar energirik näring med hjälp av solljus. Växtätarna äter växterna, och rovdjuren äter växtätarna. Utan fotosyntesen skulle det inte finnas någon mat i näringskedjan.',kw:['växter','solljus','näring','växtätare','näringskedja'],img:'bio_fotosyntes.svg'},
+{t:'Producenter och konsumenter',q:'Hur samspelar producenter och konsumenter?',a:'Finns det mycket växter (producenter) kan antalet växtätare (konsumenter) öka. Blir växtätarna många betar de ner växterna, och då minskar maten och därmed också växtätarna. Så svänger det fram och tillbaka.',kw:['växter','växtätare','öka','minska'],img:'bio7e_svangningar.svg'},
+{t:'Nedbrytare',q:'Vilken roll spelar nedbrytarna?',a:'Nedbrytare som svampar, bakterier och maskar bryter ner döda växter, djur och spillning. Näringsämnena hamnar i jorden och kan tas upp av växterna igen.',kw:['svamp','bakterier','maskar','bryter ner','näringsämnen'],img:'bio7e_nedbrytare.svg'},
+{t:'Energiförlust i näringskedjan',q:'Varför försvinner ungefär 90 % av energin mellan två steg i näringskedjan?',a:'Det mesta av energin i maten använder organismen själv för att leva, röra sig och hålla värmen. Bara en liten del byggs in i kroppen och kan bli mat åt nästa steg.',kw:['röra','värme','leva','liten del'],img:'bio_naringspyramid.svg'},
+{t:'Miljögifter och toppkonsumenter',q:'Varför riskerar toppkonsumenter att drabbas av miljögifter?',a:'Många miljögifter bryts inte ner utan lagras i fettet. Ett djur som äter många andra djur får i sig allt gift som de har samlat på sig. Halten blir högre för varje steg, så toppkonsumenterna får mest.',kw:['bryts inte ner','fett','många','halten','steg'],img:'bio7e_bioackumulering.svg'}
+];
+const $=s=>document.querySelector(s), app=$('#app');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('eko7_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('eko7_'+k,JSON.stringify(v))}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const ansHTML=c=>`<div class="ans">${c.a}<img src="${IMG+c.img}" alt="Bild: ${c.t}" loading="lazy"></div>`;
+const plain=h=>h.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+function home(){
+  const known=store.get('known',{}); const n=Object.values(known).filter(x=>x).length;
+  app.innerHTML=`<p>Träna på de ${CARDS.length} frågorna i läxförhöret. Alla svar har en bild som hjälper dig att minnas. <span class="tag">Du kan ${n} av ${CARDS.length}</span></p>
+  <div class="modes">
+   <button class="mode" onclick="flash(CARDS)"><div class="ic">🃏</div><b>Kort</b><span>Vänd korten, se svaret och bilden. Markera vad du kan.</span></button>
+   <button class="mode" onclick="quiz()"><div class="ic">✅</div><b>Flerval</b><span>Välj rätt begrepp till förklaringen – eller tvärtom.</span></button>
+   <button class="mode" onclick="skriv(shuffle(CARDS))"><div class="ic">✍️</div><b>Skriv själv</b><span>Svara med egna ord och jämför med facit och nyckelorden.</span></button>
+   <button class="mode" onclick="overview()"><div class="ic">📋</div><b>Alla svar</b><span>Läs alla frågor, svar och bilder på en sida.</span></button>
+  </div>
+  ${n?'<div class="row"><button class="btn sec" onclick="store.set(\'known\',{});home()">Nollställ mina markeringar</button></div>':''}`;
+}
+function bar(i,n){return `<div class="bar"><button class="btn sec" onclick="home()">⌂ Meny</button><div class="prog"><i style="width:${100*i/n}%"></i></div><span>${i}/${n}</span></div>`}
+function flash(list){
+  let i=0, miss=[]; list=shuffle(list);
+  const show=(back)=>{ if(i>=list.length) return done();
+    const c=list[i];
+    app.innerHTML=bar(i,list.length)+`<div class="card flip" id="fc"><p class="term">${c.t}</p><p class="q">${c.q}</p>${back?ansHTML(c):'<p class="hint">Tänk ut svaret – klicka sedan på kortet för att vända det.</p>'}</div>
+    <div class="row">${back?`<button class="btn" id="k">✓ Jag kunde</button><button class="btn red" id="n">✗ Inte än</button>`:`<button class="btn" id="v">Vänd kortet</button>`}</div>`;
+    if(!back){ $('#fc').onclick=$('#v').onclick=()=>show(true); }
+    else { $('#k').onclick=()=>mark(c,true); $('#n').onclick=()=>mark(c,false); }
+  };
+  const mark=(c,ok)=>{const k=store.get('known',{});k[c.t]=ok;store.set('known',k); if(!ok)miss.push(c); i++; show(false)};
+  const done=()=>{ app.innerHTML=bar(1,1)+`<div class="card"><p class="res">Klart! Du kunde <b>${list.length-miss.length}</b> av ${list.length}.</p>
+    ${miss.length?`<p>Öva mer på: ${miss.map(c=>'<span class="kw">'+c.t+'</span>').join('')}</p>`:'<p class="big">🎉</p>'}
+    <div class="row">${miss.length?`<button class="btn" id="again">Öva på de ${miss.length} igen</button>`:''}<button class="btn sec" onclick="home()">Till menyn</button></div></div>`;
+    if(miss.length) $('#again').onclick=()=>flash(miss); };
+  show(false);
+}
+function quiz(){
+  const qs=shuffle(CARDS).map(c=>({c,rev:Math.random()<.5}));
+  let i=0,score=0,miss=[];
+  const show=()=>{ if(i>=qs.length) return done();
+    const {c,rev}=qs[i]; const others=shuffle(CARDS.filter(x=>x!==c)).slice(0,3); const opts=shuffle([c,...others]);
+    app.innerHTML=bar(i,qs.length)+`<div class="card"><p class="hint">${rev?'Vilket begrepp förklaras?':'Vilken förklaring är rätt?'}</p>
+     <p class="q">${rev?plain(c.a).replace(new RegExp(c.t.split(':').pop().trim(),'ig'),'____'):c.t}</p>
+     <div id="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${rev?o.t:plain(o.a)}</button>`).join('')}</div><div id="fb"></div></div>`;
+    document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+      const pick=opts[+b.dataset.k]; const ok=pick===c;
+      document.querySelectorAll('.opt').forEach(x=>{x.disabled=true; if(opts[+x.dataset.k]===c)x.classList.add('ok')});
+      if(!ok){b.classList.add('bad');miss.push(c)}else score++;
+      $('#fb').innerHTML=`<p class="res">${ok?'✅ Rätt!':'❌ Inte riktigt.'}</p><p class="term" style="font-size:1.1rem">${c.t}</p>${ansHTML(c)}<div class="row"><button class="btn" id="nx">Nästa →</button></div>`;
+      $('#nx').onclick=()=>{i++;show()}; $('#nx').scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  };
+  const done=()=>{ app.innerHTML=bar(1,1)+`<div class="card"><p class="big">${score}/${qs.length}</p><p class="res">rätt på flervalsfrågorna.</p>
+    ${miss.length?`<p>Läs igen: ${miss.map(c=>'<span class="kw">'+c.t+'</span>').join('')}</p>`:''}
+    <div class="row">${miss.length?'<button class="btn" id="fl">Öva felen som kort</button>':''}<button class="btn sec" onclick="quiz()">Ny omgång</button><button class="btn sec" onclick="home()">Till menyn</button></div></div>`;
+    if(miss.length) $('#fl').onclick=()=>flash(miss); };
+  show();
+}
+function skriv(list){
+  let i=0,miss=[];
+  const show=()=>{ if(i>=list.length) return done(); const c=list[i];
+    app.innerHTML=bar(i,list.length)+`<div class="card"><p class="term">${c.t}</p><p class="q">${c.q}</p>
+     <textarea id="ta" placeholder="Skriv ditt svar här…"></textarea><div class="row"><button class="btn" id="chk">Visa facit</button></div><div id="fb"></div></div>`;
+    $('#ta').focus();
+    $('#chk').onclick=()=>{ const txt=$('#ta').value.toLowerCase(); const hits=c.kw.filter(k=>txt.includes(k.toLowerCase()));
+      $('#chk').disabled=true;
+      $('#fb').innerHTML=`<p><b>Nyckelord</b> (${hits.length}/${c.kw.length} finns i ditt svar): ${c.kw.map(k=>`<span class="kw ${hits.includes(k)?'hit':''}">${k}</span>`).join('')}</p>
+       <p><b>Facit:</b></p>${ansHTML(c)}<p class="hint">Bedöm dig själv:</p>
+       <div class="row"><button class="btn" data-v="2">✓ Rätt</button><button class="btn yel" data-v="1">≈ Nästan</button><button class="btn red" data-v="0">✗ Fel</button></div>`;
+      document.querySelectorAll('#fb .btn').forEach(b=>b.onclick=()=>{const v=+b.dataset.v;const k=store.get('known',{});k[c.t]=v===2;store.set('known',k);if(v<2)miss.push(c);i++;show()});
+    };
+  };
+  const done=()=>{ app.innerHTML=bar(1,1)+`<div class="card"><p class="res">Klart! ${list.length-miss.length} av ${list.length} rätt.</p>
+    ${miss.length?`<p>Öva mer på: ${miss.map(c=>'<span class="kw">'+c.t+'</span>').join('')}</p>`:'<p class="big">🎉</p>'}
+    <div class="row">${miss.length?'<button class="btn" id="ag">Skriv dem igen</button>':''}<button class="btn sec" onclick="home()">Till menyn</button></div></div>`;
+    if(miss.length) $('#ag').onclick=()=>skriv(miss); };
+  show();
+}
+function overview(){
+  app.innerHTML=`<div class="bar"><button class="btn sec" onclick="home()">⌂ Meny</button></div>`+CARDS.map((c,k)=>`<div class="card" style="min-height:0;margin-bottom:14px"><p class="term">${k+1}. ${c.t}</p><p class="q">${c.q}</p>${ansHTML(c)}</div>`).join('');
+}
+home();
+</script>
+</body>
+</html>

@@ -1,6 +1,8 @@
 ---
 title: Läxförhör ekologi
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../assets/appar/ekologi7.html"><span style="font-size:1.6rem">🌳</span><span><b>Träna i appen</b><br>kort, flerval, skriv själv – med bilder</span></a></div>
+
 Läs [Samband i naturen](03-samband-i-naturen.html) och [Ekologiska modeller](04-ekologiska-modeller.html). Svara först själv på frågorna – klicka sedan för att se ett svarsförslag. Träna också med AI-läxförhöret längst ner.
 
 <details><summary>1. Vad skiljer en biotop från ett habitat?</summary>En <b>biotop</b> är en typ av natur, t.ex. en äng eller en sjö, med växter och djur som brukar finnas där. Ett <b>habitat</b> är den miljö som en viss art behöver för att leva och föröka sig. Samma art kan behöva olika habitat under året – tänk på flyttfåglar.</details>

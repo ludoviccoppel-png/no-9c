@@ -124,3 +124,71 @@ for a,c in [('blåbärsris','hare'),('blåbärsris','sork'),('sork','räv'),('so
     b.append(ar(round(x1+dx*k),round(y1+dy*k),round(x2-dx*k*1.08),round(y2-dy*k*1.08),'#4d7a3d'))
 b+=[node(n) for n in N]+[t(400,500,'Pilen pekar mot den som äter.',13,'400','#555')]
 save('bio7_naringsvav_skog.svg',b,800,515)
+
+# ===== Ekologi-appen =====
+def card(x,y,w,h,fill,stroke='#ccd'): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="{fill}" stroke="{stroke}"/>'
+# 1 Biotop och habitat
+b=[title(420,'Biotop och habitat'),card(20,50,380,230,'#eef7ea'),card(440,50,380,230,'#eef4fb'),
+   t(210,80,'BIOTOP = en typ av natur',16,'700',G),t(210,140,'🌼🌾🦋🌼🌾🐝',34),t(210,200,'t.ex. en äng, en sjö, en granskog',14,'400','#444'),t(210,222,'med de växter och djur som brukar finnas där',13,'400','#555'),
+   t(630,80,'HABITAT = det en art behöver',16,'700','#2f6fae'),t(545,140,'🌲',34),t(630,140,'🐦',30),t(715,140,'🌍',34),
+   t(545,175,'sommar: häckar',12,'400','#444'),t(715,175,'vinter: Afrika',12,'400','#444'),ar(570,132,605,132,'#2f6fae',2),ar(655,132,690,132,'#2f6fae',2),
+   t(630,215,'En flyttfågel behöver olika habitat',13,'400','#444'),t(630,235,'under olika delar av året.',13,'400','#444')]
+save('bio7e_biotop_habitat.svg',b,840,295)
+# 2 Konkurrens
+b=[title(400,'Konkurrens om begränsade resurser'),t(230,150,'🐇',60),t(570,150,'🐇',60),t(400,150,'🥕',54),
+   ar(275,135,355,135,'#c45'),ar(525,135,445,135,'#c45'),
+   card(60,200,680,90,'#fff8e6','#e6c97a'),t(400,232,'Mat, ljus, vatten och plats finns bara i begränsad mängd.',15,'700','#7a5a10'),
+   t(400,262,'Alla vill överleva och få många ungar → de tävlar om resurserna.',14,'400','#444')]
+save('bio7e_konkurrens.svg',b,800,305)
+# 3 Nisch
+b=[title(420,'Två arter – samma nisch?'),card(20,50,380,240,'#fdecea'),card(440,50,380,240,'#eaf6ee'),
+   t(210,80,'Samma nisch',16,'700','#c0453f'),t(140,140,'🐦',40),t(280,140,'🐤',40),t(210,140,'🐛',30),
+   t(210,200,'Samma mat, samma plats',13,'400','#444'),t(210,222,'→ den som är lite bättre',13,'700','#c0453f'),t(210,242,'tränger undan den andra',13,'700','#c0453f'),
+   t(630,80,'Olika nischer',16,'700',G),t(560,140,'🐦',40),t(700,140,'🦉',40),t(560,185,'äter larver på dagen',12,'400','#444'),t(700,185,'jagar möss på natten',12,'400','#444'),
+   t(630,230,'→ kan leva sida vid sida',13,'700',G)]
+save('bio7e_nisch.svg',b,840,305)
+# 4 Tall och gran
+def tree(x,y,s,kind):
+    if kind=='tall': return f'<rect x="{x-5*s}" y="{y-110*s}" width="{10*s}" height="{110*s}" fill="#b5651d"/><ellipse cx="{x}" cy="{y-115*s}" rx="{40*s}" ry="{22*s}" fill="#4f8a3a"/><ellipse cx="{x-20*s}" cy="{y-95*s}" rx="{22*s}" ry="{12*s}" fill="#4f8a3a"/>'
+    return f'<rect x="{x-4*s}" y="{y-20*s}" width="{8*s}" height="{20*s}" fill="#6b4a2a"/><path d="M{x},{y-150*s} L{x-40*s},{y-20*s} L{x+40*s},{y-20*s} Z" fill="#2f6b3a"/>'
+b=[title(420,'Tall och gran – var vinner vem?'),card(20,50,380,260,'#f3eee3'),card(440,50,380,260,'#e6f1e3'),
+   '<path d="M20,270 Q120,240 210,262 T400,258 L400,310 L20,310 Z" fill="#a9a29a"/>',tree(130,268,1,'tall'),tree(290,268,.9,'tall'),
+   t(210,80,'Hällmark och myr – mager mark',15,'700','#7a5a10'),t(210,295,'Tallen klarar sig – granen har svårt',13,'700','#fff'),
+   '<path d="M440,270 L820,270 L820,310 L440,310 Z" fill="#6b4a2a"/>',tree(520,270,1.1,'gran'),tree(620,270,1.2,'gran'),tree(730,270,1.1,'gran'),tree(675,270,.55,'tall'),
+   t(630,80,'Bördig mark',15,'700','#2f6b3a'),t(630,295,'Granen växer fort och skuggar ut tallen',13,'700','#fff')]
+save('bio7e_tall_gran.svg',b,840,325)
+# 5 Strategier
+def strat(x,ic,n,d1,d2,c):
+    return card(x,50,250,200,c)+t(x+125,110,ic,44)+t(x+125,160,n,17,'700')+t(x+125,190,d1,13,'400','#444')+t(x+125,210,d2,13,'400','#444')
+b=[title(400,'Tre strategier'),strat(15,'🐦‍⬛','Opportunist','anpassar sig lätt','t.ex. kråkor och duvor i stan','#eef2f8'),
+   strat(275,'🦫','Specialist','mycket bra i just sin miljö','slår ut konkurrenter där','#eef7ea'),
+   strat(535,'🌱','Pionjär','först på plats efter','skogsbrand eller jordskred','#fdf3e3'),t(400,278,'Ingen strategi är bäst överallt.',14,'700','#333')]
+save('bio7e_strategier.svg',b,800,295)
+# 8 Svängningar
+import math as _m
+b=[title(420,'Producenter och konsumenter svänger'),'<line x1="70" y1="260" x2="800" y2="260" stroke="#555" stroke-width="2"/>','<line x1="70" y1="260" x2="70" y2="50" stroke="#555" stroke-width="2"/>',t(800,282,'tid',13,'400','#555','end'),t(60,60,'antal',13,'400','#555','end')]
+def wave(ph,amp,base,col):
+    pts=' '.join(f'{x},{base-amp*_m.sin((x-70)/730*4*_m.pi+ph):.0f}' for x in range(70,801,8)); return f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="4"/>'
+b+=[wave(0,55,140,'#4f8a3a'),wave(-1.2,40,195,'#b5651d'),t(110,62,'— växter (producenter)',13,'700','#4f8a3a','start'),t(330,62,'— växtätare (konsumenter)',13,'700','#b5651d','start'),
+    t(420,300,'Mycket växter → fler växtätare → växterna betas ner → färre växtätare → växterna ökar igen',13,'400','#333')]
+save('bio7e_svangningar.svg',b,840,315)
+# 9 Nedbrytare
+b=[title(400,'Nedbrytarna sluter kretsloppet'),
+   card(40,60,200,90,'#eef7ea'),t(140,100,'🌳🦌',30),t(140,135,'växter och djur',13,'700'),
+   card(560,60,200,90,'#f3eee3'),t(660,100,'🍂💩',30),t(660,135,'döda löv, djur, spillning',13,'700'),
+   card(300,190,200,100,'#fff'),t(400,230,'🍄🪱🦠',30),t(400,265,'svampar, maskar, bakterier',13,'700'),
+   card(40,215,200,90,'#efe6da'),t(140,250,'🟤',26),t(140,285,'näringsämnen i jorden',13,'700'),
+   ar(245,95,555,95,G),t(400,85,'dör',13,'700',G),ar(640,155,490,200,G),ar(300,250,245,255,G),t(272,238,'bryter ner',12,'700',G),
+   ar(140,210,140,155,G),t(150,185,'tas upp av rötterna',12,'700',G,'start')]
+save('bio7e_nedbrytare.svg',b,800,320)
+# 11 Bioackumulering
+b=[title(400,'Miljögifter samlas uppåt i näringskedjan')]
+lev=[('🌿','växtplankton',2,'#4f8a3a'),('🦐','djurplankton',4,'#6a9e4a'),('🐟','strömming',8,'#c28a2a'),('🐟','lax',16,'#c4632a'),('🦅','havsörn',32,'#b0302a')]
+for i,(ic,n,dots,c) in enumerate(lev):
+    y=470-i*90; w=700-i*95
+    b.append(f'<rect x="{400-w/2:.0f}" y="{y-75}" width="{w}" height="75" fill="{c}" opacity=".18" stroke="{c}"/>')
+    b+= [t(400-w/2+40,y-28,ic,30),t(400-w/2+80,y-30,n,15,'700','#222','start')]
+    for k in range(dots):
+        b.append(f'<circle cx="{400+w/2-22-(k%8)*11:.0f}" cy="{y-62+(k//8)*15}" r="4.5" fill="#6a2c91"/>')
+b+=[t(400,505,'Prickarna = miljögift. Giftet bryts inte ner utan lagras i fettet – halten ökar för varje steg.',13,'400','#333')]
+save('bio7e_bioackumulering.svg',b,800,520)
