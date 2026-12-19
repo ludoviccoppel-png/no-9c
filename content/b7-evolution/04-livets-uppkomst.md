@@ -1,7 +1,7 @@
 ---
 title: Livets uppkomst och utveckling
 ---
-<style>main strong{color:#c00000}</style>
+<style>main strong{color:#9c3d1f}</style>
 <div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=WvV_-Am_z-4" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Jordens utveckling och livets uppkomst</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/slaktskap-och-utveckling/livets-utveckling" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Livets utveckling</b><br>Begreppa</span></a></div>
 
 ## Planeten jorden
