@@ -2595,6 +2595,151 @@ const LAX_DATA = {
    "text": "Varför ändrar havet temperatur långsammare än land?",
    "modelAnswer": "Vatten har hög värmekapacitet. Det tar mycket energi att värma vattnet och det avger mycket energi när det svalnar, så havet värms och svalnar långsammare än land."
   }
+ ],
+ "el7": [
+  {
+   "id": "el7-1",
+   "type": "open",
+   "points": 1,
+   "text": "Vad är elektrisk laddning? Vilken laddning har protoner och elektroner?",
+   "modelAnswer": "Elektrisk laddning är en grundläggande egenskap hos materia som ger upphov till elektriska och magnetiska krafter. Protoner är positivt laddade och elektroner negativt laddade."
+  },
+  {
+   "id": "el7-2",
+   "type": "mc",
+   "points": 1,
+   "text": "Vad händer mellan två negativt laddade föremål?",
+   "opts": {
+    "A": "De attraherar varandra",
+    "B": "De repellerar (stöter bort) varandra",
+    "C": "Ingenting händer",
+    "D": "De blir positivt laddade"
+   },
+   "correct": "B"
+  },
+  {
+   "id": "el7-3",
+   "type": "open",
+   "points": 2,
+   "text": "Förklara varför en ballong som du gnidit mot tröjan kan fastna på väggen.",
+   "modelAnswer": "När man gnider ballongen mot tröjan tar ballongen elektroner från tröjan och blir negativt laddad. Den drar till sig positiva laddningar i väggen, och den elektriska kraften kan bli lika stor som tyngdkraften, så ballongen sitter kvar."
+  },
+  {
+   "id": "el7-4",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är skillnaden mellan en ledare och en isolator? Ge exempel på båda.",
+   "modelAnswer": "En ledare leder elektrisk ström bra eftersom elektronerna kan röra sig fritt, t.ex. metaller som koppar och silver. En isolator leder ström dåligt, t.ex. plast och glas."
+  },
+  {
+   "id": "el7-5",
+   "type": "open",
+   "points": 3,
+   "text": "Förklara vad spänning, ström och resistans är.",
+   "modelAnswer": "Spänning är drivkraften (längtan) som får elektronerna att vilja röra sig. Ström är hur många elektroner (laddningar) som passerar en punkt per sekund. Resistans är motståndet elektronerna möter när de krockar med atomerna i ledaren – det ger värme."
+  },
+  {
+   "id": "el7-6",
+   "type": "mc",
+   "points": 1,
+   "text": "Vilken enhet har elektrisk ström?",
+   "opts": {
+    "A": "volt (V)",
+    "B": "ohm (Ω)",
+    "C": "ampere (A)",
+    "D": "newton (N)"
+   },
+   "correct": "C"
+  },
+  {
+   "id": "el7-7",
+   "type": "open",
+   "points": 1,
+   "text": "En lampa har resistansen 20 Ω och kopplas till 6 V. Hur stor blir strömmen? Visa hur du räknar.",
+   "modelAnswer": "I = U / R = 6 / 20 = 0,3 A."
+  },
+  {
+   "id": "el7-8",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är skillnaden mellan serie- och parallellkoppling av lampor? Vad händer om man skruvar ur en lampa?",
+   "modelAnswer": "I en seriekoppling finns en enda väg för strömmen – skruvar man ur en lampa slocknar alla. I en parallellkoppling finns flera vägar – de andra lamporna fortsätter att lysa."
+  },
+  {
+   "id": "el7-9",
+   "type": "mc",
+   "points": 1,
+   "text": "Hur kopplar man en amperemeter för att mäta strömmen genom en lampa?",
+   "opts": {
+    "A": "Parallellt över lampan",
+    "B": "I serie med lampan",
+    "C": "Direkt mellan batteriets poler",
+    "D": "Det spelar ingen roll"
+   },
+   "correct": "B"
+  },
+  {
+   "id": "el7-10",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är kortslutning och varför kan det vara farligt?",
+   "modelAnswer": "Vid kortslutning tar strömmen en väg med mycket låg resistans. Då blir strömmen stor, ledningarna blir varma och det kan börja brinna."
+  },
+  {
+   "id": "el7-11",
+   "type": "open",
+   "points": 2,
+   "text": "Vad gör en säkring och en jordfelsbrytare?",
+   "modelAnswer": "En säkring bryter strömmen när strömstyrkan blir för hög. En jordfelsbrytare upptäcker om det går ström i jordledningen och stänger av strömmen mycket snabbare än en säkring."
+  },
+  {
+   "id": "el7-12",
+   "type": "open",
+   "points": 2,
+   "text": "Beskriv en magnet och dess magnetfält. Åt vilket håll går fältlinjerna?",
+   "modelAnswer": "En magnet har en nordpol och en sydpol. Olika poler attraherar och lika poler repellerar varandra. Runt magneten finns ett osynligt magnetfält. Fältlinjerna går från nordpolen till sydpolen och fältet är starkast där linjerna är tätast."
+  },
+  {
+   "id": "el7-13",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är en elektromagnet och vilka fördelar har den jämfört med en permanent magnet?",
+   "modelAnswer": "En elektromagnet är en spole som det går ström i – då blir spolen en magnet. Den kan slås på och av, och man kan styra styrkan med strömstyrkan och antalet varv."
+  },
+  {
+   "id": "el7-14",
+   "type": "open",
+   "points": 2,
+   "text": "Förklara hur en elmotor fungerar.",
+   "modelAnswer": "En elektromagnet ligger i magnetfältet från en permanent magnet och vrider sig så att dess sydsida pekar mot magnetens nordsida. Genom att byta strömriktningen vid varje halvt varv (med en kommutator) fortsätter den att snurra."
+  },
+  {
+   "id": "el7-15",
+   "type": "open",
+   "points": 2,
+   "text": "Vad är induktion och hur används det i en generator?",
+   "modelAnswer": "Induktion är när ett varierande magnetfält ger en spänning i en spole, t.ex. när en magnet rör sig i en spole. I en generator roterar en magnet i en spole så att rörelseenergi omvandlas till elektrisk energi."
+  },
+  {
+   "id": "el7-16",
+   "type": "mc",
+   "points": 1,
+   "text": "Vad kallas ström som hela tiden byter riktning?",
+   "opts": {
+    "A": "Likström",
+    "B": "Växelström",
+    "C": "Kortslutning",
+    "D": "Statisk elektricitet"
+   },
+   "correct": "B"
+  },
+  {
+   "id": "el7-17",
+   "type": "open",
+   "points": 2,
+   "text": "Varför har kraftledningar mycket hög spänning, och vad gör en transformator?",
+   "modelAnswer": "En transformator kan höja eller sänka spänningen. Med hög spänning blir strömmen liten, så ledningarna blir inte så varma och mindre energi går förlorad som värme."
+  }
  ]
 };
 window.LAX_API_URL = "https://biologi-lgc.vercel.app/api/chat";

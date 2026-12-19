@@ -69,7 +69,7 @@ Bocka av punkterna i listorna när du kan dem.
 
 ## Träna med AI-läxförhör
 
-<!--LAX kraft7 tryck7-->
+<!--LAX kraft7 tryck7 varme7 el7-->
 
 <style>.chk li{list-style:none;margin-left:-1.2em}.chk input{margin-right:.5em;transform:scale(1.15);accent-color:#2a8ab0}.chk li.klar{color:#6b7a8c}</style>
 <script>

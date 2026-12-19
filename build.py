@@ -75,6 +75,7 @@ LAX_CARDS = {
     'kraft7': ('🚀', 'Kraft och rörelse åk 7', False),
     'tryck7': ('🌊', 'Tryck åk 7', False),
     'varme7': ('🔥', 'Värme åk 7', False),
+    'el7': ('⚡', 'Elektricitet och elektromagnetism', False),
 }
 def lax_block(topics):
     cards = ''.join(
