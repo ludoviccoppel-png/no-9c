@@ -5,7 +5,7 @@ title: Prov kemi åk 9
 
 Provet handlar om teori, begrepp och förklaringsmodeller i kemi. Det har två delar: flervalsfrågor där flera påståenden kan stämma, och öppna frågor där du förklarar med hela meningar och kemiska begrepp. Du får använda periodiska systemet och [tabellerna över joner, syror och baser](../06-salter/06-joner-och-periodiska-systemet.html).
 
-Träna också med [NP-frågor](04-np-fragor.html), [övningsfrågor](05-ovningsfragor.html) och AI-läxförhören längst ned på sidan.
+Träna också med läxförhören och AI-läxförhören längst ned på sidan.
 
 ## Atomen och periodiska systemet
 
