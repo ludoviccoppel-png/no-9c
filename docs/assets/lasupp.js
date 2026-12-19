@@ -4,12 +4,35 @@
   var synth = window.speechSynthesis, voice = null, queue = [], idx = 0, playing = false, paused = false, rate = 1;
   try { rate = parseFloat(localStorage.getItem('lu-rate')) || 1; } catch (e) {}
 
+  var voices = [], chosen = null;
+  try { chosen = localStorage.getItem('lu-voice'); } catch (e) {}
+  function isSv(x) { return /^sv/i.test(x.lang) || /svensk|swedish|sverige/i.test(x.name); }
   function pickVoice() {
-    var v = synth.getVoices().filter(function (x) { return /^sv/i.test(x.lang); });
-    voice = v.find(function (x) { return /natural|neural|online|premium|enhanced/i.test(x.name); }) || v[0] || null;
+    voices = synth.getVoices().filter(isSv);
+    voice = voices.find(function (x) { return x.name === chosen; })
+      || voices.find(function (x) { return /natural|neural|online|premium|enhanced/i.test(x.name); })
+      || voices[0] || null;
+    fillVoices();
   }
-  pickVoice();
+  function fillVoices() {
+    var vs = document.querySelector('.lu-voice');
+    if (!vs) return;
+    vs.innerHTML = voices.map(function (x, i) { return '<option value="' + i + '"' + (x === voice ? ' selected' : '') + '>' + x.name.replace(/^(Microsoft|Google)\s+/, '').replace(/\s*[-–(].*$/, '') + '</option>'; }).join('');
+    vs.hidden = voices.length < 2;
+  }
   if (synth.onvoiceschanged !== undefined) synth.onvoiceschanged = pickVoice;
+
+  function noVoiceHelp() {
+    if (voice || document.querySelector('.lu-help')) return;
+    var d = document.createElement('div');
+    d.className = 'lu-help';
+    d.innerHTML = '<b>Ingen svensk röst på den här datorn</b> – därför kan uppläsningen låta som en annan språkröst med brytning.<br>' +
+      'Lösning: öppna sidan i <b>Microsoft Edge</b> (har svenska röster), eller lägg till svenska i Windows: ' +
+      '<i>Inställningar → Tid och språk → Tal → Lägg till röster → Svenska</i>, och starta om webbläsaren.' +
+      '<button type="button" aria-label="Stäng">✕</button>';
+    d.querySelector('button').onclick = function () { d.remove(); };
+    document.body.appendChild(d);
+  }
 
   var BLOCK = 'h1,h2,h3,h4,p,li,blockquote,summary,figcaption,tr,dt,dd';
   var SKIP = 'nav,header,footer,script,style,.lu-bar,.lu-btn,.lu-sel,.bio-lax,.lax-grid,#lax-panel,.bok-rad,svg,button,textarea';
@@ -77,6 +100,8 @@
 
   function start(list) {
     synth.cancel();
+    if (!voice) pickVoice();
+    noVoiceHelp();
     queue = list; idx = 0; playing = true; paused = false;
     ui();
     setTimeout(speakNext, 60);
@@ -100,7 +125,7 @@
     '<button class="lu-ctl" data-a="pause" type="button" title="Pausa" aria-label="Pausa">⏸</button>' +
     '<button class="lu-ctl" data-a="next" type="button" title="Nästa stycke" aria-label="Nästa stycke">⏭</button>' +
     '<button class="lu-ctl" data-a="stop" type="button" title="Stoppa" aria-label="Stoppa">⏹</button>' +
-    '<select class="lu-rate" title="Hastighet" aria-label="Hastighet"><option value="0.75">0,75×</option><option value="0.9">0,9×</option><option value="1">1×</option><option value="1.15">1,15×</option><option value="1.3">1,3×</option></select>';
+    '<select class="lu-voice" title="Röst" aria-label="Röst" hidden></select><select class="lu-rate" title="Hastighet" aria-label="Hastighet"><option value="0.75">0,75×</option><option value="0.9">0,9×</option><option value="1">1×</option><option value="1.15">1,15×</option><option value="1.3">1,3×</option></select>';
   function ui() {
     bar.classList.toggle('on', playing);
     bar.querySelector('[data-a=pause]').textContent = paused ? '▶' : '⏸';
@@ -114,6 +139,9 @@
     var sel = bar.querySelector('.lu-rate'); sel.value = String(rate);
     if (!sel.value) sel.value = '1';
     sel.onchange = function () { rate = parseFloat(sel.value); try { localStorage.setItem('lu-rate', rate); } catch (e) {} if (playing && !paused) { synth.cancel(); speakNext(); } };
+    var vsel = bar.querySelector('.lu-voice');
+    vsel.onchange = function () { voice = voices[+vsel.value] || voice; try { localStorage.setItem('lu-voice', voice.name); } catch (e) {} if (playing && !paused) { synth.cancel(); speakNext(); } };
+    pickVoice();
     bar.querySelector('.lu-main').onclick = function () { playing ? stop() : start(blocks(main)); };
     bar.querySelectorAll('.lu-ctl').forEach(function (b) {
       b.onclick = function () { var a = b.dataset.a; if (a === 'stop') stop(); else if (a === 'pause') togglePause(); else step(a === 'next' ? 1 : -1); };

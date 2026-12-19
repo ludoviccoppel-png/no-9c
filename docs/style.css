@@ -208,8 +208,8 @@ a.bok-form:hover { background: #e3f0ff; }
 .lu-bar{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:4px;background:#fff;border:1px solid #d6ddd9;border-radius:999px;padding:5px;box-shadow:0 4px 16px rgba(0,0,0,.14)}
 .lu-bar button,.lu-bar select{font:inherit;border:0;background:transparent;cursor:pointer;border-radius:999px;padding:7px 10px;font-size:.95rem;color:#1d2a24}
 .lu-bar .lu-main{background:var(--c,#2f8f5b);color:#fff;font-weight:600;padding:8px 14px}
-.lu-bar .lu-ctl,.lu-bar .lu-rate{display:none}
-.lu-bar.on .lu-ctl,.lu-bar.on .lu-rate{display:inline-block}
+.lu-bar .lu-ctl,.lu-bar .lu-rate,.lu-bar .lu-voice{display:none}
+.lu-bar.on .lu-ctl,.lu-bar.on .lu-rate,.lu-bar.on .lu-voice:not([hidden]){display:inline-block}
 .lu-bar.on .lu-main span::after{content:" – stoppa"}
 .lu-bar button:hover,.lu-bar select:hover{background:#eef2ef}.lu-bar .lu-main:hover{filter:brightness(1.08);background:var(--c,#2f8f5b)}
 .lu-btn{border:0;background:transparent;cursor:pointer;font-size:.8em;margin-left:.4em;opacity:.35;vertical-align:middle;padding:2px 4px;border-radius:6px}
@@ -224,3 +224,7 @@ html[data-subj="kemi7"] .subj-switch .sw-kemi7 { background: #5a6b7b; color: #ff
 @media (max-width: 860px) { html[data-subj="kemi7"] body.navopen nav.side { display: flex; flex-direction: column; } }
 html[data-subj="kemi7"] nav.side .d-07-grundkemi { order: 1; }
 html[data-subj="kemi7"] nav.side .d-03-syror { order: 2; }
+
+.lu-help{position:fixed;right:16px;bottom:78px;z-index:61;max-width:360px;background:#fff8e1;border:1px solid #e0b43a;border-radius:10px;padding:10px 32px 10px 12px;font-size:.88rem;line-height:1.45;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+.lu-help button{position:absolute;top:6px;right:8px;border:0;background:none;font-size:1rem;cursor:pointer}
+.lu-bar .lu-voice{max-width:120px}
