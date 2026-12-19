@@ -1,7 +1,7 @@
 ---
 title: Läxförhör evolution
 ---
-<div class="bok-rad"><a class="bok bok-form" href="../assets/appar/evolution7.html"><span style="font-size:1.6rem">🦎</span><span><b>Träna i appen</b><br>kort, flerval, skriv själv – med bilder</span></a><a class="bok bok-form" href="https://quizlet.com/825867619/flashcards" target="_blank" rel="noopener"><span style="font-size:1.6rem">🃏</span><span><b>Träna med Quizlet</b><br>flashcards</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="../assets/appar/evolution7.html"><span style="font-size:1.6rem">🦎</span><span><b>Träna i appen</b><br>kort, flerval, skriv själv – med bilder</span></a></div>
 
 Läxförhöret testar dina kunskaper inom vad biologin är, fotosyntes och cellandning samt evolution. Du ska kunna
 

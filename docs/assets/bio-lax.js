@@ -970,7 +970,8 @@ POÄNG: [ett heltal: ${scaleText}]
       const stars = "★".repeat(pts) + "☆".repeat(maxQ - pts);
       r.fb = {
         cls: pts === maxQ ? "good" : pts > 0 ? "part" : "poor",
-        html: `<div class="grade-badge"><span class="grade-stars">${stars}</span><span>${pts} / ${maxQ} poäng</span></div>${esc(fbText)}`
+        html: `<div class="grade-badge"><span class="grade-stars">${stars}</span><span>${pts} / ${maxQ} poäng</span></div>${esc(fbText)}` +
+          (q.answerImage ? `<img class="fb-img" src="../img/${q.answerImage}" alt="Bild som förklarar svaret" loading="lazy">` : "")
       };
       r.answerText = input;
       r.facitText = q.modelAnswer || "";

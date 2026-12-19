@@ -647,49 +647,119 @@ const LAX_DATA = {
   }
  ],
  "evolution7": [
-  {
-   "id": "evolution7-1",
-   "type": "open",
-   "text": "Vad är biologi?",
-   "modelAnswer": "Biologi är läran om allt levande."
-  },
-  {
-   "id": "evolution7-2",
-   "type": "open",
-   "text": "Redogör kort för de grundläggande egenskaperna för det som är levande.",
-   "modelAnswer": "Levande organismer får i sig energi och näring, förändras över flera generationer så att nya arter kan bildas, kan föröka sig (fortplanta sig, få avkomma) och är uppbyggda av celler."
-  },
-  {
-   "id": "evolution7-3",
-   "type": "open",
-   "text": "Beskriv kortfattat hur jorden och senare livet blev till.",
-   "modelAnswer": "Universum bildades för ca 14 miljarder år sedan genom en kraftig expansion. Solsystemet och jorden bildades för knappt 5 miljarder år sedan av partiklar som slogs samman på grund av gravitationskraften. Jorden var först ett glödande klot som träffades av kometer med is, vilket blev till vattenånga. När temperaturen sjönk kondenserade vattnet och bildade hav. En teori är att enkla kemiska ämnen i vattnet, med hjälp av mycket energi (t.ex. blixtar), kunde bygga den första självkopierande molekylen — och livet var igång."
-  },
-  {
-   "id": "evolution7-4",
-   "type": "open",
-   "text": "Beskriv fotosyntes och cellandning. Redogör för energiomvandlingar inom fotosyntes och cellandning samt för kolets kretslopp.",
-   "modelAnswer": "Fotosyntes: koldioxid + vatten + solenergi → socker + syre. Cellandning: socker + syre → energi + koldioxid + vatten. Energiomvandling: solenergin lagras som kemisk energi i sockermolekyler vid fotosyntesen, och frigörs sedan vid cellandningen när sockret bränns med syre och omvandlas till t.ex. rörelseenergi eller värmeenergi. Kolets kretslopp: i fotosyntesen tas kolatomer från koldioxid i atmosfären upp och bygger sockermolekyler; i cellandningen avges kolatomerna tillbaka som koldioxid till atmosfären."
-  },
-  {
-   "id": "evolution7-5",
-   "type": "open",
-   "text": "Redogör kortfattat för evolutionsteorin.",
-   "modelAnswer": "Evolution är en process där alla organismer förändras över generationer, vilket ger upphov till nya arter. Förändringarna drivs bland annat av mutationer samt naturligt och sexuellt urval — de individer som har egenskaper som är bäst anpassade för sin miljö har större chans att överleva och föra vidare sina egenskaper till kommande generationer."
-  },
-  {
-   "id": "evolution7-6",
-   "type": "open",
-   "text": "Förklara kort följande begrepp: naturligt urval, sexuellt urval, mutationer, anpassning.",
-   "modelAnswer": "Naturligt urval: individer med egenskaper som är bäst anpassade för den miljö de lever i har större chans att överleva och föra vidare sina egenskaper. Sexuellt urval: avgör vilka individer som får avkomma — vissa egenskaper ökar chansen att hitta en partner och sprida sina egenskaper vidare. Mutation: en felkopiering som sker när en cell delas; sker felet i en könscell förändras egenskaperna hos avkomman, vilket kan ge en nackdel eller en fördel. Anpassning: förmågan att klara sig i en viss miljö, t.ex. att skaffa föda, skydd eller partner."
-  },
-  {
-   "id": "evolution7-7",
-   "type": "open",
-   "text": "Beskriv två observationer som stärker (bevisar) evolutionsteorin.",
-   "modelAnswer": "Exempel på bevis: (1) Fossil — avtryck från döda växter och djur; ju äldre fossil, desto enklare organismer, vilket visar att organismer utvecklats till mer komplicerade strukturer över tid. (2) Likheter i anatomi — stora likheter i kroppskonstruktion inom djurgrupper visar på gemensamt ursprung, t.ex. har alla däggdjur tydliga likheter i skelettet. Andra godtagbara exempel: likheter i fosterutveckling (tidiga foster hos fisk, höna, gris, kanin och människa är svåra att skilja åt) och likheter i DNA (visar hur nära släkt olika organismer är)."
-  }
- ],
+ {
+  "id": "evolution7-1",
+  "type": "open",
+  "text": "Vad är biologi?",
+  "modelAnswer": "Läran om allt levande – hur organismer är byggda, fungerar, samspelar och utvecklas.",
+  "answerImage": "bio_mangfald.svg"
+ },
+ {
+  "id": "evolution7-2",
+  "type": "open",
+  "text": "Vilka egenskaper har alla levande organismer gemensamt?",
+  "modelAnswer": "Alla organismer: • får i sig energi och näring • förändras över flera generationer så att nya arter blir till • kan föröka sig (fortplanta sig, få avkomma) • är uppbyggda av celler",
+  "answerImage": "bio7_egenskaper.svg"
+ },
+ {
+  "id": "evolution7-3",
+  "type": "open",
+  "text": "Hur bildades jorden och hur kan livet ha uppstått?",
+  "modelAnswer": "• Universum bildades för ca 14 miljarder år sedan genom en kraftig expansion (big bang). • Solsystemet och jorden bildades för knappt 5 miljarder år sedan av partiklar som drogs samman av gravitationskraften. • Jorden var först ett glödande klot som träffades av andra himlakroppar, bl.a. kometer med is som blev vattenånga. • När temperaturen sjönk kondenserade vattnet och haven bildades. • En teori är att enkla ämnen i vattnet, med hjälp av mycket energi (t.ex. blixtar), byggde den första självkopierande molekylen – och livet var igång.",
+  "answerImage": "bio7_uppkomst.svg"
+ },
+ {
+  "id": "evolution7-4",
+  "type": "open",
+  "text": "Skriv fotosyntesen med ord.",
+  "modelAnswer": "koldioxid + vatten + solenergi → socker + syre Sker i växternas kloroplaster.",
+  "answerImage": "bio_fotosyntes.svg"
+ },
+ {
+  "id": "evolution7-5",
+  "type": "open",
+  "text": "Skriv cellandningen med ord.",
+  "modelAnswer": "socker + syre → energi + koldioxid + vatten Sker i cellernas mitokondrier – hos både djur och växter.",
+  "answerImage": "cellandning.svg"
+ },
+ {
+  "id": "evolution7-6",
+  "type": "open",
+  "text": "Vilka energiomvandlingar sker vid fotosyntes och cellandning?",
+  "modelAnswer": "Vid fotosyntesen lagras solenergin i sockermolekyler som kemisk energi . Vid cellandningen frigörs energin när sockret förbränns med syre, och den omvandlas till exempelvis rörelseenergi eller värmeenergi .",
+  "answerImage": "bio7_energi.svg"
+ },
+ {
+  "id": "evolution7-7",
+  "type": "open",
+  "text": "Hur går kolet runt i fotosyntes och cellandning?",
+  "modelAnswer": "Vid fotosyntesen tas kolatomer i koldioxidmolekyler upp från atmosfären, och kolet bygger sockermolekyler. Vid cellandningen bildar kolatomerna från sockret koldioxid tillsammans med syreatomer, och koldioxiden släpps ut i atmosfären igen.",
+  "answerImage": "bio_kolets_kretslopp.svg"
+ },
+ {
+  "id": "evolution7-8",
+  "type": "open",
+  "text": "Vad är evolution?",
+  "modelAnswer": "En process där organismer förändras över många generationer, vilket ger upphov till nya arter.",
+  "answerImage": "bio_evolution_pelare.svg"
+ },
+ {
+  "id": "evolution7-9",
+  "type": "open",
+  "text": "Vad är en mutation?",
+  "modelAnswer": "Ett kopieringsfel i DNA när en cell delar sig. Sker det i en könscell kan egenskaperna hos avkomman (barnen) förändras.",
+  "answerImage": "bio7_mutation.svg"
+ },
+ {
+  "id": "evolution7-10",
+  "type": "open",
+  "text": "Vad menas med naturligt urval (naturlig selektion)?",
+  "modelAnswer": "En mutation kan ge en nackdel (nästan alltid) eller en fördel. De individer som har de egenskaper som passar bäst i miljön har större chans att överleva och föra vidare egenskaperna till kommande generationer.",
+  "answerImage": "bio_giraff.svg"
+ },
+ {
+  "id": "evolution7-11",
+  "type": "open",
+  "text": "Vad menas med sexuellt urval?",
+  "modelAnswer": "Urvalet som avgör vilka individer som får ungar. Vissa egenskaper gör att en individ lättare hittar en partner och får avkomma, som sprider egenskaperna vidare.",
+  "answerImage": "bio7_sexuellt_urval.svg"
+ },
+ {
+  "id": "evolution7-12",
+  "type": "open",
+  "text": "Vad är anpassning?",
+  "modelAnswer": "Förmågan att klara sig i en viss miljö – att kunna överleva, skaffa föda och skydd och hitta en partner.",
+  "answerImage": "bio7_anpassning.svg"
+ },
+ {
+  "id": "evolution7-13",
+  "type": "open",
+  "text": "Hur visar fossil att evolution har skett?",
+  "modelAnswer": "Fossil är avtryck eller rester av döda växter och djur. Ju äldre fossil, desto enklare organismer. Det visar att organismer har utvecklats till allt mer komplicerade former.",
+  "answerImage": "bio7_fossil.svg"
+ },
+ {
+  "id": "evolution7-14",
+  "type": "open",
+  "text": "Hur visar likheter i anatomi att evolution har skett?",
+  "modelAnswer": "Stora likheter i kroppens byggnad inom djurgrupper visar på ett gemensamt ursprung. Till exempel har alla däggdjur tydliga likheter i skelettet, som samma ben i arm, vinge och fena.",
+  "answerImage": "bio_homologa.svg"
+ },
+ {
+  "id": "evolution7-15",
+  "type": "open",
+  "text": "Hur visar fosterutvecklingen att evolution har skett?",
+  "modelAnswer": "Fosterutvecklingen visar hur organismer är släkt med varandra. I ett tidigt stadium är det svårt att skilja foster av fisk, höna, gris, kanin och människa åt.",
+  "answerImage": "bio7_foster.svg"
+ },
+ {
+  "id": "evolution7-16",
+  "type": "open",
+  "text": "Hur visar DNA att evolution har skett?",
+  "modelAnswer": "DNA innehåller den genetiska informationen som styr hur organismer fungerar. Ju mer likt DNA två organismer har, desto närmare släkt är de.",
+  "answerImage": "bio7_dna.svg"
+ }
+],
  "ekologi7": [
   {
    "id": "ekologi7-1",
