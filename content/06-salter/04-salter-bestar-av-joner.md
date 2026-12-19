@@ -56,3 +56,9 @@ När vattnet avdunstar från en saltlösning binder jonerna till varandra igen. 
 - Kopparsulfatlösning avdunstar: **Cu²⁺ + SO₄²⁻ → CuSO₄** (blå kristaller)
 
 ![Kopparsulfat](img/cuso4.svg)
+
+## Interaktiv övning
+
+Träna på hur joner bildas och sätts ihop till salter.
+
+<!--APP jonbildning-->

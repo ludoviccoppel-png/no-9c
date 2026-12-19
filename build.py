@@ -93,6 +93,30 @@ def lax_block(topics):
             '<script src="../assets/bio-lax-data.js"></script>\n<script src="../assets/bio-lax.js"></script>')
 
 
+# Interaktiva kemi-appar (biologi-lgc apps/): <!--APP namn1 namn2-->
+APP_CARDS = {
+    'periodiska': ('🧪', 'Periodiska systemet', 'Utforska + övning'),
+    'jonbildning': ('🧂', 'Jonbildning', 'Jonföreningar'),
+    'molekyl': ('🔗', 'Molekylbyggaren', 'Molekyler'),
+    'organisk': ('🧴', 'Alkoholer, syror och estrar', 'Strukturformler'),
+}
+def app_block(names):
+    cards = ''.join(
+        f'<div class="lax-card ready app-card" data-app="../assets/appar/kemi/{n}.html" data-title="{APP_CARDS[n][1]}">'
+        f'<div class="lax-icon">{APP_CARDS[n][0]}</div><div class="lax-name">{APP_CARDS[n][1]}</div><div class="lax-status">{APP_CARDS[n][2]}</div></div>'
+        for n in names)
+    return ('<link rel="stylesheet" href="../assets/bio-lax.css">\n<div class="bio-lax app-block">\n'
+            '<div class="section-header"><div class="section-label-tag">Interaktiva övningar</div><div class="section-desc">Klicka på ett kort för att öppna övningen.</div></div>\n'
+            f'<div class="lax-grid">{cards}</div>\n'
+            '<div class="app-panel" style="display:none;margin-top:20px"><div class="scorebar"><div class="score-info"><span class="app-title"></span></div><div class="pips"></div>'
+            '<button class="btn-ghost app-close">✕ Stäng</button></div>'
+            '<iframe class="app-frame" title="Interaktiv övning" style="width:100%;height:760px;border:1px solid var(--border);border-radius:10px;background:#0b0f1a"></iframe></div>\n</div>\n'
+            '<script>document.querySelectorAll(".app-block").forEach(function(bl){var p=bl.querySelector(".app-panel"),f=bl.querySelector(".app-frame");'
+            'bl.querySelectorAll(".app-card").forEach(function(c){c.addEventListener("click",function(){bl.querySelectorAll(".app-card").forEach(function(x){x.classList.remove("active")});'
+            'c.classList.add("active");bl.querySelector(".app-title").textContent=c.dataset.title;f.src=c.dataset.app;p.style.display="";p.scrollIntoView({behavior:"smooth",block:"start"})})});'
+            'bl.querySelector(".app-close").addEventListener("click",function(){p.style.display="none";f.src="about:blank";bl.querySelectorAll(".app-card").forEach(function(x){x.classList.remove("active")})})});</script>')
+
+
 def read_page(path):
     txt = open(path, encoding='utf-8').read()
     title = os.path.splitext(os.path.basename(path))[0]
@@ -147,6 +171,7 @@ ASSET_V=_asset_v()
 
 def md(text):
     text = re.sub(r'<!--LAX ([\w ]+)-->', lambda m: lax_block(m.group(1).split()), text)
+    text = re.sub(r'<!--APP ([\w ]+)-->', lambda m: app_block(m.group(1).split()), text)
     text = re.sub(r'(\.\./assets/[\w.-]+\.(?:js|css))', r'\1?v='+ASSET_V, text)
     text = fix_lists(text)
     text = re.sub(r'<details>', '<details markdown="1">', text)

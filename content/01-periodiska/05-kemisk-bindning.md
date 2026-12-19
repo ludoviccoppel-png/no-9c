@@ -72,3 +72,9 @@ I en ren metall finns varken joner med motsatt laddning eller molekyler, och än
 ## Bindningar mellan molekyler
 
 Det finns också svagare **intermolekylära bindningar** – bindningar *mellan* molekyler. Polära vattenmolekyler drar till exempel i varandra eftersom de är små dipoler. Läs mer på sidan Vatten under Grundkemi och fördjupa dig på [naturvetenskap.se](https://naturvetenskap.se/kemi/gymnasiekemi/kemiska-bindningar/intermolekylara-bindningar/).
+
+## Interaktiv övning
+
+Bygg jonföreningar och molekyler och se hur atomerna binder till varandra.
+
+<!--APP jonbildning molekyl-->

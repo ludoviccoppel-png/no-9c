@@ -85,3 +85,9 @@ Atomerna i grupp 17 kallas **halogener**. De saknar bara **en** elektron för at
 - **Argon** utgör nästan 1 % av luften och används som skyddsgas, förr även i glödlampor. **Neon** finns i mindre mängd och ger neonskyltar deras röd-orange färg. Båda utvinns ur flytande luft.
 
 ![Periodiska systemet – en översikt](img/oversikt.svg)
+
+## Interaktiv övning
+
+Utforska periodiska systemet och träna på grupper, perioder och atomernas egenskaper.
+
+<!--APP periodiska-->

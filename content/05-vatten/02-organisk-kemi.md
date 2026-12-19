@@ -79,3 +79,9 @@ Därför håller alkoholer och karboxylsyror ihop mycket hårdare än alkaner av
 | Stora opolära ämnen | Inte alls – flyter ovanpå | fett, olja, bensin |
 
 **Etanol är en kemisk bro:** med OH-gruppen har den ena foten i vattenvärlden och med kolkedjan den andra i fettvärlden. Därför kan handsprit lösa upp fettet i bakteriernas hölje och samtidigt blandas med vatten.
+
+## Interaktiv övning
+
+Träna på strukturformler för alkoholer, organiska syror och estrar.
+
+<!--APP organisk-->
