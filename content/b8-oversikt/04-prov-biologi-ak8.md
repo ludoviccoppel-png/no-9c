@@ -1,6 +1,8 @@
 ---
 title: Prov biologi åk 8
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/prov-biologi-ak8.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Provet som PDF</b><br>utan svar – skriv ut och träna</span></a><a class="bok bok-form" href="../pdf/omprov-biologi-ak8.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Omprovet som PDF</b><br>utan svar – skriv ut och träna</span></a></div>
+
 Provet har två delar:
 
 - **Del 1:** begrepp och förklaringsmodeller.

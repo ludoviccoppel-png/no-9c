@@ -35,7 +35,7 @@ def parseA(path):
 # ---------- Provet ----------
 A=parseA('prov9a.txt')
 fac=[['A','C'],['A','C','D'],['A','C','D'],['A','B'],['A','E'],['A','B','D'],['A','C','E'],['A','B','D'],['A','C','E'],['A','B','C'],['A','B','D'],['A','C','E']]
-T15="| | Puls elev 1 | Puls elev 2 | Puls elev 3 | Färgbyte elev 1 (s) | Färgbyte elev 2 (s) | Färgbyte elev 3 (s) |\n|---|---|---|---|---|---|---|\n| Vila | 70 | 72 | 94 | 16 | 11 | 9 |\n| Efter dynamiskt arbete (springa i trappan) | 128 | 180 | 151 | 13 | 7 | 8 |\n\n*Puls i slag/min. Färgbyte = hur många sekunder det tog för BTB-lösningen att byta färg.*"
+T15="| Tillfälle | Puls elev 1 | Puls elev 2 | Puls elev 3 | Färgbyte elev 1 (s) | Färgbyte elev 2 (s) | Färgbyte elev 3 (s) |\n|---|---|---|---|---|---|---|\n| Vila | 70 | 72 | 94 | 16 | 11 | 9 |\n| Efter dynamiskt arbete (springa i trappan) | 128 | 180 | 151 | 13 | 7 | 8 |\n\n*Puls i slag/min. Färgbyte = hur många sekunder det tog för BTB-lösningen att byta färg.*"
 B=[('13. Genetik – albinism (5 p)','Albinism innebär att kroppen inte kan tillverka färgpigment, så att hud, hår och ögon blir mycket ljusa. Anlaget för albinism (a) är recessivt, och anlaget för normalt pigment (A) är dominant. Emma och Jonas har båda normalt pigment. De får en son som har albinism.','',[
  ('a) Vilka anlag måste Emma och Jonas ha? Förklara hur du vet det. (2 p)','1 p: Båda har anlagen <b>Aa</b>.<br>1 p: Sonen har albinism och måste därför vara <b>aa</b>. Han har fått ett a från vardera föräldern, men eftersom båda har normalt pigment måste de också ha ett A.'),
  ('b) Rita ett korsningsschema. Hur stor är sannolikheten att deras nästa barn också får albinism? (2 p)','1 p: Korsningsschema Aa × Aa ger AA, Aa, Aa och aa.<br>1 p: Sannolikheten för albinism (aa) är 1 av 4 = <b>25 %</b>, varje gång de får ett barn.'),
@@ -53,7 +53,7 @@ page('Provet biologi åk 9 – frågor och svar',"Det här är biologiprovet i �
 # ---------- Omprovet ----------
 A=parseA('omprov9a.txt')
 fac=[['B','D','E'],['B','E'],['A','C','E'],['C'],['C','D'],['A','D'],['B','C','D'],['B','D'],['D'],['A','C','D'],['B','D'],['B','C','E']]
-T="| | Puls (slag/min) | Andetag per minut |\n|---|---|---|\n| Vila | 68 | 14 |\n| Direkt efter löpning | 165 | 38 |"
+T="| Tillfälle | Puls (slag/min) | Andetag per minut |\n|---|---|---|\n| Vila | 68 | 14 |\n| Direkt efter löpning | 165 | 38 |"
 B=[('13. Genetik – cystisk fibros (5 p)','Cystisk fibros är en ärftlig sjukdom som gör att slemmet i lungorna blir segt. Anlaget för cystisk fibros (c) är recessivt, och anlaget för att vara frisk (C) är dominant. Sara är frisk, men hennes pappa har cystisk fibros. Saras partner Ali är frisk och har anlagen Cc.','',[
  ('a) Vilka anlag har Sara? Förklara hur du vet det. (2 p)','1 p: Sara har anlagen <b>Cc</b>.<br>1 p: Hennes pappa är sjuk (cc) och har därför gett henne ett c. Eftersom Sara är frisk måste hon också ha ett C.'),
  ('b) Rita ett korsningsschema för Sara och Ali. Hur stor är sannolikheten att deras barn får cystisk fibros? (2 p)','1 p: Korsningsschema Cc × Cc ger CC, Cc, Cc och cc.<br>1 p: Sannolikheten att barnet får cystisk fibros (cc) är 1 av 4 = <b>25 %</b>.'),

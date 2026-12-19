@@ -1,6 +1,8 @@
 ---
 title: Omprovet biologi åk 9 – frågor och svar
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/omprov-biologi-ak9.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Omprovet som PDF</b><br>utan svar – skriv ut och träna</span></a><a class="bok bok-form" href="../pdf/prov-biologi-ak9.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Provet som PDF</b><br>utan svar – skriv ut och träna</span></a></div>
+
 Det här är omprovet i biologi åk 9 (genetik, evolution och människokroppen) med svar. Under varje svar står var i materialet du kan läsa mer. Se också [provet med svar](05-provet-med-svar.html).
 
 - **Del A (12 poäng):** flervalsfrågor. Varje fråga har 1–3 påståenden som stämmer. Du får 1 poäng om du har kryssat alla rätta och inga felaktiga, och 0,5 poäng om du har högst ett missat eller felaktigt kryss.
@@ -164,7 +166,7 @@ Förklara med hjälp av evolutionsteorin varför de mörka björkmätarna blev v
 
 Amir mäter sin puls och hur många andetag han tar per minut, först i vila och sedan direkt efter att han har sprungit 400 meter.
 
-| | Puls (slag/min) | Andetag per minut |
+| Tillfälle | Puls (slag/min) | Andetag per minut |
 |---|---|---|
 | Vila | 68 | 14 |
 | Direkt efter löpning | 165 | 38 |

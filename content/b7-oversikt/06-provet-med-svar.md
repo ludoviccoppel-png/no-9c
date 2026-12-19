@@ -1,6 +1,8 @@
 ---
 title: Provet biologi åk 7 – frågor och svar
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/prov-biologi-ak7.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Provet som PDF</b><br>utan svar – skriv ut och träna</span></a><a class="bok bok-form" href="../pdf/omprov-biologi-ak7.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Omprovet som PDF</b><br>utan svar – skriv ut och träna</span></a></div>
+
 Det här är biologiprovet i åk 7 (ekologi och evolution) med svar. Under varje svar står var i materialet du kan läsa mer – sidorna vi gick igenom före provet.
 
 - **Del A (12 poäng):** flervalsfrågor. Varje fråga har 1–3 påståenden som stämmer. Du får 1 poäng om du har kryssat alla rätta och inga felaktiga.

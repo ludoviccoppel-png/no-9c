@@ -1,6 +1,8 @@
 ---
 title: Prov biologi åk 7
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/prov-biologi-ak7.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Provet som PDF</b><br>utan svar – skriv ut och träna</span></a><a class="bok bok-form" href="../pdf/omprov-biologi-ak7.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Omprovet som PDF</b><br>utan svar – skriv ut och träna</span></a></div>
+
 Provet handlar om **ekologi och evolution** och har två delar.
 
 ## Del 1 – begrepp och förklaringsmodeller (specifikt för biologi)

@@ -1,6 +1,8 @@
 ---
 title: Prov biologi åk 9
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/prov-biologi-ak9.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Provet som PDF</b><br>utan svar – skriv ut och träna</span></a><a class="bok bok-form" href="../pdf/omprov-biologi-ak9.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Omprovet som PDF</b><br>utan svar – skriv ut och träna</span></a></div>
+
 Se också [provet med svar](05-provet-med-svar.html) och [omprovet med svar](06-omprovet-med-svar.html) – under varje fråga står var i materialet du kan läsa mer.
 
 ## Prov del 2

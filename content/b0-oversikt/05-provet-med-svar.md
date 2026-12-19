@@ -1,6 +1,8 @@
 ---
 title: Provet biologi åk 9 – frågor och svar
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/prov-biologi-ak9.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Provet som PDF</b><br>utan svar – skriv ut och träna</span></a><a class="bok bok-form" href="../pdf/omprov-biologi-ak9.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Omprovet som PDF</b><br>utan svar – skriv ut och träna</span></a></div>
+
 Det här är biologiprovet i åk 9 (genetik, evolution och människokroppen) med svar. Under varje svar står var i materialet du kan läsa mer. Se också [omprovet med svar](06-omprovet-med-svar.html).
 
 - **Del A (12 poäng):** flervalsfrågor. Varje fråga har 1–3 påståenden som stämmer. Du får 1 poäng om du har kryssat alla rätta och inga felaktiga, och 0,5 poäng om du har högst ett missat eller felaktigt kryss.
@@ -164,7 +166,7 @@ Förklara med hjälp av evolutionsteorin hur en bakteriepopulation kan bli resis
 
 I labben om muskelarbete mätte tre elever sin puls och hur länge det tog för BTB-lösningen att byta färg när de blåste i den. BTB byter färg från blå till grön/gul när det kommer koldioxid i lösningen.
 
-| | Puls elev 1 | Puls elev 2 | Puls elev 3 | Färgbyte elev 1 (s) | Färgbyte elev 2 (s) | Färgbyte elev 3 (s) |
+| Tillfälle | Puls elev 1 | Puls elev 2 | Puls elev 3 | Färgbyte elev 1 (s) | Färgbyte elev 2 (s) | Färgbyte elev 3 (s) |
 |---|---|---|---|---|---|---|
 | Vila | 70 | 72 | 94 | 16 | 11 | 9 |
 | Efter dynamiskt arbete (springa i trappan) | 128 | 180 | 151 | 13 | 7 | 8 |
