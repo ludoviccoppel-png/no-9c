@@ -22,7 +22,7 @@ Energin du tillför delas alltså upp. Ju mer som går till det andra sättet, d
 
 ### Varför har vatten så hög värmekapacitet?
 
-- **Vattenmolekylerna håller hårt i varandra.** Vatten är polärt och molekylerna sitter ihop med vätebindningar. Mycket av energin går åt till att töja och bryta upp de här bindningarna och till att få molekylerna att snurra – i stället för att öka farten.
+- **Vattenmolekylerna drar hårt i varandra.** Krafterna mellan vattenmolekylerna är ovanligt starka. Mycket av energin går åt till att töja ut ”fjädrarna” mellan molekylerna och till att få molekylerna att snurra – i stället för att öka farten.
 - **Det finns många partiklar i ett kilo vatten.** En vattenmolekyl är lätt, så 1 kg vatten innehåller ungefär tre gånger så många partiklar som 1 kg järn. Energin måste delas på fler partiklar, och då ökar var och en sin fart mindre.
 
 I **järn** sitter atomerna i ett fast mönster. Nästan all energi går direkt till att få atomerna att vibrera snabbare – därför blir järnet varmt fort.
@@ -64,5 +64,5 @@ Det gör att vattnets temperatur förändras långsamt. Vatten i sjö och hav v�
 <details><summary>1) Vad menas med specifik värmekapacitet?</summary>Hur mycket energi ett ämne kan lagra när temperaturen ändras. Ett ämne med hög värmekapacitet behöver mycket energi för att bli varmare.</details>
 <details><summary>2) Vad händer om lika mycket vatten och järn får lika mycket värme?</summary>Järnet blir ungefär 9 gånger varmare (får 9 gånger större temperaturökning), eftersom vatten har mycket högre värmekapacitet.</details>
 <details><summary>3) Varför är det ofta svalare vid havet en varm sommardag, och mildare vid havet en kall höstkväll?</summary>Vatten har hög värmekapacitet och ändrar temperatur långsamt. Havet värms upp långsammare än land på sommaren och svalnar långsammare på hösten – det jämnar ut temperaturen nära kusten.</details>
-<details><summary>4) Var lagras energin när du värmer vatten?</summary>Dels som rörelseenergi – molekylerna rör sig snabbare (det höjer temperaturen). Dels i krafterna mellan molekylerna – energi går åt till att töja vätebindningarna och få molekylerna att snurra. Den delen höjer inte temperaturen.</details>
+<details><summary>4) Var lagras energin när du värmer vatten?</summary>Dels som rörelseenergi – molekylerna rör sig snabbare (det höjer temperaturen). Dels i krafterna mellan molekylerna – energi går åt till att töja ”fjädrarna” mellan molekylerna och få dem att snurra. Den delen höjer inte temperaturen.</details>
 <details><summary>5) Varför bränner fyllningen i en pizza mer än kanten?</summary>Fyllningen innehåller mycket vatten, som har hög värmekapacitet. Den har lagrat mycket energi och ger ifrån sig den till munnen.</details>
