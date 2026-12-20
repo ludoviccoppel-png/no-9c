@@ -5,6 +5,23 @@ title: Värme och temperatur
 
 **Värme är överföring av energi från ett område till ett annat område med lägre temperatur.**
 
+## Temperatur eller värme – vad är skillnaden?
+
+I vardagen säger vi ofta att något ”har mycket värme” när det är varmt. Men i fysiken betyder orden olika saker:
+
+| | **Temperatur** | **Värme** |
+|---|---|---|
+| Vad är det? | Ett mått på hur snabbt partiklarna rör sig i ett föremål | Energi som **flyttas** från något varmare till något kallare |
+| Mäts med | termometer | räknas som energi |
+| Enhet | grader Celsius (°C) | joule (J) |
+| Kännetecken | Beskriver hur varmt något **är** | Finns bara när energin **är på väg** – värme går alltid från varmt till kallt |
+
+**Exempel 1 – kaffekoppen:** Kaffet har temperaturen 80 °C och rummet 20 °C. Värme går från kaffet till luften runt omkring, tills de har samma temperatur. Då slutar värmen att flytta sig.
+
+**Exempel 2 – badkaret och tändstickan:** En brinnande tändsticka har mycket högre temperatur än ett badkar med varmt vatten. Ändå innehåller badkaret mycket mer termisk energi, eftersom det finns så många fler partiklar som rör sig. Temperaturen säger hur fort partiklarna rör sig – inte hur mycket energi det finns totalt.
+
+**Exempel 3 – kall hand:** När du håller i en snöboll är det inte ”kyla” som går in i handen. Det är värme som går **ut** från handen till snöbollen – därför fryser du.
+
 ## Partiklarna är i ständig rörelse
 
 Partiklarna är i ständig rörelse. De kan flytta på sig och vibrera runt en medelposition. Summan av partiklarnas rörelseenergi kallas för **termisk energi** eller **värmeenergi**. Ju varmare ett materia är desto mer rör sig partiklarna som bygger upp materia. **Temperatur** är ett mått på hur snabbt partiklarna vibrerar och rör sig.
