@@ -59,6 +59,8 @@ I vissa laborationer värmer vi med en **gasbrännare**. Innan du får använda 
 
 <img src="../img/kemi_brannare.svg" alt="Gasbrännare med gul säkerhetslåga och blå arbetslåga" style="max-width:560px;width:100%" loading="lazy">
 
+<div class="video-wide"><iframe src="https://www.youtube-nocookie.com/embed/4hukcIRVV9s" title="Film om gasbrännaren" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+
 **Före:** sätt upp långt hår, ta av eller stoppa in löst hängande kläder och smycken. Se till att bänken är ren och att inget brännbart ligger nära. Ställ brännaren på en värmetålig yta.
 
 **Tänd:**
