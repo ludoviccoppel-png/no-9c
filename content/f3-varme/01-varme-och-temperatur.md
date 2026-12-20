@@ -1,7 +1,7 @@
 ---
 title: Värme och temperatur
 ---
-<div class="bok-rad"><div class="bok"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7FMlpjOrSgJ2PqrLF4NXlx6UIKNh9cIxe6DiAWn0zw&amp;s=10" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 24–29</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp/read?position=epubcfi(%2F6%2F4%5Bitemref_1%5D!%2F4%2F188%5Btext_005f%5D~14.25556)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik, sid. 25</span></a><a class="bok bok-form bok-film" href="https://app.binogi.se/l/foeraendring-av-inre-energi-vaerme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Förändring av inre energi – värme</b><br>Binogi</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/varme-och-temperatur" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Temperatur och värme</b><br>Begreppa</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7FMlpjOrSgJ2PqrLF4NXlx6UIKNh9cIxe6DiAWn0zw&amp;s=10" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 24–29</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp/read?position=epubcfi(%2F6%2F4%5Bitemref_1%5D!%2F4%2F188%5Btext_005f%5D~14.25556)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik, sid. 25</span></a><a class="bok bok-form bok-film" href="https://app.binogi.se/l/foeraendring-av-inre-energi-vaerme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Förändring av inre energi – värme</b><br>Binogi</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/varme-och-temperatur" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Temperatur och värme</b><br>Begreppa</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/hur-sprids-varme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur sprids värme?</b><br>Begreppa</span></a></div>
 
 **Värme är överföring av energi från ett område till ett annat område med lägre temperatur.**
 
@@ -37,6 +37,8 @@ Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket innebär att
 ![Partiklarna i fast form, vätskeform och gasform](img/fys_tillstand.svg)
 
 ## Värme sprids på tre sätt
+
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/hur-sprids-varme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur sprids värme?</b><br>Begreppa</span></a></div>
 
 När det är varmt på en plats sprider sig värmen. Naturen vill gärna göra så att det blir samma temperatur överallt. Värme sprids på tre olika sätt.
 
