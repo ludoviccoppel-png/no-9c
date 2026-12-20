@@ -1,7 +1,7 @@
 ---
 title: Tryck i vätskor
 ---
-<div class="bok-rad"><div class="bok"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7FMlpjOrSgJ2PqrLF4NXlx6UIKNh9cIxe6DiAWn0zw&amp;s=10" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 64–65 och 70–71</span></div></div>
+<div class="bok-rad"><div class="bok"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7FMlpjOrSgJ2PqrLF4NXlx6UIKNh9cIxe6DiAWn0zw&amp;s=10" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 64–65 och 70–71</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik – Inläsningstjänst</span></a></div>
 
 Vätskan har en tyngd, och den trycker på allt som finns under den. **Ju djupare, desto större tryck.**
 
