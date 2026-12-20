@@ -1,7 +1,7 @@
 ---
 title: Kemisäkerhet
 ---
-<div class="bok-rad"><a class="bok bok-form" href="https://kemi.ugglansno.se/kemisakerhet/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🦉</span><span><b>Läs: Kemisäkerhet</b><br>Ugglans NO</span></a><a class="bok bok-form" href="https://kemi.ugglansno.se/kemisakerhet-ovningar/" target="_blank" rel="noopener"><span style="font-size:1.6rem">✏️</span><span><b>Öva: Kemisäkerhet</b><br>Ugglans NO</span></a><a class="bok bok-form" href="../pdf/arbetshafte-kemisakerhet.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Arbetshäfte kemisäkerhet</b><br>PDF – skriv ut eller ladda ner</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="https://kemi.ugglansno.se/kemisakerhet/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🦉</span><span><b>Läs: Kemisäkerhet</b><br>Ugglans NO</span></a><a class="bok bok-form" href="https://kemi.ugglansno.se/kemisakerhet-ovningar/" target="_blank" rel="noopener"><span style="font-size:1.6rem">✏️</span><span><b>Öva: Kemisäkerhet</b><br>Ugglans NO</span></a><a class="bok bok-form" href="../pdf/brannarkorkort.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">🔥</span><span><b>Brännarkörkort</b><br>PDF – teori och praktiskt prov</span></a><a class="bok bok-form" href="../pdf/arbetshafte-kemisakerhet.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Arbetshäfte kemisäkerhet</b><br>PDF – skriv ut eller ladda ner</span></a></div>
 
 **Lektionens mål:** Efter lektionen kan du följa säkerhetsreglerna i labbet, känna igen faropiktogrammen och veta vad du ska göra om en olycka händer.
 
@@ -53,15 +53,30 @@ Läraren berättar före varje laboration vilka regler som gäller just då. Des
 - **Diska**, ställ tillbaka utrustningen där du tog den och torka av bänken.
 - **Tvätta händerna.**
 
-## Brännaren – tänd och släck rätt
+## Brännaren – ta brännarkörkort
+
+I vissa laborationer värmer vi med en **gasbrännare**. Innan du får använda den själv tar du ett **brännarkörkort**: du visar läraren att du vet hur brännaren fungerar, vilka risker som finns och vad du gör om något börjar brinna.
+
+<img src="../img/kemi_brannare.svg" alt="Gasbrännare med gul säkerhetslåga och blå arbetslåga" style="max-width:560px;width:100%" loading="lazy">
+
+**Före:** sätt upp långt hår, ta av eller stoppa in löst hängande kläder och smycken. Se till att bänken är ren och att inget brännbart ligger nära. Ställ brännaren på en värmetålig yta.
 
 **Tänd:**
-1. Kontrollera att slangen är hel och sitter fast, och att luftreglaget på brännaren är stängt.
-2. Tänd tändstickan **först** och håll den vid brännarens öppning.
-3. Öppna gasen försiktigt. Nu får du en gul, fladdrande låga.
-4. Öppna luftreglaget lite i taget tills lågan blir **blå** – den är varmast och sotar inte.
+1. Håll i brännaren vid foten.
+2. Vrid kragen så att lufthålen är **nästan stängda**.
+3. Tänd tändstickan (eller tändaren) och håll lågan **ovanför brännarens öppning**.
+4. Öppna gasventilen – gasen tänds. Släck tändstickan.
+5. Nu brinner en **gul säkerhetslåga**. Den syns tydligt och ska användas när du inte värmer något.
 
-**Släck:** stäng **gaskranen på bänken** först, så att gasen i slangen brinner upp. Stäng sedan reglagen på brännaren. Lämna aldrig en tänd brännare – en blå låga syns dåligt i solljus.
+**Värm:**
+- Vrid kragen så att mer luft kommer in – lågan blir **blå och varmare**. Den hetaste lågan är nästan osynlig!
+- Ställ in storleken med gasventilen: mer gas ger större låga.
+- Lämna **aldrig** en tänd brännare utan uppsikt.
+
+**Släck:**
+1. Stäng gasventilen helt.
+2. Kontrollera att ingen låga brinner kvar.
+3. Låt brännaren svalna innan du ställer undan den – den är varm en bra stund.
 
 ## Brandtriangeln
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" font-family="Inter,Arial,sans-serif">
+<rect width="600" height="330" fill="#fff"/>
+<defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#9aa3ad"/><stop offset=".5" stop-color="#dfe3e8"/><stop offset="1" stop-color="#8a939d"/></linearGradient></defs>
+<!-- brännare 1: säkerhetslåga -->
+<g transform="translate(150,0)">
+<path d="M0,150 C-22,112 -12,70 0,38 C12,70 22,112 0,150Z" fill="#ffb02e" opacity=".9"/><path d="M0,150 C-12,122 -6,96 0,80 C6,96 12,122 0,150Z" fill="#ffe27a"/>
+<rect x="-11" y="150" width="22" height="105" fill="url(#m)" stroke="#555"/>
+<rect x="-15" y="200" width="30" height="20" rx="3" fill="#c0392b" stroke="#555"/>
+<circle cx="-5" cy="210" r="3" fill="#333"/><circle cx="5" cy="210" r="3" fill="#333"/>
+<path d="M-55,255 h110 v18 h-110z" fill="#34495e"/><rect x="-6" y="243" width="12" height="14" fill="#555"/>
+<rect x="45" y="246" width="18" height="12" rx="3" fill="#e0b43a" stroke="#555"/>
+<path d="M55,262 q30,10 70,8" fill="none" stroke="#e67e22" stroke-width="7" stroke-linecap="round"/>
+<text x="0" y="300" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2a44">Gul säkerhetslåga</text>
+<text x="0" y="318" text-anchor="middle" font-size="12" fill="#555">lufthålen stängda – syns tydligt</text>
+</g>
+<!-- brännare 2: arbetslåga -->
+<g transform="translate(430,0)">
+<path d="M0,150 C-14,122 -9,92 0,70 C9,92 14,122 0,150Z" fill="#7fb3ff" opacity=".55"/><path d="M0,150 C-7,132 -4,116 0,104 C4,116 7,132 0,150Z" fill="#2f6fd6"/>
+<rect x="-11" y="150" width="22" height="105" fill="url(#m)" stroke="#555"/>
+<rect x="-15" y="200" width="30" height="20" rx="3" fill="#c0392b" stroke="#555"/>
+<rect x="-9" y="205" width="8" height="10" fill="#333"/><rect x="1" y="205" width="8" height="10" fill="#333"/>
+<path d="M-55,255 h110 v18 h-110z" fill="#34495e"/><rect x="-6" y="243" width="12" height="14" fill="#555"/>
+<rect x="45" y="246" width="18" height="12" rx="3" fill="#e0b43a" stroke="#555"/>
+<text x="0" y="300" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2a44">Blå arbetslåga</text>
+<text x="0" y="318" text-anchor="middle" font-size="12" fill="#555">lufthålen öppna – het och svår att se</text>
+</g>
+<!-- etiketter -->
+<g font-size="13" fill="#1d2a44">
+<line x1="160" y1="180" x2="250" y2="170" stroke="#888"/><text x="254" y="174">rör</text>
+<line x1="166" y1="210" x2="250" y2="205" stroke="#888"/><text x="254" y="203">krage med lufthål</text><text x="254" y="218" font-size="11" fill="#555">(reglerar luften)</text>
+<line x1="210" y1="252" x2="250" y2="240" stroke="#888"/><text x="254" y="240">gasventil</text>
+<line x1="190" y1="268" x2="250" y2="262" stroke="#888"/><text x="254" y="264">fot</text>
+<line x1="265" y1="270" x2="285" y2="285" stroke="#888"/><text x="230" y="290" font-size="12">slang till gasen</text>
+</g>
+</svg>

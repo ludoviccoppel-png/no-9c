@@ -69,7 +69,7 @@ h=f'''<html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 
 <div class="sec"><h2>7. Brännaren och brandtriangeln</h2>
 <p>a) Skriv i rätt ordning hur man tänder en brännare.</p>{L(3)}
-<p>b) Hur släcker man brännaren? Vad stänger man först?</p>{L(2)}
+<p>b) Hur släcker man brännaren? Varför ska den brinna med gul låga när du inte värmer något?</p>{L(2)}
 <p>c) Vilka tre saker behövs för att något ska brinna? Rita brandtriangeln.</p>{L(2)}
 <p>d) Varför ska man aldrig hälla vatten på brinnande olja?</p>{L(2)}</div>
 

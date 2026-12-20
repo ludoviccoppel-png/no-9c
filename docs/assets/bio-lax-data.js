@@ -2848,7 +2848,7 @@ const LAX_DATA = {
    "type": "open",
    "points": 2,
    "text": "Hur tänder och släcker man en brännare på ett säkert sätt?",
-   "modelAnswer": "Tänd tändstickan först och håll den vid öppningen, öppna sedan gasen och därefter luften så att lågan blir blå. Släck genom att stänga gaskranen på bänken först och sedan reglagen på brännaren."
+   "modelAnswer": "Lufthålen nästan stängda, håll en tänd tändsticka ovanför öppningen och öppna sedan gasventilen – då brinner en gul säkerhetslåga. Mer luft ger en varm blå låga. Släck genom att stänga gasventilen helt, kontrollera att ingen låga finns kvar och låt brännaren svalna."
   },
   {
    "id": "sakerhet7-13",
@@ -2869,6 +2869,13 @@ const LAX_DATA = {
     "D": "Det räcker att läraren vet"
    },
    "correct": "B"
+  },
+  {
+   "id": "sakerhet7-15",
+   "type": "open",
+   "points": 1,
+   "text": "Varför ska brännaren brinna med en gul låga när du inte värmer något?",
+   "modelAnswer": "Den gula säkerhetslågan syns tydligt. Den blå lågan är mycket varm och nästan osynlig, så någon kan bränna sig."
   }
  ],
  "grundkemi7": [
