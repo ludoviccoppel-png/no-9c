@@ -49,7 +49,7 @@ h=f'''<html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 'Får man en kemikalie i ögat ska man skölja i minst 15 minuter.',
 'Brinnande olja i en kastrull släcker man med vatten.',
 'Det är ofarligt att blanda olika rengöringsmedel.',
-'Hushållskemikalier ska förvaras i originalförpackningen.'],1))}</table>
+'Hushållskemikalier ska förvaras i originalförpackningen.','Har man tagit för mycket av en kemikalie häller man tillbaka resten i flaskan.'],1))}</table>
 <p>Rättelser:</p>{L(3)}</div>
 
 <div class="sec"><h2>4. Faropiktogram – vad betyder symbolerna?</h2><p>Skriv under varje symbol vad den betyder och ge ett exempel på en produkt.</p>
@@ -67,13 +67,19 @@ h=f'''<html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 '… någons tröja fattar eld?',
 '… en liten kusin har druckit av en flaska med diskmaskinsmedel?']))}</div>
 
-<div class="sec"><h2>7. Symboljakt</h2><p>Leta upp minst tre produkter med faropiktogram – i labbet eller hemma (be en vuxen om lov).</p>
+<div class="sec"><h2>7. Brännaren och brandtriangeln</h2>
+<p>a) Skriv i rätt ordning hur man tänder en brännare.</p>{L(3)}
+<p>b) Hur släcker man brännaren? Vad stänger man först?</p>{L(2)}
+<p>c) Vilka tre saker behövs för att något ska brinna? Rita brandtriangeln.</p>{L(2)}
+<p>d) Varför ska man aldrig hälla vatten på brinnande olja?</p>{L(2)}</div>
+
+<div class="sec"><h2>8. Symboljakt</h2><p>Leta upp minst tre produkter med faropiktogram – i labbet eller hemma (be en vuxen om lov).</p>
 <table><tr><th>Produkt</th><th>Piktogram</th><th>Vad betyder det?</th><th>Hur skyddar du dig?</th></tr>
 {'<tr><td style="height:3em"></td><td></td><td></td><td></td></tr>'*4}</table></div>
 
-<div class="sec"><h2>8. Kemisalen</h2><p>Rita en enkel karta över kemisalen. Markera var <b>ögonduschen</b>, <b>brandfilten</b>, <b>brandsläckaren</b> och <b>nödutgången</b> finns.</p><div class="box"></div></div>
+<div class="sec"><h2>9. Kemisalen</h2><p>Rita en enkel karta över kemisalen. Markera var <b>ögonduschen</b>, <b>nödduschen</b>, <b>förbandslådan</b>, <b>brandfilten</b>, <b>brandsläckaren</b> och <b>nödutgången</b> finns.</p><div class="box"></div></div>
 
-<div class="sec"><h2>9. Hur säker är du?</h2><table><tr><th>Jag kan …</th><th style="width:70px">Säker</th><th style="width:90px">Lite osäker</th><th style="width:70px">Osäker</th></tr>
+<div class="sec"><h2>10. Hur säker är du?</h2><table><tr><th>Jag kan …</th><th style="width:70px">Säker</th><th style="width:90px">Lite osäker</th><th style="width:70px">Osäker</th></tr>
 {''.join(f'<tr><td>{t}</td><td>☐</td><td>☐</td><td>☐</td></tr>' for t in ['följa reglerna i labbet','känna igen de nio faropiktogrammen','veta vad jag gör om en olycka händer','förvara kemikalier hemma på ett säkert sätt'])}</table></div>
 </body></html>'''
 with sync_playwright() as p:

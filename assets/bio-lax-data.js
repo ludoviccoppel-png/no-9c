@@ -2835,6 +2835,40 @@ const LAX_DATA = {
    "points": 1,
    "text": "Varför får man inte äta eller dricka i labbet?",
    "modelAnswer": "Man kan få i sig kemikalier från bänken, händerna eller kärlen och bli förgiftad."
+  },
+  {
+   "id": "sakerhet7-11",
+   "type": "open",
+   "points": 1,
+   "text": "Varför får man inte hälla tillbaka en kemikalie i flaskan den kom ifrån?",
+   "modelAnswer": "Kemikalien kan ha blivit förorenad, och då förstörs hela flaskan. Dela hellre med dig till någon annan."
+  },
+  {
+   "id": "sakerhet7-12",
+   "type": "open",
+   "points": 2,
+   "text": "Hur tänder och släcker man en brännare på ett säkert sätt?",
+   "modelAnswer": "Tänd tändstickan först och håll den vid öppningen, öppna sedan gasen och därefter luften så att lågan blir blå. Släck genom att stänga gaskranen på bänken först och sedan reglagen på brännaren."
+  },
+  {
+   "id": "sakerhet7-13",
+   "type": "open",
+   "points": 2,
+   "text": "Vilka tre saker behövs för att något ska brinna? Hur släcker en brandfilt en brand?",
+   "modelAnswer": "Brännbart ämne, syre och värme (brandtriangeln). Brandfilten stänger ute syret, och då slocknar branden."
+  },
+  {
+   "id": "sakerhet7-14",
+   "type": "mc",
+   "points": 1,
+   "text": "Vilken säkerhetsutrustning ska du veta var den finns i NO-salen?",
+   "opts": {
+    "A": "Bara brandsläckaren",
+    "B": "Brandsläckare, brandfilt, förbandslåda, ögondusch och nöddusch",
+    "C": "Bara ögonduschen",
+    "D": "Det räcker att läraren vet"
+   },
+   "correct": "B"
   }
  ],
  "grundkemi7": [

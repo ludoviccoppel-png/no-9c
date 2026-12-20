@@ -1,7 +1,7 @@
 ---
 title: Kemisäkerhet
 ---
-<div class="bok-rad"><a class="bok bok-form" href="../pdf/arbetshafte-kemisakerhet.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Arbetshäfte kemisäkerhet</b><br>PDF – skriv ut eller ladda ner</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="https://kemi.ugglansno.se/kemisakerhet/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🦉</span><span><b>Läs: Kemisäkerhet</b><br>Ugglans NO</span></a><a class="bok bok-form" href="https://kemi.ugglansno.se/kemisakerhet-ovningar/" target="_blank" rel="noopener"><span style="font-size:1.6rem">✏️</span><span><b>Öva: Kemisäkerhet</b><br>Ugglans NO</span></a><a class="bok bok-form" href="../pdf/arbetshafte-kemisakerhet.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Arbetshäfte kemisäkerhet</b><br>PDF – skriv ut eller ladda ner</span></a></div>
 
 **Lektionens mål:** Efter lektionen kan du följa säkerhetsreglerna i labbet, känna igen faropiktogrammen och veta vad du ska göra om en olycka händer.
 
@@ -19,18 +19,57 @@ Alla ämnen är kemikalier – även vatten och salt. Vissa kemikalier kan vara 
 
 ## Regler i labbet
 
-1. **Lyssna på instruktionen och läs hela labbinstruktionen** innan du börjar.
-2. **Skyddsglasögon** på hela tiden när någon i salen arbetar med kemikalier eller värme.
-3. **Långt hår uppsatt**, inga lösa sjalar eller hängande kläder nära lågan. Använd labbrock om det finns.
-4. **Ät och drick aldrig** i labbet, och smaka aldrig på kemikalier.
-5. **Lukta försiktigt**: vifta ångorna mot näsan med handen – stick aldrig ner näsan i provröret.
-6. **Värm provrör med mynningen bort** från dig själv och andra, och håll provröret i en provrörshållare.
-7. **Använd små mängder** – bara så mycket som instruktionen säger.
-8. **Späd syra rätt:** häll syran i vattnet, aldrig vattnet i syran. Minnesregel: *först vatten, sedan syra – annars händer det något hemskt.*
-9. **Märk alla kärl** så att ingen förväxlar vad som finns i dem.
-10. **Säg till läraren direkt** om något går sönder, spills eller om du får något på dig.
-11. **Städa efter dig**: lämna kemikalierester där läraren säger – häll ingenting i vasken utan att fråga.
-12. **Tvätta händerna** när du är klar.
+Läraren berättar före varje laboration vilka regler som gäller just då. Dessa regler gäller alltid.
+
+### Alltid i NO-salen
+
+- **Ät och drick aldrig** i salen – och smaka aldrig på en kemikalie.
+- **Rör inte kemikalier med händerna** om du inte vet att de är ofarliga. Använd sked eller spatel.
+- **Spring och busa inte** – du kan stöta till någon som håller i en kemikalie.
+- Ta reda på var **brandsläckaren**, **brandfilten**, **förbandslådan**, **ögonduschen** och **nödduschen** finns.
+- Får du något på huden, i munnen eller i ögonen – **säg till läraren direkt**.
+
+### Innan du börjar
+
+- **Lyssna på läraren och läs hela instruktionen** så att du vet vad du ska göra.
+- Ta på **skyddsglasögon** (och skyddsförkläde eller labbrock om det behövs).
+- Lägg **väskor och jackor** i skåpet eller där läraren säger – inte vid labbplatsen.
+- **Sätt upp långt hår** när ni arbetar med eld.
+- Stå gärna upp när du laborerar – då kommer du lättare undan om något händer.
+
+### Medan du laborerar
+
+- **Följ instruktionen** – gör inga egna experiment utan att fråga läraren.
+- **Lukta försiktigt**: vifta ångorna mot näsan med handen.
+- **Värm provrör med mynningen bort** från dig själv och andra, och använd en provrörshållare.
+- Använd **små mängder**. Har du tagit för mycket – **häll aldrig tillbaka** i flaskan (då kan hela flaskan bli förorenad). Dela med dig till någon annan i stället.
+- **Späd syra rätt:** häll syran i vattnet, aldrig vattnet i syran. Minnesregel: *först vatten, sedan syra – annars händer det något hemskt.*
+- **Märk alla kärl** och håll ordning på bänken.
+- Var uppmärksam på dem runt omkring dig.
+
+### När du är klar
+
+- **Häll ingenting i vasken** utan att fråga läraren.
+- **Diska**, ställ tillbaka utrustningen där du tog den och torka av bänken.
+- **Tvätta händerna.**
+
+## Brännaren – tänd och släck rätt
+
+**Tänd:**
+1. Kontrollera att slangen är hel och sitter fast, och att luftreglaget på brännaren är stängt.
+2. Tänd tändstickan **först** och håll den vid brännarens öppning.
+3. Öppna gasen försiktigt. Nu får du en gul, fladdrande låga.
+4. Öppna luftreglaget lite i taget tills lågan blir **blå** – den är varmast och sotar inte.
+
+**Släck:** stäng **gaskranen på bänken** först, så att gasen i slangen brinner upp. Stäng sedan reglagen på brännaren. Lämna aldrig en tänd brännare – en blå låga syns dåligt i solljus.
+
+## Brandtriangeln
+
+För att något ska brinna behövs tre saker samtidigt: **brännbart ämne**, **syre** och **värme**. Tar du bort en av dem slocknar branden:
+
+- en **brandfilt** eller ett lock tar bort syret,
+- **vatten** kyler bort värmen – men aldrig på brinnande olja eller fett, då kan oljan spruta och branden växa,
+- att **stänga gasen** tar bort det brännbara ämnet.
 
 ## Faropiktogram – känn igen symbolerna
 
