@@ -233,3 +233,7 @@ html[data-subj="kemi7"] nav.side .d-k7-reaktioner { order: 2; }
 .lu-bar .lu-voice{max-width:120px}
 
 html[data-subj="kemi8"] .sec-nr, html[data-subj="kemi7"] .sec-nr, html[data-subj="kemi7"] .sec-ak { display: none; }
+
+@media (min-width: 861px) { html[data-subj="kemi8"] nav.side { display: flex; flex-direction: column; } }
+@media (max-width: 860px) { html[data-subj="kemi8"] body.navopen nav.side { display: flex; flex-direction: column; } }
+html[data-subj="kemi8"] nav.side .d-07-grundkemi { order: 9; }

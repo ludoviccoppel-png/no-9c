@@ -30,7 +30,7 @@ SECTIONS = {
     '04-miljo':      ('4) Miljökemi', '#2e9e5b', 'kemi'),
     '05-vatten':     ('5) Rep. Vatten och organisk kemi', '#178f9e', 'kemi'),
     '06-salter':     ('6) Salter', '#d4762c', 'kemi'),
-    '07-grundkemi':  ('Grundkemi (åk 7)', '#5a6b7b', ('kemi', 'kemi7')),
+    '07-grundkemi':  ('Grundkemi (åk 7)', '#5a6b7b', ('kemi', 'kemi7', 'kemi8')),
     'b1-genetik':    ('Genetik', '#7a4fc0', 'bio'),
     'b2-evolution':  ('Evolution', '#2f8f5b', 'bio'),
     'b3-ekologi':    ('Ekologi', '#5b9a2a', ('bio', 'bio8')),
@@ -309,7 +309,7 @@ def build():
     # startsidor: index.html (kemi) och biologi.html (biologi)
     for subj, (label, site, fname) in SUBJ.items():
         cards = ''
-        for s in (sorted(secs, key=lambda x: {'07-grundkemi': 1, 'k7-reaktioner': 2, '03-syror': 3}.get(x['dir'], 0)) if subj == 'kemi7' else secs):
+        for s in (sorted(secs, key=lambda x: {'07-grundkemi': 1, 'k7-reaktioner': 2, '03-syror': 3}.get(x['dir'], 0)) if subj == 'kemi7' else sorted(secs, key=lambda x: x['dir'] == '07-grundkemi') if subj == 'kemi8' else secs):
             if subj not in s['subj']:
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])

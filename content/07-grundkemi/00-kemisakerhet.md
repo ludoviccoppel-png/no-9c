@@ -1,7 +1,7 @@
 ---
 title: Kemisäkerhet
 ---
-<div class="bok-rad"><a class="bok bok-form" href="https://kemi.ugglansno.se/kemisakerhet/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🦉</span><span><b>Läs: Kemisäkerhet</b><br>Ugglans NO</span></a><a class="bok bok-form" href="https://kemi.ugglansno.se/kemisakerhet-ovningar/" target="_blank" rel="noopener"><span style="font-size:1.6rem">✏️</span><span><b>Öva: Kemisäkerhet</b><br>Ugglans NO</span></a><a class="bok bok-form" href="../pdf/brannarkorkort.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">🔥</span><span><b>Brännarkörkort</b><br>PDF – teori och praktiskt prov</span></a><a class="bok bok-form" href="../pdf/arbetshafte-kemisakerhet.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Arbetshäfte kemisäkerhet</b><br>PDF – skriv ut eller ladda ner</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="https://kemi.ugglansno.se/kemisakerhet-ovningar/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🦉</span><span><b>Öva: Kemisäkerhet</b><br>Ugglans NO</span></a><a class="bok bok-form" href="../pdf/brannarkorkort.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">🔥</span><span><b>Brännarkörkort</b><br>PDF – teori och praktiskt prov</span></a><a class="bok bok-form" href="../pdf/arbetshafte-kemisakerhet.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Arbetshäfte kemisäkerhet</b><br>PDF – skriv ut eller ladda ner</span></a></div>
 
 **Lektionens mål:** Efter lektionen kan du följa säkerhetsreglerna i labbet, känna igen faropiktogrammen och veta vad du ska göra om en olycka händer.
 
