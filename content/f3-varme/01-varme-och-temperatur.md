@@ -9,10 +9,10 @@ title: Värme och temperatur
 
 I vardagen säger vi ofta att något ”har mycket värme” när det är varmt. Men i fysiken betyder orden olika saker:
 
-| | **Temperatur** | **Värme** |
+| Jämför | **Temperatur** | **Värme** |
 |---|---|---|
 | Vad är det? | Ett mått på hur snabbt partiklarna rör sig i ett föremål | Energi som **flyttas** från något varmare till något kallare |
-| Mäts med | termometer | räknas som energi |
+| Mäts med | termometer | mäts inte med termometer – man räknar ut hur mycket energi som flyttas |
 | Enhet | grader Celsius (°C) | joule (J) |
 | Kännetecken | Beskriver hur varmt något **är** | Finns bara när energin **är på väg** – värme går alltid från varmt till kallt |
 
