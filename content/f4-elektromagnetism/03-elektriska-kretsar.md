@@ -1,7 +1,7 @@
 ---
 title: Elektriska kretsar och kopplingsscheman
 ---
-<div class="bok-rad"><a class="bok bok-form" href="https://inlasta.ilteducation.se/s/qFiBF8tlc348xfK6D6g74" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://app.studi.se/l/serie-och-parallellkoppling" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Serie- och parallellkoppling</b><br>Studi</span></a></div>
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.studi.se/l/serie-och-parallellkoppling" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Serie- och parallellkoppling</b><br>Studi</span></a></div>
 
 Om man ska bygga någon elektrisk apparat behöver man ett **kopplingsschema** som visar hur ledningarna ska dras. I ett kopplingsschema använder man symboler.
 

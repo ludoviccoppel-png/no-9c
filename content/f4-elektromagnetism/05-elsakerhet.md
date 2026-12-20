@@ -1,8 +1,6 @@
 ---
 title: Elsäkerhet i hemmet
 ---
-<div class="bok-rad"><a class="bok bok-form" href="https://inlasta.ilteducation.se/s/qFiBF8tlc348xfK6D6g74" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a></div>
-
 I byggnader är spänningen **230 V**. Det är tillräckligt hög spänning för att skapa strömmar som är direkt dödande. En ström på exempelvis **0,01 A** genom kroppen kan leda till muskelsmärtor, andningsbesvär och chock.
 
 Kroppens resistans avgör hur mycket ström som går genom kroppen om man rör en strömförande kabel och samtidigt har kontakt med något annat ledande. I praktiken räcker det att man har kontakt med jorden, till exempel genom ett metallrör.

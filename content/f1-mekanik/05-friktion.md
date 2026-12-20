@@ -1,7 +1,7 @@
 ---
 title: Friktion
 ---
-<div class="bok-rad"><div class="bok"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7FMlpjOrSgJ2PqrLF4NXlx6UIKNh9cIxe6DiAWn0zw&amp;s=10" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 46–47 och 52–53</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/s/qFiBF8tlc348xfK6D6g74" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/krafter-och-rorelser/vad-ar-friktion" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad är friktion?</b><br>Begreppa</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7FMlpjOrSgJ2PqrLF4NXlx6UIKNh9cIxe6DiAWn0zw&amp;s=10" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 46–47 och 52–53</span></div><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/krafter-och-rorelser/vad-ar-friktion" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad är friktion?</b><br>Begreppa</span></a></div>
 
 Så fort två ytor glider mot varandra uppstår **friktion** – en kraft som motverkar rörelsen. När du bromsar på cykeln styr du hur stor friktionen blir mellan bromsen och hjulet. Utan friktion skulle du inte kunna bromsa – och inte heller gå, eftersom skorna skulle glida.
 

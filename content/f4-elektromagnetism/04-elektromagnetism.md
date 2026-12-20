@@ -1,7 +1,7 @@
 ---
 title: Elektromagnetism, motor och generator
 ---
-<div class="bok-rad"><a class="bok bok-form" href="https://inlasta.ilteducation.se/s/qFiBF8tlc348xfK6D6g74" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form" href="https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_sv.html" target="_blank" rel="noopener"><span style="font-size:1.6rem">🧲</span><span><b>Simulering: Faradays lag</b><br>PhET</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_sv.html" target="_blank" rel="noopener"><span style="font-size:1.6rem">🧲</span><span><b>Simulering: Faradays lag</b><br>PhET</span></a></div>
 
 ## Ström i en ledare gör ledaren till en magnet
 
