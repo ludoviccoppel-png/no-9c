@@ -18,9 +18,15 @@ I vardagen säger vi ofta att något ”har mycket värme” när det är varmt.
 
 **Exempel 1 – kaffekoppen:** Kaffet har temperaturen 80 °C och rummet 20 °C. Värme går från kaffet till luften runt omkring, tills de har samma temperatur. Då slutar värmen att flytta sig.
 
+<img src="../img/fys_varme_kaffe.svg" alt="Värme går från det varma kaffet ut till det svalare rummet" style="max-width:420px;width:100%" loading="lazy">
+
 **Exempel 2 – badkaret och tändstickan:** En brinnande tändsticka har mycket högre temperatur än ett badkar med varmt vatten. Ändå innehåller badkaret mycket mer termisk energi, eftersom det finns så många fler partiklar som rör sig. Temperaturen säger hur fort partiklarna rör sig – inte hur mycket energi det finns totalt.
 
+<img src="../img/fys_varme_badkar.svg" alt="Badkaret har lägre temperatur men mer energi än tändstickan" style="max-width:420px;width:100%" loading="lazy">
+
 **Exempel 3 – kall hand:** När du håller i en snöboll är det inte ”kyla” som går in i handen. Det är värme som går **ut** från handen till snöbollen – därför fryser du.
+
+<img src="../img/fys_varme_snoboll.svg" alt="Värme går från handen till snöbollen" style="max-width:420px;width:100%" loading="lazy">
 
 ## Partiklarna är i ständig rörelse
 
