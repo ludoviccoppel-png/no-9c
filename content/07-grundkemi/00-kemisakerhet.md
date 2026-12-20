@@ -1,6 +1,8 @@
 ---
 title: Kemisäkerhet
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/arbetshafte-kemisakerhet.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Arbetshäfte kemisäkerhet</b><br>PDF – skriv ut eller ladda ner</span></a></div>
+
 **Lektionens mål:** Efter lektionen kan du följa säkerhetsreglerna i labbet, känna igen faropiktogrammen och veta vad du ska göra om en olycka händer.
 
 ## Starta lektionen – fundera
