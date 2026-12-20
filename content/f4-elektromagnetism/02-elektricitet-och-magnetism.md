@@ -1,7 +1,7 @@
 ---
 title: Laddning, ström och magneter
 ---
-<div class="bok-rad"><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik – Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://app.binogi.se/l/stroemstyrka-och-spaenning" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Strömstyrka och spänning</b><br>Binogi</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik – Inläsningstjänst</span></a></div>
 
 ## Laddning och den elektriska kraften
 
