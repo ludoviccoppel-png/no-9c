@@ -79,4 +79,3 @@ document.getElementById('tg-slow').onclick=function(){run(0.35)};
 })();
 </script>
 
-📺 Genomgångar: [Newtons första lag (del 1)](https://www.canva.com/design/DAHcN70QNfE/RfvMmqLFnzVRaXNcX6c7Bg) · [Newtons första lag (del 2)](https://www.canva.com/design/DAHcODrtyok/tji6nKpKMzwxv1xmsOu0Lg)

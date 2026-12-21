@@ -111,8 +111,6 @@ Exempel: en kraft på 100 N drar en kälke med massan 20 kg. Accelerationen blir
 
 Newtons lagar har prövats otaliga gånger och har aldrig kunnat motbevisas för vardagliga rörelser.
 
-📺 [Newtons andra lag](https://www.canva.com/design/DAHcOtgRSxU/zHPMHLC6DpvPt8ygsQCZPw/edit)
-
 ## Newtons tredje lag – kraft och motkraft
 
 **Krafter uppträder alltid i par.** Om föremål A påverkar föremål B med en kraft, påverkar B föremål A med en lika stor kraft åt motsatt håll.
@@ -163,4 +161,3 @@ r.querySelector('.ice').onchange=function(){ice=this.checked;draw(0);};
 draw(0);})();
 </script>
 
-📺 [Newtons tredje lag](https://www.canva.com/design/DAHcOk_xGpo/1XJA1VrLsb-pcniZA2kA9w)
