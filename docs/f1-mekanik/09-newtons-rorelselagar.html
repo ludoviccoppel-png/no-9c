@@ -304,7 +304,7 @@ txt:function(el,x,y,s,anchor){el.setAttribute('x',x);el.setAttribute('y',y);el.t
 </div>
 <script>
 (function(){var r=document.getElementById('nl1');if(!r)return;var s=r.querySelector('svg'),q=function(c){return s.querySelector('.'+c)};
-var cart=q('cart'),ticks=q('ticks'),x=80,v=0,mode='vila',F=40,raf=null,last=null,off=0;
+var cart=q('cart'),ticks=q('ticks'),x=80,v=0,mode='vila',F=40,raf=null,last=null,off=0,auto=false;
 for(var i=0;i<14;i++){var l=document.createElementNS('http://www.w3.org/2000/svg','line');l.setAttribute('y1',214);l.setAttribute('y2',246);l.setAttribute('stroke','#aab6c2');l.setAttribute('stroke-width',3);ticks.appendChild(l);}
 function draw(){cart.setAttribute('transform','translate('+x+',210)');var cx=x+55,D=mode=='lika'?F:mode=='mer'?F*2:0,Fr=(mode=='lika'||v>0.5||mode=='mer')?F:0;
 NLA.arrow(q('aG'),cx+18,140,cx+18,196,1);NLA.txt(q('tG'),x+116,124,'tyngdkraft ↓','start');
@@ -312,12 +312,12 @@ NLA.arrow(q('aN'),cx-18,180,cx-18,82,1);NLA.txt(q('tN'),cx-18,74,'normalkraft �
 NLA.arrow(q('aD'),x+112,165,x+112+D*1.6,165,D>0);NLA.txt(q('tD'),x+116+D*0.8,155,D?'dragkraft':'',null);
 NLA.arrow(q('aF'),x-2,195,x-2-Fr*1.6,195,Fr>0);NLA.txt(q('tF'),x-4-Fr*0.8,186,Fr?'friktion':'',null);
 var k=ticks.children;for(var i=0;i<k.length;i++){var tx=((i*50-off)%700+700)%700-20;k[i].setAttribute('x1',tx);k[i].setAttribute('x2',tx-12);}
-var h={vila:'Vagnen står still – alla krafter tar ut varandra',lika:(v>0.5?'Dragkraft = friktion → resultanten är noll → konstant fart':'Dragkraft = friktion → resultanten är noll → vagnen står kvar'),mer:'Dragkraften är större än friktionen → farten ökar',slapp:'Ingen dragkraft – friktionen bromsar vagnen'}[mode];
+var h={vila:'Vagnen står still – alla krafter tar ut varandra',lika:(v>0.5?(auto?'Toppfart nådd: nu drar du lika hårt som friktionen → konstant fart':'Dragkraft = friktion → resultanten är noll → konstant fart'):'Dragkraft = friktion → resultanten är noll → vagnen står kvar'),mer:'Dragkraften är större än friktionen → farten ökar',slapp:'Ingen dragkraft – friktionen bromsar vagnen'}[mode];
 q('head').textContent=h;q('speed').textContent='Fart: '+(v/40).toFixed(1)+' m/s';}
 function loop(t){var dt=last?Math.min(.05,(t-last)/1000):0;last=t;var a=0;
  if(mode=='lika'){a=0;}else if(mode=='mer'){a=70;}else if(mode=='slapp'){a=v>0?-60:0;}
- v=Math.max(0,Math.min(260,v+a*dt));var scr=v*dt;if(x<300&&v>0){x=Math.min(300,x+scr);}else off+=scr;draw();raf=requestAnimationFrame(loop);}
-r.querySelectorAll('button').forEach(function(b){b.onclick=function(){var m=b.dataset.m;if(m=='reset'){x=80;v=0;off=0;mode='vila';}else mode=m;if(!raf){last=null;raf=requestAnimationFrame(loop);}};});
+ v=Math.max(0,v+a*dt);if(mode=='mer'&&v>=260){v=260;mode='lika';auto=true;}var scr=v*dt;if(x<300&&v>0){x=Math.min(300,x+scr);}else off+=scr;draw();raf=requestAnimationFrame(loop);}
+r.querySelectorAll('button').forEach(function(b){b.onclick=function(){var m=b.dataset.m;auto=false;if(m=='reset'){x=80;v=0;off=0;mode='vila';}else mode=m;if(!raf){last=null;raf=requestAnimationFrame(loop);}};});
 draw();})();
 </script>
 
