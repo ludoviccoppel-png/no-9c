@@ -50,9 +50,10 @@ Utan luft (i vakuum) faller **alla föremål lika snabbt**, oavsett massa och fo
 <rect class="bg" width="600" height="420" fill="#eef5fb"/>
 <rect y="388" width="600" height="32" fill="#c9d3dc"/>
 <line x1="300" y1="70" x2="300" y2="388" stroke="#d6dde6" stroke-width="2"/>
-<text x="150" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2a44">Järnklot</text>
+<text x="150" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2a44">Järnklot</text><circle cx="220" cy="190" r="6" fill="#4e5862"/><text x="220" y="112" text-anchor="middle" font-size="11" fill="#555">krafter</text><circle cx="520" cy="190" r="6" fill="#bbb"/><text x="520" y="112" text-anchor="middle" font-size="11" fill="#555">krafter</text>
 <text x="450" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2a44">Pappersklot</text>
 <line class="g1" stroke="#8e44ad" stroke-width="5" marker-end="url(#ffm)"/><line class="d1" stroke="#16a085" stroke-width="5" marker-end="url(#ffm)"/>
+<g class="brk"><rect x="-8" y="-5" width="16" height="10" fill="#eef5fb"/><path d="M-8,-1 l16,-6 M-8,7 l16,-6" stroke="#8e44ad" stroke-width="2"/><text x="-12" y="4" text-anchor="end" font-size="11" fill="#8e44ad">ej skalenlig:</text><text x="-12" y="17" text-anchor="end" font-size="11" fill="#8e44ad">≈150 ggr längre</text></g>
 <line class="g2" stroke="#8e44ad" stroke-width="5" marker-end="url(#ffm)"/><line class="d2" stroke="#16a085" stroke-width="5" marker-end="url(#ffm)"/>
 <circle class="b1" cx="150" cy="110" r="16" fill="url(#ffi)"/>
 <g class="b2"><circle cx="0" cy="0" r="16" fill="#fbfbf7" stroke="#aaa" stroke-width="1.5"/><path d="M-10,-6 l8,4 l6,-8 M-4,8 l6,-6 l8,5 M-12,3 l6,1" stroke="#bbb" stroke-width="1.2" fill="none"/></g>
@@ -69,16 +70,16 @@ Utan luft (i vakuum) faller **alla föremål lika snabbt**, oavsett massa och fo
 <script>
 (function(){var r=document.getElementById('ff1');if(!r)return;var s=r.querySelector('svg'),q=function(c){return s.querySelector('.'+c)};
 var air=true,raf=null,last=null,Y0=110,YG=372,G=420,
- B=[{x:150,y:Y0,v:0,m:400,gl:95,done:false},{x:450,y:Y0,v:0,m:1,gl:30,done:false}],K=1/(70*70);
+ B=[{x:110,y:Y0,v:0,m:150,gl:120,px:220,done:false},{x:410,y:Y0,v:0,m:1,gl:26,px:520,done:false}],K=1/(273*273),U=26,PY=190;
 function ar(el,x1,y1,x2,y2,sh){el.setAttribute('x1',x1);el.setAttribute('y1',y1);el.setAttribute('x2',x2);el.setAttribute('y2',y2);el.style.display=sh?'':'none';}
-function draw(running){q('b1').setAttribute('cy',B[0].y);q('b2').setAttribute('transform','translate(450,'+B[1].y+')');
- B.forEach(function(b,i){var n=i+1,drag=air?b.gl*Math.min(1,b.v*b.v*K/b.m):0;
-  ar(q('g'+n),b.x+26,b.y,b.x+26,b.y+b.gl,!b.done);
-  ar(q('d'+n),b.x-26,b.y,b.x-26,b.y-drag,air&&drag>2&&!b.done);
+function draw(running){q('b1').setAttribute('cx',110);q('b1').setAttribute('cy',B[0].y);q('b2').setAttribute('transform','translate(410,'+B[1].y+')');
+ B.forEach(function(b,i){var n=i+1,drag=air?U*b.v*b.v*K:0;
+  ar(q('g'+n),b.px,PY+7,b.px,PY+7+b.gl,1);if(n==1){q('brk').setAttribute('transform','translate('+b.px+','+(PY+70)+')');}
+  ar(q('d'+n),b.px,PY-7,b.px,PY-7-drag,air&&drag>2&&!b.done);
   q('v'+n).textContent='fart: '+(b.v/40).toFixed(1)+' m/s'+(b.done?' – landat':'');});
  q('bg').setAttribute('fill',air?'#eef5fb':'#f4f1fa');
  q('head').textContent=air?'Med luft: luftmotståndet bromsar':'Utan luft (vakuum): inget luftmotstånd';
- q('sub').textContent=air?'Järnklotet: luftmotståndet är litet jämfört med tyngdkraften.':'Bara tyngdkraften verkar på kloten.';q('sub2').textContent=air?'Pappersklotet: luftmotståndet blir lika stort som tyngdkraften → konstant fart.':'Båda faller lika fort och landar samtidigt.';}
+ q('sub').textContent=air?'Samma fart → lika stort luftmotstånd (gröna pilar).':'Bara tyngdkraften verkar på kloten.';q('sub2').textContent=air?'Men järnklotets tyngdkraft är mycket större, så luftmotståndet märks knappt.':'Båda faller lika fort och landar samtidigt.';}
 function reset(){B.forEach(function(b){b.y=Y0;b.v=0;b.done=false;});}
 function loop(t){var dt=last?Math.min(.04,(t-last)/1000):0;last=t;var all=true;
  B.forEach(function(b){if(b.done)return;all=false;var a=G-(air?G*b.v*b.v*K/b.m:0);b.v=Math.max(0,b.v+a*dt);b.y+=b.v*dt;if(b.y>=YG){b.y=YG;b.done=true;}});
