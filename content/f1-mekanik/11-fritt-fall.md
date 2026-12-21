@@ -91,6 +91,8 @@ r.querySelectorAll('button').forEach(function(b){b.onclick=function(){var m=b.da
 r.querySelector('[data-m=air]').style.background='#e3f1f8';draw();})();
 </script>
 
+<div class="video-wide"><iframe src="https://www.youtube-nocookie.com/embed/Oo8TaPVsn9Y" title="Film: fritt fall med och utan luft" allowfullscreen loading="lazy"></iframe></div>
+
 Enligt berättelsen släppte **Galileo Galilei** två klot av olika material och vikt från det lutande tornet i Pisa. Kloten var täta och tunga, så luften påverkade dem lite – och de landade i stort sett samtidigt.
 
 ## Avfyrad och tappad kula
