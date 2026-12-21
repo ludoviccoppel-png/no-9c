@@ -359,13 +359,14 @@
 </svg>
 <div style="display:flex;gap:8px;padding:8px 10px;border-top:1px solid #d6dde6;background:#fff;align-items:center;flex-wrap:wrap">
 <button type="button" data-m="go" style="font:inherit;padding:6px 14px;border-radius:8px;border:0;background:#2a8ab0;color:#fff;cursor:pointer">▶ Släpp</button>
+<button type="button" data-m="slow" style="font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #2a8ab0;background:#fff;color:#2a8ab0;cursor:pointer">🐢 Slow motion</button>
 <button type="button" data-m="air" style="font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #2a8ab0;background:#fff;color:#2a8ab0;cursor:pointer">💨 Med luft</button>
 <button type="button" data-m="vac" style="font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #2a8ab0;background:#fff;color:#2a8ab0;cursor:pointer">🫙 Utan luft (vakuum)</button>
 <span style="font-size:.88rem;color:#555"><b style="color:#8e44ad">lila</b> = tyngdkraft, <b style="color:#16a085">grön</b> = luftmotstånd. Testa båda lägena!</span>
 </div></div>
 <script>
 (function(){var r=document.getElementById('ff1');if(!r)return;var s=r.querySelector('svg'),q=function(c){return s.querySelector('.'+c)};
-var air=true,raf=null,last=null,Y0=110,YG=372,G=420,
+var slow=1,air=true,raf=null,last=null,Y0=110,YG=372,G=420,
  B=[{x:110,y:Y0,v:0,m:150,gl:120,px:220,done:false},{x:410,y:Y0,v:0,m:1,gl:26,px:520,done:false}],K=1/(273*273),U=26,PY=190;
 function ar(el,x1,y1,x2,y2,sh){el.setAttribute('x1',x1);el.setAttribute('y1',y1);el.setAttribute('x2',x2);el.setAttribute('y2',y2);el.style.display=sh?'':'none';}
 function draw(running){q('b1').setAttribute('cx',110);q('b1').setAttribute('cy',B[0].y);q('b2').setAttribute('transform','translate(410,'+B[1].y+')');
@@ -378,12 +379,12 @@ function draw(running){q('b1').setAttribute('cx',110);q('b1').setAttribute('cy',
  q('sub').textContent=air?'Samma fart → lika stort luftmotstånd (gröna pilar).':'Bara tyngdkraften verkar på kloten.';q('sub2').textContent=air?'Men järnklotets tyngdkraft är mycket större, så luftmotståndet märks knappt.':'Båda faller lika fort och landar samtidigt.';}
 function reset(){B.forEach(function(b){b.y=Y0;b.v=0;b.done=false;});}
 function loop(t){var dt=last?Math.min(.04,(t-last)/1000):0;last=t;var all=true;
- B.forEach(function(b){if(b.done)return;all=false;var a=G-(air?G*b.v*b.v*K/b.m:0);b.v=Math.max(0,b.v+a*dt);b.y+=b.v*dt;if(b.y>=YG){b.y=YG;b.done=true;}});
+ dt*=slow;B.forEach(function(b){if(b.done)return;all=false;var a=G-(air?G*b.v*b.v*K/b.m:0);b.v=Math.max(0,b.v+a*dt);b.y+=b.v*dt;if(b.y>=YG){b.y=YG;b.done=true;}});
  draw(true);if(!all)raf=requestAnimationFrame(loop);else raf=null;}
 r.querySelectorAll('button').forEach(function(b){b.onclick=function(){var m=b.dataset.m;
  if(m=='air'){air=true;}else if(m=='vac'){air=false;}
  if(raf)cancelAnimationFrame(raf);raf=null;reset();draw();
- if(m=='go'){last=null;raf=requestAnimationFrame(loop);}
+ if(m=='go'||m=='slow'){slow=m=='slow'?0.25:1;last=null;raf=requestAnimationFrame(loop);}
  r.querySelector('[data-m=air]').style.background=air?'#e3f1f8':'#fff';r.querySelector('[data-m=vac]').style.background=air?'#fff':'#e3f1f8';};});
 r.querySelector('[data-m=air]').style.background='#e3f1f8';draw();})();
 </script>
