@@ -339,6 +339,54 @@
 <h2 id="tung-eller-lätt-vem-landar-först">Tung eller lätt – vem landar först?</h2>
 <p>Utan luft (i vakuum) faller <strong>alla föremål lika snabbt</strong>, oavsett massa och form. I luft stämmer det bara ungefär.</p>
 <p><strong>Varför faller ett pappersklot långsammare än ett järnklot med samma form?</strong> De får ungefär samma luftmotstånd, men för det lätta pappersklotet är luftmotståndet stort jämfört med tyngdkraften. Järnklotet har så stor tyngdkraft att luftmotståndet knappt märks.</p>
+<div class="ff-anim" id="ff1" style="max-width:600px;margin:1rem 0;border:1px solid #d6dde6;border-radius:12px;overflow:hidden;background:#f7fbff">
+<svg viewBox="0 0 600 420" style="display:block;width:100%" role="img" aria-label="Animering: järnklot och pappersklot faller med och utan luft, med tyngdkraft och luftmotstånd som pilar">
+<defs><marker id="ffm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="context-stroke"/></marker>
+<radialGradient id="ffi" cx=".35" cy=".35"><stop offset="0" stop-color="#c8ced6"/><stop offset="1" stop-color="#4e5862"/></radialGradient></defs>
+<rect class="bg" width="600" height="420" fill="#eef5fb"/>
+<rect y="388" width="600" height="32" fill="#c9d3dc"/>
+<line x1="300" y1="70" x2="300" y2="388" stroke="#d6dde6" stroke-width="2"/>
+<text x="150" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2a44">Järnklot</text>
+<text x="450" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2a44">Pappersklot</text>
+<line class="g1" stroke="#8e44ad" stroke-width="5" marker-end="url(#ffm)"/><line class="d1" stroke="#16a085" stroke-width="5" marker-end="url(#ffm)"/>
+<line class="g2" stroke="#8e44ad" stroke-width="5" marker-end="url(#ffm)"/><line class="d2" stroke="#16a085" stroke-width="5" marker-end="url(#ffm)"/>
+<circle class="b1" cx="150" cy="110" r="16" fill="url(#ffi)"/>
+<g class="b2"><circle cx="0" cy="0" r="16" fill="#fbfbf7" stroke="#aaa" stroke-width="1.5"/><path d="M-10,-6 l8,4 l6,-8 M-4,8 l6,-6 l8,5 M-12,3 l6,1" stroke="#bbb" stroke-width="1.2" fill="none"/></g>
+<text class="v1" x="150" y="410" text-anchor="middle" font-size="12" fill="#1d2a44"></text><text class="v2" x="450" y="410" text-anchor="middle" font-size="12" fill="#1d2a44"></text>
+<text class="head" x="300" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2a44"></text>
+<text class="sub" x="300" y="46" text-anchor="middle" font-size="12.5" fill="#555"></text><text class="sub2" x="300" y="62" text-anchor="middle" font-size="12.5" fill="#555"></text>
+</svg>
+<div style="display:flex;gap:8px;padding:8px 10px;border-top:1px solid #d6dde6;background:#fff;align-items:center;flex-wrap:wrap">
+<button type="button" data-m="go" style="font:inherit;padding:6px 14px;border-radius:8px;border:0;background:#2a8ab0;color:#fff;cursor:pointer">▶ Släpp</button>
+<button type="button" data-m="air" style="font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #2a8ab0;background:#fff;color:#2a8ab0;cursor:pointer">💨 Med luft</button>
+<button type="button" data-m="vac" style="font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #2a8ab0;background:#fff;color:#2a8ab0;cursor:pointer">🫙 Utan luft (vakuum)</button>
+<span style="font-size:.88rem;color:#555"><b style="color:#8e44ad">lila</b> = tyngdkraft, <b style="color:#16a085">grön</b> = luftmotstånd. Testa båda lägena!</span>
+</div></div>
+<script>
+(function(){var r=document.getElementById('ff1');if(!r)return;var s=r.querySelector('svg'),q=function(c){return s.querySelector('.'+c)};
+var air=true,raf=null,last=null,Y0=110,YG=372,G=420,
+ B=[{x:150,y:Y0,v:0,m:400,gl:95,done:false},{x:450,y:Y0,v:0,m:1,gl:30,done:false}],K=1/(70*70);
+function ar(el,x1,y1,x2,y2,sh){el.setAttribute('x1',x1);el.setAttribute('y1',y1);el.setAttribute('x2',x2);el.setAttribute('y2',y2);el.style.display=sh?'':'none';}
+function draw(running){q('b1').setAttribute('cy',B[0].y);q('b2').setAttribute('transform','translate(450,'+B[1].y+')');
+ B.forEach(function(b,i){var n=i+1,drag=air?b.gl*Math.min(1,b.v*b.v*K/b.m):0;
+  ar(q('g'+n),b.x+26,b.y,b.x+26,b.y+b.gl,!b.done);
+  ar(q('d'+n),b.x-26,b.y,b.x-26,b.y-drag,air&&drag>2&&!b.done);
+  q('v'+n).textContent='fart: '+(b.v/40).toFixed(1)+' m/s'+(b.done?' – landat':'');});
+ q('bg').setAttribute('fill',air?'#eef5fb':'#f4f1fa');
+ q('head').textContent=air?'Med luft: luftmotståndet bromsar':'Utan luft (vakuum): inget luftmotstånd';
+ q('sub').textContent=air?'Järnklotet: luftmotståndet är litet jämfört med tyngdkraften.':'Bara tyngdkraften verkar på kloten.';q('sub2').textContent=air?'Pappersklotet: luftmotståndet blir lika stort som tyngdkraften → konstant fart.':'Båda faller lika fort och landar samtidigt.';}
+function reset(){B.forEach(function(b){b.y=Y0;b.v=0;b.done=false;});}
+function loop(t){var dt=last?Math.min(.04,(t-last)/1000):0;last=t;var all=true;
+ B.forEach(function(b){if(b.done)return;all=false;var a=G-(air?G*b.v*b.v*K/b.m:0);b.v=Math.max(0,b.v+a*dt);b.y+=b.v*dt;if(b.y>=YG){b.y=YG;b.done=true;}});
+ draw(true);if(!all)raf=requestAnimationFrame(loop);else raf=null;}
+r.querySelectorAll('button').forEach(function(b){b.onclick=function(){var m=b.dataset.m;
+ if(m=='air'){air=true;}else if(m=='vac'){air=false;}
+ if(raf)cancelAnimationFrame(raf);raf=null;reset();draw();
+ if(m=='go'){last=null;raf=requestAnimationFrame(loop);}
+ r.querySelector('[data-m=air]').style.background=air?'#e3f1f8':'#fff';r.querySelector('[data-m=vac]').style.background=air?'#fff':'#e3f1f8';};});
+r.querySelector('[data-m=air]').style.background='#e3f1f8';draw();})();
+</script>
+
 <p>Enligt berättelsen släppte <strong>Galileo Galilei</strong> två klot av olika material och vikt från det lutande tornet i Pisa. Kloten var täta och tunga, så luften påverkade dem lite – och de landade i stort sett samtidigt.</p>
 <h2 id="avfyrad-och-tappad-kula">Avfyrad och tappad kula</h2>
 <p>Skjut en kula rakt fram och tappa en annan samtidigt från samma höjd: de landar <strong>samtidigt</strong>. Tyngdkraften drar lika mycket i båda, och farten framåt påverkar inte hur snabbt kulan faller.</p>
