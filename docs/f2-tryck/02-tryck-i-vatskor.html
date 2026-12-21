@@ -278,6 +278,95 @@
 <p><img loading="lazy" alt="Vätsketryck och djup" src="../img/fys_vatsketryck.svg" /></p>
 <h2 id="kommunicerande-kärl">Kommunicerande kärl</h2>
 <p>Kopplar man ihop rör med varandra ställer sig vätskan på <strong>samma höjd</strong> i alla rören, oavsett form. Det utnyttjas i <strong>vattentorn</strong>: tornet står högre än husen, och höjdskillnaden ger trycket i kranarna.</p>
+<div class="kk-anim" id="kk1" style="max-width:640px;margin:1rem 0;border:1px solid #d6dde6;border-radius:12px;overflow:hidden;background:#f7fbff">
+<svg viewBox="0 0 640 370" style="display:block;width:100%" role="img" aria-label="Animering: kommunicerande kärl med olika former. När kranen öppnas ställer sig vattnet på samma höjd i alla kärl.">
+<defs>
+<clipPath id="kkA"><rect x="52" y="70" width="96" height="262"/><rect x="146" y="306" width="34" height="26"/></clipPath>
+<clipPath id="kkB"><rect x="180" y="306" width="420" height="26"/><rect x="212" y="70" width="18" height="240"/><polygon points="292,310 315,310 385,90 362,90"/><path d="M442,310 L442,240 C400,230 395,160 442,150 L442,90 L462,90 L462,150 C510,160 505,230 462,240 L462,310 Z"/><polygon points="542,310 562,310 596,90 508,90"/></clipPath>
+</defs>
+<rect width="640" height="370" fill="#eef5fb"/>
+<rect class="wA" x="0" y="0" width="640" height="340" fill="#5dade2" clip-path="url(#kkA)"/>
+<rect class="wB" x="0" y="0" width="640" height="340" fill="#5dade2" clip-path="url(#kkB)"/>
+<rect class="pour" x="92" y="30" width="10" height="0" fill="#5dade2" opacity=".85"/>
+<g fill="none" stroke="#34495e" stroke-width="3" stroke-linejoin="round">
+<path d="M50,70 L50,334 L602,334 L602,304 L598,304"/><path d="M150,70 L150,304 L210,304 L210,70"/><path d="M232,70 L232,304 L290,304 L360,88"/><path d="M387,88 L317,304 L440,304 L440,242 C396,232 392,158 440,148 L440,88"/><path d="M464,88 L464,148 C512,158 508,232 464,242 L464,304 L540,304 L506,88"/><path d="M598,88 L564,304 L598,304"/>
+</g>
+<g class="valve" transform="translate(180,319)"><rect x="-6" y="-16" width="12" height="32" fill="#c0392b"/><circle cy="-24" r="8" fill="#c0392b"/></g>
+<line class="lnA" x1="40" x2="160" stroke="#1a5276" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line class="lnB" x1="160" x2="610" stroke="#1a5276" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text class="head" x="320" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2a44"></text>
+<text class="sub" x="320" y="44" text-anchor="middle" font-size="12.5" fill="#555"></text>
+<text x="180" y="356" text-anchor="middle" font-size="12" fill="#c0392b" class="vtx"></text>
+</svg>
+<div style="display:flex;gap:8px;padding:8px 10px;border-top:1px solid #d6dde6;background:#fff;align-items:center;flex-wrap:wrap">
+<button type="button" data-m="valve" style="font:inherit;padding:6px 14px;border-radius:8px;border:0;background:#2a8ab0;color:#fff;cursor:pointer">🔧 Öppna kranen</button>
+<button type="button" data-m="pour" style="font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #2a8ab0;background:#fff;color:#2a8ab0;cursor:pointer">💧 Häll i vatten</button>
+<button type="button" data-m="reset" style="font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #2a8ab0;background:#fff;color:#2a8ab0;cursor:pointer">↺ Börja om</button>
+</div></div>
+<script>
+(function(){var r=document.getElementById('kk1');if(!r)return;var s=r.querySelector('svg'),q=function(c){return s.querySelector('.'+c)};
+var AA=96,AB=150,yA,yB,open,pour,raf=null,last=null,TOP=92,K=2.2;
+function reset(){yA=120;yB=280;open=false;pour=false;}
+function draw(){q('wA').setAttribute('y',yA);q('wB').setAttribute('y',yB);
+ q('lnA').setAttribute('y1',yA);q('lnA').setAttribute('y2',yA);q('lnB').setAttribute('y1',yB);q('lnB').setAttribute('y2',yB);
+ q('pour').setAttribute('height',pour?Math.max(0,yA-30):0);
+ q('valve').setAttribute('transform','translate(180,319)'+(open?' rotate(90)':''));q('vtx').textContent=open?'kranen öppen':'kranen stängd';
+ var eq=Math.abs(yA-yB)<1.5;q('lnA').style.display=eq?'none':'';q('lnB').setAttribute('x1',eq?40:160);
+ var vb=r.querySelector('[data-m=valve]');vb.textContent=open?'🔧 Stäng kranen':'🔧 Öppna kranen';
+ r.querySelector('[data-m=pour]').textContent=pour?'⏸ Sluta hälla':'💧 Häll i vatten';
+ q('head').textContent=!open?'Kranen är stängd – olika höjd':(eq?'Samma höjd i alla kärl!':'Vattnet rinner över till de andra kärlen');
+ q('sub').textContent=!open?'Öppna kranen och se vad som händer.':(eq?'Formen spelar ingen roll – vattenytan hamnar på samma nivå (streckad linje).':'Högre vattenpelare → större tryck vid botten → vattnet trycks bort mot lägre tryck.');}
+function loop(t){var dt=last?Math.min(.04,(t-last)/1000):0;last=t;
+ if(pour){yA-=60*dt*96/AA*(open?AA/(AA+AB):1);if(open)yB=Math.max(TOP,yB-60*dt*AB/(AA+AB)*96/AB);if(yA<=TOP){yA=TOP;pour=false;}}
+ if(open){var d=(yB-yA)*K*dt,dv=d*AA*AB/(AA+AB);yA+=dv/AA;yB-=dv/AB;yA=Math.max(TOP,yA);yB=Math.max(TOP,yB);}
+ draw();raf=requestAnimationFrame(loop);}
+r.querySelectorAll('button').forEach(function(b){b.onclick=function(){var m=b.dataset.m;
+ if(m=='valve')open=!open;else if(m=='pour')pour=!pour&&yA>TOP+2;else reset();draw();};});
+reset();draw();raf=requestAnimationFrame(loop);})();
+</script>
+
+<p><strong>Vattentornet</strong> fungerar på samma sätt. Tornet och husens kranar är kommunicerande kärl. Vattnet trycks upp till samma höjd som vattenytan i tornet. Ju längre ner kranen sitter, desto högre tryck och desto kraftigare stråle.</p>
+<div class="kk-anim" id="kk2" style="max-width:640px;margin:1rem 0;border:1px solid #d6dde6;border-radius:12px;overflow:hidden;background:#f7fbff">
+<svg viewBox="0 0 640 380" style="display:block;width:100%" role="img" aria-label="Animering: vattentorn kopplat till tre hus på olika höjd. Kranar under vattenytan i tornet ger vatten, kranen över vattenytan ger inget vatten.">
+<defs><clipPath id="kkT"><rect x="44" y="62" width="112" height="96"/></clipPath></defs>
+<rect width="640" height="380" fill="#eaf4fb"/>
+<path d="M0,330 L300,330 C380,330 420,250 470,210 C510,180 560,110 640,100 L640,380 L0,380 Z" fill="#a9c98f"/>
+<path class="pipe" d="M100,330 L100,350 L300,350 C380,350 420,270 470,230 C510,200 560,130 640,120" fill="none" stroke="#5dade2" stroke-width="6" opacity=".7"/>
+<rect x="88" y="158" width="24" height="172" fill="#b8b0a6" stroke="#7d746a"/>
+<rect class="tw" x="40" y="0" width="120" height="200" fill="#5dade2" clip-path="url(#kkT)"/>
+<rect x="40" y="60" width="120" height="100" rx="8" fill="none" stroke="#5d6d7e" stroke-width="4"/>
+<line class="lvl" x1="40" x2="640" stroke="#1a5276" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="lvt" x="170" text-anchor="start" font-size="12" fill="#1a5276">vattenytans höjd i tornet</text>
+<g class="houses"></g><g class="jets" fill="none" stroke="#2e86c1" stroke-width="4" stroke-linecap="round"></g>
+<text class="head" x="330" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2a44"></text>
+<text class="sub" x="330" y="44" text-anchor="middle" font-size="12.5" fill="#555"></text>
+</svg>
+<div style="display:flex;gap:10px;padding:8px 10px;border-top:1px solid #d6dde6;background:#fff;align-items:center;flex-wrap:wrap">
+<button type="button" data-m="tap" style="font:inherit;padding:6px 14px;border-radius:8px;border:0;background:#2a8ab0;color:#fff;cursor:pointer">🚰 Öppna kranarna</button>
+<label style="font-size:.9rem;color:#333">Vatten i tornet: <input class="lv" type="range" min="0" max="100" value="80" style="vertical-align:middle"></label>
+</div></div>
+<script>
+(function(){var r=document.getElementById('kk2');if(!r)return;var s=r.querySelector('svg'),q=function(c){return s.querySelector('.'+c)},NS='http://www.w3.org/2000/svg';
+var H=[{x:260,y:330,n:'Hus 1'},{x:430,y:240,n:'Hus 2'},{x:590,y:104,n:'Hus 3'}],open=false,off=0;
+function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e;}
+H.forEach(function(h){var g=q('houses');g.appendChild(el('rect',{x:h.x-28,y:h.y-40,width:44,height:40,fill:'#f5e6c8',stroke:'#8d6e4a'}));
+ g.appendChild(el('path',{d:'M'+(h.x-34)+','+(h.y-40)+' L'+(h.x-6)+','+(h.y-62)+' L'+(h.x+22)+','+(h.y-40)+'Z',fill:'#c0392b'}));
+ g.appendChild(el('rect',{x:h.x+16,y:h.y-24,width:12,height:5,fill:'#7f8c8d'}));h.tx=el('text',{x:h.x-6,y:h.y+16,'text-anchor':'middle','font-size':11.5,fill:'#1d2a44'});g.appendChild(h.tx);});
+function lvY(){return 156-0.9*(+r.querySelector('.lv').value);}
+function draw(){var L=lvY();q('tw').setAttribute('y',L);q('lvl').setAttribute('y1',L);q('lvl').setAttribute('y2',L);q('lvt').setAttribute('y',L-5);
+ var J=q('jets');J.innerHTML='';var any=0,none=0;
+ H.forEach(function(h){var ty=h.y-21,dh=ty-L,txt;
+  if(dh<=0){txt=h.n+': inget vatten';none++;}else{var v=Math.sqrt(dh)*1.0;txt=h.n+': '+(dh>120?'högt tryck':dh>50?'lagom tryck':'lågt tryck');any++;
+   if(open){var d='M'+(h.x+28)+','+ty;for(var i=1;i<=12;i++){var tt=i*0.05;d+=' L'+(h.x+28+v*tt*20).toFixed(1)+','+(ty+0.5*160*tt*tt*20).toFixed(1);}
+    var pth=el('path',{d:d,'stroke-dasharray':'8 6','stroke-dashoffset':off});J.appendChild(pth);}}
+  h.tx.textContent=txt;});
+ r.querySelector('[data-m=tap]').textContent=open?'🚰 Stäng kranarna':'🚰 Öppna kranarna';
+ q('head').textContent=open?(none?'Kranen ovanför vattenytan i tornet ger inget vatten':'Alla kranar ligger under vattenytan – alla får vatten'):'Vattentorn och tre hus på olika höjd';
+ q('sub').textContent=open?'Ju lägre kranen ligger under vattenytan, desto högre tryck och kraftigare stråle.':'Öppna kranarna. Ändra sedan vattennivån i tornet med reglaget.';}
+function loop(){off-=1.5;if(open)draw();requestAnimationFrame(loop);}
+r.querySelector('[data-m=tap]').onclick=function(){open=!open;draw();};r.querySelector('.lv').oninput=draw;draw();requestAnimationFrame(loop);})();
+</script>
+
 <h2 id="arkimedes-princip">Arkimedes princip</h2>
 <p>Varför är det lättare att lyfta en sten under vatten än på land? Trycket ökar med djupet och verkar åt alla håll. Därför trycker vattnet mer underifrån än ovanifrån på föremålet – det blir en <strong>lyftkraft</strong>.</p>
 <p><strong>Ett föremål i en vätska påverkas av en lyftkraft som är lika stor som tyngden av den vätska som föremålet tränger undan.</strong></p>
@@ -286,6 +375,93 @@
 <li>Är lyftkraften <strong>större</strong> än föremålets tyngd <strong>flyter</strong> det.</li>
 <li>Är lyftkraften <strong>mindre</strong> <strong>sjunker</strong> det.</li>
 </ul>
+<div style="border:1px solid #c9b8e0;border-left:5px solid #8e44ad;background:#faf7fd;border-radius:10px;padding:.8rem 1.1rem;margin:1.2rem 0">
+<h3 id="fördjupning-varför-blir-lyftkraften-lika-stor-som-tyngden-av-det-undanträngda-vattnet">🔍 Fördjupning: Varför blir lyftkraften lika stor som tyngden av det undanträngda vattnet?</h3>
+<p>Vi använder att <strong>trycket ökar med 10 kPa per meter</strong> (se fördjupningen längre ner) och att <strong>kraft = tryck · area</strong> (F = p · A).</p>
+<p>Tänk dig en kub med sidan <strong>1 dm</strong> (volym 1 liter) under vatten. Varje sida har arean 1 dm² = <strong>0,01 m²</strong>. Kubens ovansida är 2 dm under ytan och undersidan 3 dm under ytan.</p>
+<p><svg viewBox="0 0 420 250" style="display:block;max-width:420px;width:100%;margin:.5rem 0" role="img" aria-label="Kub under vatten med tryckkrafter: 20 N nedåt på ovansidan, 30 N uppåt på undersidan, lika stora krafter från sidorna">
+<defs><marker id="arkm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="20" width="420" height="230" fill="#d6eaf8"/><line x1="0" y1="20" x2="420" y2="20" stroke="#2e86c1" stroke-width="3"/>
+<text x="8" y="14" font-size="12" fill="#1a5276">vattenytan</text>
+<rect x="170" y="140" width="60" height="60" fill="#b8b0a6" stroke="#5d6d7e" stroke-width="2"/>
+<line x1="200" y1="100" x2="200" y2="136" stroke="#c0392b" stroke-width="5" marker-end="url(#arkm)"/>
+<text x="210" y="108" font-size="13" font-weight="700" fill="#c0392b">20 N nedåt</text><text x="210" y="124" font-size="11.5" fill="#555">(2 kPa · 0,01 m²)</text>
+<line x1="200" y1="248" x2="200" y2="204" stroke="#1e8449" stroke-width="8" marker-end="url(#arkm)"/>
+<text x="212" y="226" font-size="13" font-weight="700" fill="#1e8449">30 N uppåt</text><text x="212" y="242" font-size="11.5" fill="#555">(3 kPa · 0,01 m²)</text>
+<line x1="124" y1="170" x2="166" y2="170" stroke="#7d3c98" stroke-width="4" marker-end="url(#arkm)"/><line x1="276" y1="170" x2="234" y2="170" stroke="#7d3c98" stroke-width="4" marker-end="url(#arkm)"/>
+<text x="286" y="166" font-size="11.5" fill="#7d3c98">sidokrafterna</text><text x="286" y="180" font-size="11.5" fill="#7d3c98">tar ut varandra</text>
+<line x1="80" y1="20" x2="80" y2="140" stroke="#555" stroke-dasharray="3 3"/><line x1="76" y1="140" x2="170" y2="140" stroke="#555" stroke-dasharray="2 4"/><text x="86" y="84" font-size="11.5" fill="#555">2 dm</text>
+<line x1="50" y1="20" x2="50" y2="200" stroke="#555" stroke-dasharray="3 3"/><line x1="46" y1="200" x2="170" y2="200" stroke="#555" stroke-dasharray="2 4"/><text x="18" y="218" font-size="11.5" fill="#555">3 dm</text>
+</svg></p>
+<table>
+<thead>
+<tr>
+<th>Sida</th>
+<th>Djup</th>
+<th>Tryck</th>
+<th>Kraft F = p · A</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ovansidan</td>
+<td>0,2 m</td>
+<td>2 kPa = 2 000 Pa</td>
+<td>2 000 · 0,01 = <strong>20 N nedåt</strong></td>
+</tr>
+<tr>
+<td>Undersidan</td>
+<td>0,3 m</td>
+<td>3 kPa = 3 000 Pa</td>
+<td>3 000 · 0,01 = <strong>30 N uppåt</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Krafterna från sidorna är lika stora åt båda hållen och tar ut varandra. Kvar blir:</p>
+<p><strong>Lyftkraft = 30 N − 20 N = 10 N uppåt</strong></p>
+<p>1 liter vatten väger 1 kg och har tyngden <strong>10 N</strong>. Lyftkraften är alltså precis lika stor som tyngden av den vattenmängd som kuben tränger undan. Det är Arkimedes princip!</p>
+<p><strong>Spelar djupet någon roll?</strong> Nej. Flyttar vi kuben 1 m djupare ökar trycket lika mycket på både ovansidan och undersidan (+10 kPa). Båda krafterna ökar med 100 N, och skillnaden är fortfarande 10 N.</p>
+<p><strong>Flyta eller sjunka?</strong> Lyftkraften beror bara på föremålets volym. Tyngden beror på massan. Jämför tre kuber på 1 liter:</p>
+<table>
+<thead>
+<tr>
+<th>Kub (1 liter)</th>
+<th>Massa</th>
+<th>Tyngd</th>
+<th>Lyftkraft helt under vatten</th>
+<th>Resultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Järn</td>
+<td>7,9 kg</td>
+<td>79 N</td>
+<td>10 N</td>
+<td><strong>sjunker</strong> (79 N &gt; 10 N)</td>
+</tr>
+<tr>
+<td>Vatten i en tunn påse</td>
+<td>1 kg</td>
+<td>10 N</td>
+<td>10 N</td>
+<td><strong>svävar</strong> (lika stora)</td>
+</tr>
+<tr>
+<td>Trä</td>
+<td>0,6 kg</td>
+<td>6 N</td>
+<td>10 N</td>
+<td><strong>flyter</strong> (6 N &lt; 10 N)</td>
+</tr>
+</tbody>
+</table>
+<p>Träkuben stiger upp tills bara en del är under vattnet. Den lägger sig så att den tränger undan <strong>0,6 liter</strong> vatten, som väger 6 N, lika mycket som kuben. Därför ligger <strong>60 %</strong> av träkuben under ytan. Ett föremål flyter alltså om det har <strong>lägre densitet än vatten</strong> (under 1 kg/liter).</p>
+<details>
+<summary>Testa dig själv: Ett fartyg av stål väger 5 000 ton. Stål har mycket större densitet än vatten. Hur kan fartyget flyta?</summary>
+<p>Fartyget är ihåligt och fyllt med luft, så det har en mycket stor volym. Det sjunker ner tills det har trängt undan <b>5 000 ton vatten</b>. Då är lyftkraften lika stor som fartygets tyngd. Fartygets <b>medeldensitet</b> (stål + luft) är lägre än vattnets.</p>
+</details>
+</div>
 <h2 id="fördjupning-varför-10-kpa-per-meter">Fördjupning: varför 10 kPa per meter?</h2>
 <p>Vatten har densiteten ungefär <strong>1 kg/liter</strong>. En liter vatten har alltså tyngden ca <strong>10 N</strong>. En liter kan vara en kub med sidan 1 dm som står på ytan 1 dm² = <strong>0,01 m²</strong>.</p>
 <p>Trycket under kuben: p = 10 N / 0,01 m² = <strong>1 000 Pa = 1 kPa</strong>.</p>
