@@ -118,9 +118,22 @@ Exempel: ett föremål med volymen 100 liter under vatten får en lyftkraft lika
 
 <div markdown="1" style="border:1px solid #c9b8e0;border-left:5px solid #8e44ad;background:#faf7fd;border-radius:10px;padding:.8rem 1.1rem;margin:1.2rem 0">
 
-### 🔍 Fördjupning: Varför blir lyftkraften lika stor som tyngden av det undanträngda vattnet?
+### 🔍 Fördjupning: Tryck i vätskor och Arkimedes princip
 
-Vi använder att **trycket ökar med 10 kPa per meter** (se fördjupningen längre ner) och att **kraft = tryck · area** (F = p · A).
+#### Varför ökar trycket med 10 kPa per meter?
+
+Vatten har densiteten ungefär **1 kg/liter**. En liter vatten har alltså tyngden ca **10 N**. En liter kan vara en kub med sidan 1 dm som står på ytan 1 dm² = **0,01 m²**.
+
+Trycket under kuben: p = 10 N / 0,01 m² = **1 000 Pa = 1 kPa**.
+
+Ställer vi två kuber bredvid varandra dubblas både tyngden och ytan – trycket är fortfarande 1 kPa. Trycket beror alltså inte på hur bred vattenpelaren är, bara på hur hög den är. Staplar vi kuberna på varandra dubblas tyngden på samma yta, och trycket dubblas.
+
+- 1 m djup = 10 kuber på varandra → **10 kPa**
+- 10 m djup → **100 kPa** (ungefär lika mycket som hela lufttrycket)
+
+#### Varför blir lyftkraften lika stor som tyngden av det undanträngda vattnet?
+
+Vi använder att **trycket ökar med 10 kPa per meter** (se ovan) och att **kraft = tryck · area** (F = p · A).
 
 Tänk dig en kub med sidan **1 dm** (volym 1 liter) under vatten. Varje sida har arean 1 dm² = **0,01 m²**. Kubens ovansida är 2 dm under ytan och undersidan 3 dm under ytan.
 
@@ -165,17 +178,6 @@ Träkuben stiger upp tills bara en del är under vattnet. Den lägger sig så at
 <details><summary>Testa dig själv: Ett fartyg av stål väger 5 000 ton. Stål har mycket större densitet än vatten. Hur kan fartyget flyta?</summary>Fartyget är ihåligt och fyllt med luft, så det har en mycket stor volym. Det sjunker ner tills det har trängt undan <b>5 000 ton vatten</b>. Då är lyftkraften lika stor som fartygets tyngd. Fartygets <b>medeldensitet</b> (stål + luft) är lägre än vattnets.</details>
 
 </div>
-
-## Fördjupning: varför 10 kPa per meter?
-
-Vatten har densiteten ungefär **1 kg/liter**. En liter vatten har alltså tyngden ca **10 N**. En liter kan vara en kub med sidan 1 dm som står på ytan 1 dm² = **0,01 m²**.
-
-Trycket under kuben: p = 10 N / 0,01 m² = **1 000 Pa = 1 kPa**.
-
-Ställer vi två kuber bredvid varandra dubblas både tyngden och ytan – trycket är fortfarande 1 kPa. Trycket beror alltså inte på hur bred vattenpelaren är, bara på hur hög den är. Staplar vi kuberna på varandra dubblas tyngden på samma yta, och trycket dubblas.
-
-- 1 m djup = 10 kuber på varandra → **10 kPa**
-- 10 m djup → **100 kPa** (ungefär lika mycket som hela lufttrycket)
 
 ## Testa dig själv
 
