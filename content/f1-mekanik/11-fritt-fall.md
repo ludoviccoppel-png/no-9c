@@ -93,6 +93,32 @@ r.querySelector('[data-m=air]').style.background='#e3f1f8';draw();})();
 
 <div class="video-wide"><iframe src="https://www.youtube-nocookie.com/embed/Oo8TaPVsn9Y" title="Film: fritt fall med och utan luft" allowfullscreen loading="lazy"></iframe></div>
 
+<div markdown="1" style="border:1px solid #c9b8e0;border-left:5px solid #8e44ad;background:#faf7fd;border-radius:10px;padding:.8rem 1.1rem;margin:1.2rem 0">
+
+### 🔍 Fördjupning: Varför faller tunga och lätta saker lika fort?
+
+Två saker samverkar:
+
+1. **Tyngdkraften är proportionell mot massan.** Dubbelt så stor massa ger dubbelt så stor tyngdkraft: **F = m · g** (g ≈ 10 N/kg).
+2. **Accelerationen är proportionell mot 1/massan.** Det säger Newtons andra lag: **F = m · a**, alltså **a = F / m**. Med samma kraft accelererar ett föremål med dubbel massa bara hälften så mycket. Det är svårare att få fart på.
+
+Det tunga klotet dras alltså hårdare nedåt, men är också lika mycket svårare att få fart på. Effekterna tar ut varandra:
+
+**a = F / m = (m · g) / m = g**
+
+Massan försvinner ur uttrycket. Därför får **alla föremål samma acceleration, g ≈ 10 m/s²**, när bara tyngdkraften verkar (i vakuum).
+
+| | Massa | Tyngdkraft F = m · g | Acceleration a = F / m |
+|---|---|---|---|
+| Järnklot | 5 kg | 5 · 10 = 50 N | 50 / 5 = **10 m/s²** |
+| Pappersklot | 0,01 kg | 0,01 · 10 = 0,1 N | 0,1 / 0,01 = **10 m/s²** |
+
+**Med luft** verkar också luftmotståndet uppåt. Kraften som drar nedåt blir då F = m · g − F<sub>luft</sub>, och accelerationen blir a = g − F<sub>luft</sub> / m. Kloten är lika stora och får därför ungefär lika stort luftmotstånd vid samma fart. Men delat med en **liten** massa blir det ett stort tal. Pappersklotets acceleration minskar därför mycket och blir till slut noll. Då faller det med konstant fart, sin **gränshastighet**. Järnklotet har stor massa, så luftmotståndet påverkar det knappt.
+
+<details><summary>Testa dig själv: En boll på 2 kg och en på 0,5 kg släpps på månen, där det inte finns någon luft. Vilken landar först?</summary>De landar <b>samtidigt</b>. Den tyngre bollen dras med större kraft, men den har också större massa. a = F / m blir lika för båda: månens tyngdacceleration, ungefär 1,6 m/s².</details>
+
+</div>
+
 Enligt berättelsen släppte **Galileo Galilei** två klot av olika material och vikt från det lutande tornet i Pisa. Kloten var täta och tunga, så luften påverkade dem lite – och de landade i stort sett samtidigt.
 
 ## Avfyrad och tappad kula
