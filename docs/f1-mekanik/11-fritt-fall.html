@@ -432,7 +432,50 @@ r.querySelector('[data-m=air]').style.background='#e3f1f8';draw();})();
 <p>Enligt berättelsen släppte <strong>Galileo Galilei</strong> två klot av olika material och vikt från det lutande tornet i Pisa. Kloten var täta och tunga, så luften påverkade dem lite – och de landade i stort sett samtidigt.</p>
 <h2 id="avfyrad-och-tappad-kula">Avfyrad och tappad kula</h2>
 <p>Skjut en kula rakt fram och tappa en annan samtidigt från samma höjd: de landar <strong>samtidigt</strong>. Tyngdkraften drar lika mycket i båda, och farten framåt påverkar inte hur snabbt kulan faller.</p>
-<p><img loading="lazy" alt="Avfyrad och tappad kula" src="../img/fys_kulor.svg" /></p>
+<div class="ak-anim" id="ak1" style="max-width:640px;margin:1rem 0;border:1px solid #d6dde6;border-radius:12px;overflow:hidden;background:#f7fbff">
+<svg viewBox="0 0 640 400" style="display:block;width:100%" role="img" aria-label="Animering: en kula skjuts rakt fram och en annan tappas samtidigt från samma höjd; båda landar samtidigt">
+<defs><marker id="akm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="context-stroke"/></marker></defs>
+<rect width="640" height="400" fill="#eef5fb"/>
+<g class="grid" stroke="#d3dfea" stroke-width="1" stroke-dasharray="3 5"></g>
+<rect y="360" width="640" height="40" fill="#b9c9a5"/>
+<rect x="20" y="96" width="70" height="264" fill="#c8b49a" stroke="#9c8466"/>
+<rect x="58" y="84" width="34" height="12" rx="3" fill="#555"/><rect x="88" y="86" width="16" height="8" fill="#333"/>
+<g class="dots"></g>
+<line class="gA" stroke="#8e44ad" stroke-width="4" marker-end="url(#akm)"/><line class="gB" stroke="#8e44ad" stroke-width="4" marker-end="url(#akm)"/>
+<line class="vB" stroke="#2a8ab0" stroke-width="4" marker-end="url(#akm)"/>
+<circle class="kA" r="9" fill="#e67e22" stroke="#8a4a10" stroke-width="2"/>
+<circle class="kB" r="9" fill="#2a8ab0" stroke="#164f66" stroke-width="2"/>
+<text class="head" x="330" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2a44"></text>
+<text class="sub" x="330" y="46" text-anchor="middle" font-size="12.5" fill="#555"></text>
+<text class="tim" x="620" y="385" text-anchor="end" font-size="12.5" fill="#1d2a44"></text>
+</svg>
+<div style="display:flex;gap:8px;padding:8px 10px;border-top:1px solid #d6dde6;background:#fff;align-items:center;flex-wrap:wrap">
+<button type="button" data-m="go" style="font:inherit;padding:6px 14px;border-radius:8px;border:0;background:#2a8ab0;color:#fff;cursor:pointer">▶ Skjut och tappa</button>
+<button type="button" data-m="slow" style="font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #2a8ab0;background:#fff;color:#2a8ab0;cursor:pointer">🐢 Slow motion</button>
+<label style="font-size:.9rem;color:#333">Utgångsfart: <select class="spd" style="font:inherit"><option value="120">låg</option><option value="220" selected>mellan</option><option value="320">hög</option></select></label>
+<span style="font-size:.88rem;color:#555;width:100%"><b style="color:#e67e22">orange</b> = tappad kula, <b style="color:#2a8ab0">blå</b> = avfyrad kula. Prickarna visar var kulorna är var 0,1:e sekund. <b style="color:#8e44ad">Lila</b> = tyngdkraft.</span>
+</div></div>
+<script>
+(function(){var r=document.getElementById('ak1');if(!r)return;var s=r.querySelector('svg'),q=function(c){return s.querySelector('.'+c)},NS='http://www.w3.org/2000/svg';
+var X0=104,Y0=90,YG=351,G=600,t=0,raf=null,last=null,slow=1,vx=220,nextDot=0,done=false;
+function ar(el,x1,y1,x2,y2,sh){el.setAttribute('x1',x1);el.setAttribute('y1',y1);el.setAttribute('x2',x2);el.setAttribute('y2',y2);el.style.display=sh?'':'none';}
+function pos(){var y=Math.min(YG,Y0+0.5*G*t*t);return {ya:y,xb:X0+vx*Math.min(t,Math.sqrt(2*(YG-Y0)/G)),yb:y};}
+function dot(x,y,c){var e=document.createElementNS(NS,'circle');e.setAttribute('cx',x);e.setAttribute('cy',y);e.setAttribute('r',4);e.setAttribute('fill',c);e.setAttribute('opacity','.45');q('dots').appendChild(e);}
+function hl(y){var e=document.createElementNS(NS,'line');e.setAttribute('x1',X0);e.setAttribute('x2',630);e.setAttribute('y1',y);e.setAttribute('y2',y);q('grid').appendChild(e);}
+function draw(){var p=pos();q('kA').setAttribute('cx',X0);q('kA').setAttribute('cy',p.ya);q('kB').setAttribute('cx',p.xb);q('kB').setAttribute('cy',p.yb);
+ var fl=t>0&&!done;ar(q('gA'),X0-22,p.ya,X0-22,p.ya+40,fl);ar(q('gB'),p.xb,p.yb+12,p.xb,p.yb+52,fl);ar(q('vB'),p.xb+12,p.yb,p.xb+52,p.yb,fl);
+ q('tim').textContent='tid: '+(t*0.75).toFixed(2).replace('.',',')+' s';
+ q('head').textContent=done?'Båda kulorna landar samtidigt!':(t>0?'Kulorna faller lika fort nedåt':'Avfyrad och tappad kula');
+ q('sub').textContent=done?'Farten framåt påverkar inte hur fort kulan faller. Prickarna ligger på samma höjd.':(t>0?'Tyngdkraften drar lika i båda. Den blå har dessutom fart framåt (blå pil).':'Den orange tappas rakt ner, den blå skjuts rakt fram – exakt samtidigt.');}
+function loop(ts){var dt=last?Math.min(.04,(ts-last)/1000):0;last=ts;t+=dt*slow;
+ var T=Math.sqrt(2*(YG-Y0)/G);while(nextDot<=Math.min(t,T)+1e-9){var y=Y0+0.5*G*nextDot*nextDot;dot(X0,y,'#e67e22');dot(X0+vx*nextDot,y,'#2a8ab0');hl(y);nextDot+=0.1/0.75;}
+ if(t>=T){t=T;done=true;draw();raf=null;return;}draw();raf=requestAnimationFrame(loop);}
+function reset(){if(raf)cancelAnimationFrame(raf);raf=null;t=0;done=false;nextDot=0;q('dots').innerHTML='';q('grid').innerHTML='';draw();}
+function start(sl){reset();slow=sl;vx=+r.querySelector('.spd').value;last=null;raf=requestAnimationFrame(loop);}
+r.querySelector('[data-m=go]').onclick=function(){start(1);};r.querySelector('[data-m=slow]').onclick=function(){start(0.25);};
+r.querySelector('.spd').onchange=reset;draw();})();
+</script>
+
 <h2 id="begrepp-att-kunna">Begrepp att kunna</h2>
 <table>
 <thead>
