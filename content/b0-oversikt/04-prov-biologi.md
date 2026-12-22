@@ -13,7 +13,7 @@ Se också [provet med svar](05-provet-med-svar.html) och [omprovet med svar](06-
 - Analysera resultatet av en systematisk undersökning och dra slutsatser.
 - Läs miljökemi (alla undersidor): [4) Miljökemi](../04-miljo/index.html). Du har tillgång till [sammanfattningen i miljökemi](../04-miljo/06-sammanfattning.html) under delprovet.
 - Träna vidare med [resonemangsfrågor](../00a-resonera/02-exempel.html) – och med AI-läxförhöret längst ned på den här sidan.
-- Träna på att planera systematiska undersökningar: kortet **Planera undersökningar åk 9** längst ned på sidan, [exempel på uppgifter](../00b-undersoka/06-exempel-pa-uppgifter.html) och [Planera åk 9 på biologi-lgc](https://biologi-lgc.vercel.app/#planera9).
+- Träna på att planera systematiska undersökningar: [Systematisk undersökning](../00b-undersoka/01-systematisk-undersokning.html), [Frågeställning](../00b-undersoka/02-fragestallning.html) och [exempel på uppgifter](../00b-undersoka/06-exempel-pa-uppgifter.html).
 
 ## Prov del 1 – teori, begrepp och förklaringsmodeller
 
