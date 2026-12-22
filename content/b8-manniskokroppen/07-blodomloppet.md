@@ -1,7 +1,7 @@
 ---
 title: 4. Blodomloppet
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 224–227</span></div><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=UZkH4jGhw_8" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Människans cirkulationssystem</b><br>YouTube</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_biologi.svg" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 224–227</span></div><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=UZkH4jGhw_8" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Människans cirkulationssystem</b><br>YouTube</span></a></div>
 
 Läs på [Ugglans NO](https://biologi.ugglansno.se/hjarta-och-blodomlopp/) · Träna [begrepp](https://biologi.ugglansno.se/hjarta-och-blodomlopp-ovningar/) · Fördjupning: [Hjärta och blodomlopp på 1177](https://www.1177.se/stockholm/liv--halsa/sa-fungerar-kroppen/hjarta-och-blodomlopp/)
 

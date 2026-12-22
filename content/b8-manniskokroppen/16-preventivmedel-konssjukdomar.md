@@ -1,7 +1,7 @@
 ---
 title: 13. Preventivmedel och könssjukdomar
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 172–178</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_biologi.svg" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 172–178</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a></div>
 
 Läs: [Hur skyddar man sig mot graviditet? (UMO)](https://www.umo.se/sex/skydd-mot-graviditet/hur-skyddar-man-sig-mot-graviditet/) · [Könssjukdomar (UMO)](https://www.umo.se/sex/konssjukdomar/) · [Könssjukdomar – sexuellt överförda infektioner (1177)](https://www.1177.se/Stockholm/sjukdomar--besvar/konsorgan/konssjukdomar/konssjukdomar---sexuellt-overforda-infektioner/)
 

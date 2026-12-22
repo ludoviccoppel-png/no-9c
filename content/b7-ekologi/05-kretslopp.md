@@ -1,7 +1,7 @@
 ---
 title: Kretslopp
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 108–110</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_biologi.svg" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 108–110</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a></div>
 **Samspelet mellan luft, vatten och mark är avgörande för allt levande på jorden. Tillsammans innehåller de byggstenar som organismer behöver för att växa och få energi.**
 
 - **Vatten:** Fungerar som **lösningsmedel** och transportör av ämnen. Det deltar även direkt i fotosyntesen.

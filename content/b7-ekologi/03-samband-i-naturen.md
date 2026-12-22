@@ -1,7 +1,7 @@
 ---
 title: Samband i naturen
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 104–105</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/ekosystem/vad-ar-ett-ekosystem" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad är ett ekosystem?</b><br>Begreppa</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_biologi.svg" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 104–105</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/tYGEFkSYPgAGvfPt9VL5v/read" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Inläsningstjänst</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/ekosystem/vad-ar-ett-ekosystem" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad är ett ekosystem?</b><br>Begreppa</span></a></div>
 
 **Begrepp:** ekologi · ekosystem · art · individ · population · samhälle · biotiska faktorer · abiotiska faktorer · biotop · habitat · nisch · konkurrens · opportunist · specialist · pionjär
 

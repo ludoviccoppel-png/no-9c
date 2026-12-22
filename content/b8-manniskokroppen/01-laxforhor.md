@@ -1,7 +1,7 @@
 ---
 title: Läxförhör människokroppen
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 205–245</span></div><a class="bok bok-form" href="https://coggle.it/diagram/arGCO2JLPYNEJzLg/t/m%C3%A4nniskokroppen/TbJPATH4rO1zGIKoDXGta_UX-0fnwzzwA1I3WC6rPtE" target="_blank" rel="noopener"><span style="font-size:1.6rem">🧠</span><span><b>Tankekarta</b><br>Coggle</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_biologi.svg" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 205–245</span></div><a class="bok bok-form" href="https://coggle.it/diagram/arGCO2JLPYNEJzLg/t/m%C3%A4nniskokroppen/TbJPATH4rO1zGIKoDXGta_UX-0fnwzzwA1I3WC6rPtE" target="_blank" rel="noopener"><span style="font-size:1.6rem">🧠</span><span><b>Tankekarta</b><br>Coggle</span></a></div>
 
 Läxförhöret testar frågorna nedan. Det finns också ett [läxförhör på E-nivå](01b-laxforhor-e-niva.html). Klicka på en fråga för att se ett svar. Läs mer på sidorna [Cellen](04-cellen.html), [Skelett, muskler och hud](05-skelett-muskler-hud.html), [Andning](06-andning.html), [Blodomloppet](07-blodomloppet.html), [Blod](08-blod-blodgrupper.html) och [Kroppens försvar](09-kroppens-forsvar.html).
 

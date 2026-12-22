@@ -1,7 +1,7 @@
 ---
 title: Läxförhör människokroppen – E-nivå
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/titano_biologi.webp" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 205–245</span></div><a class="bok bok-form" href="../pdf/laxforhor-manniskokroppen-e-niva.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxförhöret som PDF</b><br>skriv ut eller ladda ner</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_biologi.svg" alt="Omslag: Titano Biologi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Biologi, sid. 205–245</span></div><a class="bok bok-form" href="../pdf/laxforhor-manniskokroppen-e-niva.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📄</span><span><b>Läxförhöret som PDF</b><br>skriv ut eller ladda ner</span></a></div>
 
 Läxförhöret på E-nivå ger totalt **41 poäng**. Läs varje fråga noga och svara med hela ord. Gör läxförhöret först och klicka sedan på "Visa svar" för att rätta. Se också det [vanliga läxförhöret](01-laxforhor.html).
 
