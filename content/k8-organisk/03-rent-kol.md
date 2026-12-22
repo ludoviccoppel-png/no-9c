@@ -1,7 +1,7 @@
 ---
 title: Rent kol
 ---
-<div class="bok-rad"><div class="bok"><img src="https://www.gleerups.se/gleerups/product/34379/image-thumb__34379__gleerupsProductDetails/51109060-O.e6a55647.avif" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 180–183</span></div><a class="bok bok-form" href="https://docs.google.com/forms/d/1wvyFJPe-K-xAvbKOOUjGNT7wux9-jc7GIkh_GS948Tw/viewform" target="_blank" rel="noopener"><span style="font-size:1.6rem">📝</span><span><b>Svara på frågorna</b><br>Google Formulär</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/kemi/organisk-kemi/den-fantastiska-kolatomen" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Den fantastiska kolatomen</b><br>Begreppa</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_kemi.svg" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 180–183</span></div><a class="bok bok-form" href="https://docs.google.com/forms/d/1wvyFJPe-K-xAvbKOOUjGNT7wux9-jc7GIkh_GS948Tw/viewform" target="_blank" rel="noopener"><span style="font-size:1.6rem">📝</span><span><b>Svara på frågorna</b><br>Google Formulär</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/kemi/organisk-kemi/den-fantastiska-kolatomen" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Den fantastiska kolatomen</b><br>Begreppa</span></a></div>
 
 Kol är ett grundämne (C). Kolatomer kan binda sig till varandra på olika sätt, och därför finns rent kol i flera former med helt olika egenskaper.
 

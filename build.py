@@ -195,7 +195,21 @@ def strip_ai(text):
     text = re.sub(r' ?[^.\n>]*AI-läxförhör[^.\n]*\.', '', text)
     return text
 
+# YouTube laddas först när eleven klickar (ingen kontakt med Google innan dess).
+def yt_facade(m):
+    tag = m.group(0)
+    src = re.search(r'src="([^"]+)"', tag).group(1)
+    title = (re.search(r'title="([^"]*)"', tag) or [None, 'Film'])[1]
+    vid = src.split('/embed/')[1].split('?')[0]
+    full = src + ('&' if '?' in src else '?') + 'autoplay=1'
+    return (f'<button type="button" class="yt-facade" data-src="{full}" data-title="{title}" '
+            'onclick="var f=document.createElement(\'iframe\');f.src=this.dataset.src;f.title=this.dataset.title;'
+            'f.allow=\'autoplay; encrypted-media; picture-in-picture; fullscreen\';f.allowFullscreen=true;this.replaceWith(f)">'
+            f'<span class="yt-play">▶</span><span class="yt-t">{title}</span>'
+            '<span class="yt-n">Filmen laddas från YouTube när du klickar.</span></button>')
+
 def md(text):
+    text = re.sub(r'<iframe[^>]*src="https://www\.youtube(?:-nocookie)?\.com/embed/[^"]*"[^>]*>\s*</iframe>', yt_facade, text)
     if not AI_ENABLED:
         text = strip_ai(text)
     text = re.sub(r'<!--LAX ([\w ]+)-->', lambda m: lax_block(m.group(1).split()), text)
