@@ -181,7 +181,23 @@ def _asset_v():
 ASSET_V=_asset_v()
 
 
+# AI-läxförhör (AI-bedömning via biologi-lgc) – pausat tills kommunen gett besked.
+# Sätt AI_ENABLED = True för att visa dem igen.
+AI_ENABLED = False
+_LAXEND = r'(?:<!--LAX [\w ]+-->|<div class="bio-lax">.*?bio-lax\.js"></script>)'
+def strip_ai(text):
+    text = re.sub(r'^#{2,3} [^\n]*AI-(?:läxförhör|bedömning)[^\n]*\n.*?' + _LAXEND + r'\n?', '', text, flags=re.S | re.M)
+    text = re.sub(r'(?:<link rel="stylesheet" href="\.\./assets/bio-lax\.css">\n)?' + _LAXEND + r'\n?', '', text, flags=re.S)
+    text = re.sub(r'<link rel="stylesheet" href="\.\./assets/bio-lax\.css">\n(?!<div class="bio-lax app-block">)', '', text)
+    text = re.sub(r'^- AI-läxförhöret[^\n]*\n', '', text, flags=re.M)
+    text = text.replace(' – och med AI-läxförhöret längst ned på den här sidan', '')
+    text = text.replace(', som PDF och som AI-läxförhör', ' och som PDF')
+    text = re.sub(r' ?[^.\n>]*AI-läxförhör[^.\n]*\.', '', text)
+    return text
+
 def md(text):
+    if not AI_ENABLED:
+        text = strip_ai(text)
     text = re.sub(r'<!--LAX ([\w ]+)-->', lambda m: lax_block(m.group(1).split()), text)
     text = re.sub(r'<!--APP ([\w ]+)-->', lambda m: app_block(m.group(1).split()), text)
     text = re.sub(r'(\.\./assets/[\w.-]+\.(?:js|css))', r'\1?v='+ASSET_V, text)
@@ -282,7 +298,7 @@ def build():
     import json as _json
     def heads(body):
         return [[slugify_unicode(re.sub(r'[*_`]', '', h).strip(), '-'), re.sub(r'[*_`]', '', h).strip()]
-                for h in re.findall(r'^#{2,3} +(.+?)\s*$', body, re.M)]
+                for h in re.findall(r'^#{2,3} +(.+?)\s*$', body if AI_ENABLED else strip_ai(body), re.M)]
     _json.dump([{'dir': s['dir'], 'file': p['file'], 'title': p['title'], 'subj': list(s['subj']), 'h': heads(p['body'])} for s in secs for p in s['pages']],
                open(os.path.join(OUT, 'data', 'pages.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     open(os.path.join(OUT, '.nojekyll'), 'w').close()
