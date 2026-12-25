@@ -1,0 +1,31 @@
+name: Bygg sajten
+# Bygger om docs/ när innehållet ändras direkt på GitHub (t.ex. via "✏️ Redigera sidan").
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'build.py', 'style.css', 'assets/**', 'img/**', 'pdf/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bygg
+  cancel-in-progress: false
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install markdown
+      - run: python build.py
+      - name: Spara de byggda sidorna
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then echo "Inget att uppdatera"; exit 0; fi
+          git commit -m "Bygg sajten efter ändring på GitHub"
+          git pull --rebase
+          git push

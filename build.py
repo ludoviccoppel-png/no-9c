@@ -334,6 +334,12 @@ def build():
             if i < n - 1:
                 q = s['pages'][i + 1]; pn.append(f'<a class="next" href="{q["file"]}">{html.escape(q["title"])} →</a>')
             body += '<div class="pn">' + ''.join(pn) + '</div>'
+            src = p['file'][:-5] + '.md'
+            body += (f'<a class="edit-btn" hidden href="https://github.com/ludoviccoppel-png/no-9c/edit/main/content/{s["dir"]}/{src}" '
+                     'target="_blank" rel="noopener">✏️ Redigera sidan</a>'
+                     '<script>(function(){try{var q=location.search;if(/[?&]redigera=av/.test(q))localStorage.removeItem("no9c-edit");'
+                     'else if(/[?&]redigera\\b/.test(q))localStorage.setItem("no9c-edit","1");'
+                     'if(localStorage.getItem("no9c-edit")==="1")document.querySelector(".edit-btn").hidden=false}catch(e){}})()</script>')
             crumbs = f'<div class="crumb"><a href="index.html">{secname(s["name"])}</a></div>'
             open(os.path.join(OUT, s['dir'], p['file']), 'w', encoding='utf-8').write(
                 page(p['title'], body, nav(secs, s['dir'], p['file']), color=s['color'], crumbs=crumbs, subj=s['subj']))

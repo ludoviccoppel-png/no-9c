@@ -247,3 +247,6 @@ html[data-subj="kemi8"] nav.side .d-07-grundkemi { order: 9; }
 .yt-play { display: flex; align-items: center; justify-content: center; width: 64px; height: 44px; border-radius: 12px; background: rgba(230,33,23,.85); font-size: 1.4rem; }
 .yt-t { font-weight: 700; font-size: 1rem; }
 .yt-n { font-size: .8rem; opacity: .8; }
+/* Redigeringsknapp (bara för läraren, slås på med ?redigera) */
+.edit-btn{position:fixed;left:16px;bottom:16px;z-index:50;background:#24292f;color:#fff!important;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.edit-btn[hidden]{display:none}
