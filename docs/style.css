@@ -250,4 +250,4 @@ html[data-subj="kemi8"] nav.side .d-07-grundkemi { order: 9; }
 /* Redigeringsknapp (bara för läraren, slås på med ?redigera) */
 .edit-btn{position:fixed;left:16px;bottom:16px;z-index:50;background:#24292f;color:#fff!important;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 .edit-btn[hidden]{display:none}
-.gdoc-link{margin-top:1.5rem;font-size:.8rem;text-align:right}.gdoc-link a{color:#8a94a0}.gdoc-link[hidden]{display:none}
+.gdoc-link{margin:.2rem 0 .8rem;font-size:.85rem}.gdoc-link a{color:#8a94a0}.gdoc-link[hidden]{display:none}
