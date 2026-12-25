@@ -1,13 +1,14 @@
 ---
 title: Det här ska du kunna – Internet och digital teknik
 ---
-Under fyra lektioner arbetar vi med **internet** – ett av de största tekniska systemen i världen – och med **AI**, som bygger på internet. Vi tittar också bakåt: hur har kommunikationen förändrats över tid, och varför?
+Under fem lektioner arbetar vi med **internet** – ett av de största tekniska systemen i världen – och med **AI**, som bygger på internet. Vi tittar också bakåt: hur har kommunikationen förändrats över tid, och varför?
 
 ## Efter arbetsområdet ska du kunna
 
 - beskriva hur **kommunikationstekniken har förändrats över tid** och ge **orsaker** till förändringarna,
 - förklara hur **internet fungerar** – vilka delar som ingår och hur de samverkar,
 - resonera om **fördelar, risker och begränsningar** med internet, och om **säkerhet**, till exempel när data lagras,
+- förklara vad **personuppgifter** och **GDPR** är och vilka **rättigheter** du har,
 - resonera om **AI**: möjligheter, risker och hur vår bild av teknik påverkar hur vi använder den och vilka yrken vi väljer.
 
 ## Lektionerna
@@ -17,7 +18,8 @@ Under fyra lektioner arbetar vi med **internet** – ett av de största tekniska
 | 1 | [Kommunikationens historia](01-lektion-1-kommunikationens-historia.html) – från optisk telegraf till AI |
 | 2 | [Hur fungerar internet?](02-lektion-2-hur-fungerar-internet.html) – delar som samverkar |
 | 3 | [Internet – fördelar, risker och säkerhet](03-lektion-3-risker-och-sakerhet.html) |
-| 4 | [AI – möjligheter, risker och framtidens yrken](04-lektion-4-ai.html) |
+| 4 | [GDPR och dataskydd](03b-gdpr-och-dataskydd.html) – personuppgifter och dina rättigheter |
+| 5 | [AI – möjligheter, risker och framtidens yrken](04-lektion-4-ai.html) |
 
 ## Så bedöms du
 

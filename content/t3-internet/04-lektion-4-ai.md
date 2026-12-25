@@ -50,7 +50,7 @@ Vad vi **tror** om teknik påverkar hur vi använder den – och vilka yrken vi 
     - "Teknikyrken passar inte alla."
     - "Man kan lita på det AI säger."
 4. **Skrivuppgift (20 min):** se nedan.
-5. **Avslutning (5 min):** Vad har du lärt dig om internet under de fyra lektionerna?
+5. **Avslutning (5 min):** Vad har du lärt dig om internet under arbetsområdet?
 
 ## Skrivuppgift: Resonera om AI
 
