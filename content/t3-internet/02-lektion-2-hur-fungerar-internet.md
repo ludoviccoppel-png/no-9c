@@ -1,5 +1,5 @@
 ---
-title: Lektion 2 – Hur fungerar internet?
+title: Hur fungerar internet?
 ---
 **Lektionens mål:** Du kan förklara vilka delar som ingår i internet och hur de samverkar.
 

@@ -1,5 +1,5 @@
 ---
-title: Lektion 4 – AI – möjligheter, risker och framtidens yrken
+title: AI – möjligheter, risker och framtidens yrken
 ---
 **Lektionens mål:** Du kan resonera om möjligheter och risker med AI och om hur föreställningar om teknik påverkar hur vi använder den och vilka yrken vi väljer.
 

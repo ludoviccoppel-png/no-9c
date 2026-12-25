@@ -1,5 +1,5 @@
 ---
-title: Lektion 1 – Kommunikationens historia
+title: Kommunikationens historia
 ---
 **Lektionens mål:** Du kan beskriva hur kommunikationstekniken har förändrats över tid och ge orsaker till förändringarna.
 

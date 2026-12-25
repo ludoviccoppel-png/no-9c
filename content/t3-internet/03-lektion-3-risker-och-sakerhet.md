@@ -1,5 +1,5 @@
 ---
-title: Lektion 3 – Internet – fördelar, risker och säkerhet
+title: Internet – fördelar, risker och säkerhet
 ---
 **Lektionens mål:** Du kan resonera om fördelar, risker och begränsningar med internet, och om hur man skyddar sina data.
 
