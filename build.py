@@ -45,7 +45,7 @@ SECTIONS = {
     'f2-tryck':      ('Tryck', '#2a8ab0', 'fys'),
     'f3-varme':      ('Värme', '#c0392b', 'fys'),
     'f4-elektromagnetism': ('Elektromagnetism', '#6b3fb5', 'fys'),
-    't1-teknik':     ('Vad är teknik?', '#2f6f6a', 'tek7'),
+    't1-teknik':     ('Design och teknikutveckling', '#2f6f6a', 'tek7'),
     't2-hallfasthet': ('Hållfasthet', '#8a5a2b', 'tek7'),
 }
 SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),

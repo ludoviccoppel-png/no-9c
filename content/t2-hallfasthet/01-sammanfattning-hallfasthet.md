@@ -1,7 +1,7 @@
 ---
 title: Sammanfattning hållfasthet
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/bok_teknik_direkt.svg" alt="Omslag: Teknik Direkt" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Teknik Direkt, kapitlet Hållfasthet</span></div></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_teknik_direkt.svg" alt="Omslag: Teknik Direkt" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Teknik Direkt, sid. 150–157</span></div></div>
 
 **Hållfasthet handlar om hur mycket en konstruktion eller ett material tål innan det böjs, går sönder eller rasar.** När vi bygger något måste vi tänka på vilka krafter som verkar på det, välja rätt material och ge det en form som gör det starkt.
 
@@ -54,6 +54,14 @@ En fyrkant med leder i hörnen kan tryckas snett, även om sidorna är starka. E
 - Ett **stag** snett över en fyrkant gör den till två stabila trianglar.
 - Ett **fackverk** är en konstruktion av många trianglar, till exempel i broar, kranar och elstolpar.
 - **Takstolar** i ett hus är byggda av trianglar.
+
+### Fler konstruktionsprinciper
+
+- **Balk på högkant:** en planka tål mycket mer böjning om den står på högkant än om den ligger platt.
+- **Vikta kanter:** en plåt eller ett papper med vikta kanter blir styvare. Se till exempel på kanten på en plåtburk eller en bricka.
+- **Veckning / korrugering:** ett veckat material (wellpapp, korrugerad plåt) blir mycket styvare än ett platt.
+- **Armering:** ett material förstärks med ett annat, som stål i betong eller glasfibertejp i gips.
+- **Ram- och skalprincipen:** antingen bär en ram (ett skelett av balkar, som i ett hus med reglar) lasten, eller så bär ett tunt, böjt skal den (som ett äggskal eller en bilkaross).
 
 ### Valv och bågar
 

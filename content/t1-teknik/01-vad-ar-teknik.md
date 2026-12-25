@@ -1,34 +1,40 @@
 ---
-title: Vad är teknik? Syfte, funktion och ekonomi
+title: Vad är teknik?
 ---
-<div class="bok-rad"><a class="bok bok-form" href="https://www.ne.se/ta/learning-paths/e4d492b6-a6be-4e2a-b5be-1ad558c4bfc0?tab=overview" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>NE.se: Vad är teknik?</b><br>Läs och gör uppgifterna</span></a><a class="bok bok-form" href="https://www.ne.se/ta/learning-paths/e4d492b6-a6be-4e2a-b5be-1ad558c4bfc0?tab=overview" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>NE.se: Syfte, funktion och ekonomi</b><br>Läs och gör uppgifterna</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="https://www.ne.se/ta/learning-paths/e4d492b6-a6be-4e2a-b5be-1ad558c4bfc0?tab=overview" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>NE.se: Teknik skapas av människan</b><br>Läs och gör uppgifterna</span></a></div>
 
 NE.se kräver inloggning via skolan.
 
-## Vad är teknik?
+## Definition
 
-**Teknik är allt som människor har hittat på för att lösa problem eller uppfylla behov.** Det kan vara ett föremål, till exempel en sax eller en cykel. Det kan också vara ett system, som vattenledningar eller mobilnätet, eller ett sätt att göra något, som ett recept eller en arbetsmetod.
+Teknik är allt som människor har skapat för att lösa problem och tillgodose behov: verktyg, maskiner, apparater, byggnader och andra konstruktioner.
 
-All teknik börjar med ett **behov**: något vi vill kunna göra lättare, snabbare, säkrare eller billigare. Någon får en idé, provar, förbättrar och till slut finns en lösning.
+## Teknikens utveckling
 
-## Syfte, funktion och ekonomi
+- Utvecklingen startade med det första verktyget, troligen en klubba på stenåldern.
+- Länge gick utvecklingen långsamt, men i dag går den mycket fort. En människa ser tekniken runt sig förändras helt under sin livstid.
+- Exempel: flyget. För drygt hundra år sedan var flygning en dröm, i dag är det vardag och raketer når rymden.
 
-När man undersöker en teknisk lösning kan man ställa tre frågor:
+## Teknikens områden (exempel)
 
-| Fråga | Betyder | Exempel: paraply |
-|---|---|---|
-| **Syfte** – varför finns den? | Vilket behov eller problem löser den? | Att hålla sig torr när det regnar. |
-| **Funktion** – hur fungerar den? | Vad gör den, och vilka delar samverkar? | Tyget stoppar vattnet, ekrarna spänner ut tyget och handtaget gör att man kan hålla det. |
-| **Ekonomi** – vad kostar den? | Vad kostar det att tillverka, köpa, använda och laga? Är det värt pengarna? | Ett billigt paraply går lätt sönder i blåst. Ett dyrare håller längre. |
+- **Transportteknik:** att flytta och hantera människor och varor (hjulet, ångmaskinen, motorn).
+- **Reglerteknik:** att styra system automatiskt (robotar, autopilot, värmesystem).
+- **Livsmedelsteknik:** att tillverka, behandla och förpacka mat.
+- **Datorteknik:** beräkningar, lagring av data, kommunikation och säkerhet.
+- **Byggteknik:** att konstruera hållbara hus, broar, vägar och fordon med rätt material. *(Här hör vårt attefallshus hemma.)*
 
-Ofta måste man **kompromissa**. En lösning som fungerar perfekt kan bli för dyr. En billig lösning kanske inte håller. Bra teknik har en rimlig balans mellan syfte, funktion och ekonomi.
+## Tekniken och naturen
 
-**Exempel: Attefallshuset i vårt projekt**
+- Teknik påverkar både människor och natur, ibland negativt. Exempel: plast som hamnar i haven och skadar djur.
+- Med teknik följer ett ansvar att ta hand om det vi tillverkar så att resurser, miljö och klimat inte förstörs.
+- **Biomimetik** betyder teknik som härmar naturens lösningar:
+    - kardborrbandet (efter kardborreväxtens krokar)
+    - geckotejp (efter geckoödlans fötter)
+    - bilars ultraljudssensorer (efter fladdermössens ekolokalisering)
 
-- **Syfte:** ge extra utrymme, till exempel ett gästrum eller förråd.
-- **Funktion:** grund, väggar och tak ska bära huset och skydda mot väder.
-- **Ekonomi:** materialet ska räcka och huset ska vara enkelt att bygga.
+## Vad driver teknikutvecklingen?
 
-<details><summary>Testa dig själv: Beskriv syfte, funktion och ekonomi för en cykel.</summary><b>Syfte:</b> att ta sig fram snabbare än att gå, utan motor. <b>Funktion:</b> pedalerna driver kedjan som vrider bakhjulet, styret används för att svänga och bromsarna för att stanna. <b>Ekonomi:</b> billigare än bil och buss, inget bränsle, men den behöver underhåll (däck, kedja, bromsar).</details>
-
-<details><summary>Testa dig själv: Är ett recept teknik?</summary>Ja. Ett recept är ett sätt att göra något – en metod som löser ett behov (att laga god mat). Teknik är inte bara föremål.</details>
+- **Fredstid:** den gröna omställningen från fossila till förnybara energikällor (sol, vind, elbilar), och rymdkapplöpningen på 1960-talet. Apolloprogrammet gav till exempel bättre datorer, radiokommunikation och kevlar.
+- **Kris:** under covidpandemin togs vaccin fram på rekordtid, och länder stärker nu sin försörjning av mat, sjukvård och energi.
+- **Krig:** under andra världskriget utvecklades atombomben (Manhattanprojektet), raketen (V-2) och tidiga datorer (Colossus, Alan Turing).
+- **I dag:** artificiell intelligens utvecklas snabbt, med både möjligheter och risker.
