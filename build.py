@@ -48,7 +48,7 @@ SECTIONS = {
     'f4-elektromagnetism': ('Elektromagnetism', '#6b3fb5', 'fys'),
     't1-teknik':     ('Design och teknikutveckling', '#2f6f6a', 'tek7'),
     't2-hallfasthet': ('Hållfasthet', '#8a5a2b', 'tek7'),
-    't3-internet':   ('Internet och digital teknik', '#2a6f97', 'tek7'),
+    # 't3-internet':   ('Internet och digital teknik', '#2a6f97', 'tek7'),  # utkast – inte publicerat än
 }
 SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
         'bio':  ('9C Biologi', '9C – Biologi', 'biologi.html'),
