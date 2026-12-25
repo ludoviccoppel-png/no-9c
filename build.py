@@ -18,7 +18,7 @@ SECTIONS = {
     'b8-oversikt':   ('Översikt', '#c9a227', 'bio8'),
     '00a-resonera':  ('RESONERA', '#b0428f', ('kemi', 'bio', 'kemi8', 'bio8')),
     '00b-undersoka': ('UNDERSÖKA', '#c99a12', ('kemi', 'bio', 'kemi8', 'bio8')),
-    'f00-planering': ('Planering', '#e0b43a', ('fys', 'bio7', 'kemi7')),
+    'f00-planering': ('Planering', '#e0b43a', ('fys', 'bio7', 'kemi7', 'tek7')),
     'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
     'b7-oversikt':   ('Översikt', '#c9a227', 'bio7'),
     'k7-oversikt':   ('Översikt', '#c9a227', 'kemi7'),
@@ -45,18 +45,21 @@ SECTIONS = {
     'f2-tryck':      ('Tryck', '#2a8ab0', 'fys'),
     'f3-varme':      ('Värme', '#c0392b', 'fys'),
     'f4-elektromagnetism': ('Elektromagnetism', '#6b3fb5', 'fys'),
+    't1-teknik':     ('Vad är teknik?', '#2f6f6a', 'tek7'),
+    't2-hallfasthet': ('Hållfasthet', '#8a5a2b', 'tek7'),
 }
 SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
         'bio':  ('9C Biologi', '9C – Biologi', 'biologi.html'),
         'fys':  ('7B Fysik', '7B – Fysik', 'fysik.html'),
         'bio7': ('7B Biologi', '7B – Biologi', 'biologi7b.html'),
         'kemi7': ('7B Kemi', '7B – Kemi', 'kemi7b.html'),
+        'tek7': ('7B Teknik', '7B – Teknik', 'teknik7b.html'),
         'kemi8': ('8D Kemi', '8D – Kemi', 'kemi8d.html'),
         'bio8': ('8D Biologi', '8D – Biologi', 'biologi8d.html')}
 # Sidor som ska ligga först i ett avsnitt (i denna ordning), övriga sorteras på filnamn
 PAGE_FIRST = {'07-grundkemi': ['00-det-har-ska-du-kunna.md', '07-laxforhor-grundkemi.md', '00-kemisakerhet.md']}
 
-CLASS = {'kemi': '9C', 'bio': '9C', 'fys': '7B', 'bio7': '7B', 'kemi7': '7B', 'kemi8': '8D', 'bio8': '8D'}
+CLASS = {'kemi': '9C', 'bio': '9C', 'fys': '7B', 'bio7': '7B', 'kemi7': '7B', 'tek7': '7B', 'kemi8': '8D', 'bio8': '8D'}
 SITE = '9C – Kemi'
 import hashlib as _h
 CSS_V = _h.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'style.css'), 'rb').read()).hexdigest()[:8]
@@ -344,7 +347,7 @@ def build():
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
             cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{secname(s["name"])}</a></h2><ul>{lis}</ul></section>'
-        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten', 'bio7': 'biologiavsnitten', 'bio8': 'biologiavsnitten', 'kemi7': 'kemiavsnitten'}[subj]
+        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten', 'bio7': 'biologiavsnitten', 'bio8': 'biologiavsnitten', 'kemi7': 'kemiavsnitten', 'tek7': 'teknikavsnitten'}[subj]
         if subj == 'kemi8':
             intro = ('<p class="lead">Här finns kemiavsnitten från 8D:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
@@ -353,8 +356,16 @@ def build():
                      '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-8d.html" data-book="8d">Laddar veckans planering …</div>'
                      '<a href="k8-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
-        elif subj in ('bio7', 'bio8', 'kemi7'):
-            kl, src, book, plan = ('7B', 'veckoplanering-7b.html', '7b', 'f00-planering') if subj in ('bio7', 'kemi7') else ('8D', 'veckoplanering-8d.html', '8d', 'k8-planering')
+        elif subj == 'tek7':
+            intro = ('<p class="lead">Här finns teknikavsnitten för 7B. '
+                     'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
+                     'Planeringen är gemensam med de andra NO-ämnena i klassen.</p>'
+                     '<p class="note">Uppgifterna på NE.se kräver inloggning via skolan.</p>'
+                     '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-7b.html" data-book="7b">Laddar veckans planering …</div>'
+                     '<a href="f00-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                     '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
+        elif subj in ('bio7', 'bio8', 'kemi7', 'tek7'):
+            kl, src, book, plan = ('7B', 'veckoplanering-7b.html', '7b', 'f00-planering') if subj in ('bio7', 'kemi7', 'tek7') else ('8D', 'veckoplanering-8d.html', '8d', 'k8-planering')
             intro = (f'<p class="lead">Här finns {amne} från {kl}:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
                      'Planering, RESONERA och UNDERSÖKA är gemensamma med de andra NO-ämnena i klassen.</p>'
