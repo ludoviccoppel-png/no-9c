@@ -255,6 +255,11 @@ def nav(secs, cur_dir=None, cur_file=None, prefix='../'):
     return '\n'.join(h)
 
 
+GDOC = {'9c': '15_p3YJuE0l3JgbvDV8FfJShbpZaT8sVBn991QiZHCRk', '7b': '1-owHbvti5SEdagilTAKOEfTmyKWYBUKuYnvO0LdX4sg', '8d': '1L4POEX1nw9LEqEH5ey53vhDYvE4XkmJkuYrceq1INcA'}
+def gdoc_a(k):
+    return f' · <a class="gdoc-mini" href="https://docs.google.com/document/d/{GDOC[k]}/edit" target="_blank" rel="noopener">Planeringen i Google Docs</a>'
+
+
 def switcher(prefix):
     h = '<div class="subj-switch" role="tablist" aria-label="Välj ämne">'
     for k, (label, _, fname) in SUBJ.items():
@@ -360,7 +365,7 @@ def build():
                      'Avsnittet om periodiska systemet och RESONERA/UNDERSÖKA är samma som för 9C.</p>'
                      '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
                      '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-8d.html" data-book="8d">Laddar veckans planering …</div>'
-                     '<a href="k8-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                     '<a href="k8-planering/01-veckoplanering.html">Hela veckoplaneringen →</a>' + gdoc_a('8d') + '</div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         elif subj == 'tek7':
             intro = ('<p class="lead">Här finns teknikavsnitten för 7B. '
@@ -368,7 +373,7 @@ def build():
                      'Planeringen är gemensam med de andra NO-ämnena i klassen.</p>'
                      '<p class="note">Uppgifterna på NE.se kräver inloggning via skolan.</p>'
                      '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-7b.html" data-book="7b">Laddar veckans planering …</div>'
-                     '<a href="f00-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                     '<a href="f00-planering/01-veckoplanering.html">Hela veckoplaneringen →</a>' + gdoc_a('7b') + '</div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         elif subj in ('bio7', 'bio8', 'kemi7', 'tek7'):
             kl, src, book, plan = ('7B', 'veckoplanering-7b.html', '7b', 'f00-planering') if subj in ('bio7', 'kemi7', 'tek7') else ('8D', 'veckoplanering-8d.html', '8d', 'k8-planering')
@@ -377,14 +382,14 @@ def build():
                      'Planering, RESONERA och UNDERSÖKA är gemensamma med de andra NO-ämnena i klassen.</p>'
                      '<p class="note">Filmerna från Begreppa och SLI kräver inloggning via skolan.</p>'
                      f'<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/{src}" data-book="{book}">Laddar veckans planering …</div>'
-                     f'<a href="{plan}/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                     f'<a href="{plan}/01-veckoplanering.html">Hela veckoplaneringen →</a>' + gdoc_a(book) + f'</div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         elif subj == 'fys':
             intro = ('<p class="lead">Här finns fysikavsnitten från 7B:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster.</p>'
                      '<p class="note">Filmerna från Begreppa kräver inloggning via skolan.</p>'
                      '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-7b.html" data-book="7b">Laddar veckans planering …</div>'
-                     '<a href="f00-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                     '<a href="f00-planering/01-veckoplanering.html">Hela veckoplaneringen →</a>' + gdoc_a('7b') + '</div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         else:
             intro = (f'<p class="lead">Här finns {amne} från klassens digitala anteckningsbok i OneNote, samlade som en webbplats. '
@@ -392,7 +397,7 @@ def build():
                      'Planering, RESONERA och UNDERSÖKA är gemensamma för kemi och biologi.</p>'
                      '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
                      '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week">Laddar veckans planering …</div>'
-                     '<a href="0-planering/01-veckoplanering.html">Hela veckoplaneringen →</a></div>'
+                     '<a href="0-planering/01-veckoplanering.html">Hela veckoplaneringen →</a>' + gdoc_a('9c') + '</div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         open(os.path.join(OUT, fname), 'w', encoding='utf-8').write(
             page(site, intro + f'<div class="cards">{cards}</div>', nav(secs, prefix=''), prefix='', subj=subj).replace('<h1>', '<h1 class="hero">'))
