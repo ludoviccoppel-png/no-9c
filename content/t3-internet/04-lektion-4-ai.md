@@ -3,6 +3,8 @@ title: AI – möjligheter, risker och framtidens yrken
 ---
 **Lektionens mål:** Du kan resonera om möjligheter och risker med AI och om hur föreställningar om teknik påverkar hur vi använder den och vilka yrken vi väljer.
 
+<div class="bok-rad"><a class="bok bok-form" href="https://internetkunskap.se/grundkurs-i-ai/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Grundkurs i AI</b><br>Internetkunskap</span></a><a class="bok bok-form" href="https://internetkunskap.se/snabbkurser/kallkritik/darfor-behover-du-vara-kallkritisk-mot-chatgpt-och-andra-generativa-ai-verktyg/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Var källkritisk mot AI-verktyg</b><br>Internetkunskap</span></a><a class="bok bok-form" href="https://digitalalektioner.se/lektion/ai-och-nobelpriset/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>AI och nobelpriset</b><br>Digitala lektioner</span></a><a class="bok bok-form" href="https://svenskarnaochinternet.se/rapporter/svenskarna-och-internet-2025/" target="_blank" rel="noopener"><span style="font-size:1.6rem">📊</span><span><b>Svenskarna och internet 2025</b><br>Kapitel om AI</span></a></div>
+
 ## Vad är AI?
 
 **AI (artificiell intelligens)** är datorprogram som gör saker vi förknippar med mänsklig intelligens: känna igen bilder, förstå tal, översätta och skriva text. AI finns redan överallt: i röstassistenter, översättning, filmtips, ansiktsigenkänning i mobilen och i chattbottar.

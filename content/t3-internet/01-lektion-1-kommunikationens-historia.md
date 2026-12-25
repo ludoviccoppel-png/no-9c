@@ -3,6 +3,8 @@ title: Kommunikationens historia
 ---
 **Lektionens mål:** Du kan beskriva hur kommunikationstekniken har förändrats över tid och ge orsaker till förändringarna.
 
+<div class="bok-rad"><a class="bok bok-form" href="https://www.internetmuseum.se/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🏛️</span><span><b>Internetmuseum</b><br>Svensk internethistoria</span></a><a class="bok bok-form" href="https://digitalalektioner.se/lektion/vad-ar-internet-egentligen/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Vad är internet?</b><br>Digitala lektioner</span></a><a class="bok bok-form" href="https://digitalalektioner.se/lektion/teknikhistoria-lar-dig-mer-om-grace-hopper/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Grace Hopper</b><br>Digitala lektioner</span></a><a class="bok bok-form" href="https://digitalalektioner.se/lektion/teknikhistoria-gladys-och-gps-tekniken/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Gladys och GPS-tekniken</b><br>Digitala lektioner</span></a></div>
+
 ![Tidslinje: optisk telegraf 1794, elektrisk telegraf 1844, telefon 1876, radio 1901, TV i Sverige 1956, ARPANET 1969, NMT 1981, webben 1991, smartphone 2007, AI-chattbottar 2022](../img/tek_kommunikation_tidslinje.svg)
 
 ## Från budbärare till uppkoppling

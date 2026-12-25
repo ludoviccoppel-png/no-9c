@@ -3,6 +3,8 @@ title: Internet – fördelar, risker och säkerhet
 ---
 **Lektionens mål:** Du kan resonera om fördelar, risker och begränsningar med internet, och om hur man skyddar sina data.
 
+<div class="bok-rad"><a class="bok bok-form" href="https://internetkunskap.se/snabbkurser/sakerhet-pa-natet/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Säkerhet på nätet</b><br>Internetkunskap, snabbkurser</span></a><a class="bok bok-form" href="https://internetkunskap.se/snabbkurser/kallkritik/tre-fragor-som-gor-dig-battre-pa-digital-kallkritik/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Tre frågor för digital källkritik</b><br>Internetkunskap</span></a><a class="bok bok-form" href="https://digitalalektioner.se/lektion/viktig-information-vad-ar-det/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Viktig information – vad är det?</b><br>Digitala lektioner</span></a><a class="bok bok-form" href="https://digitalalektioner.se/lektion/sa-skyddar-sig-foretag/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Så skyddar sig företag</b><br>Digitala lektioner</span></a><a class="bok bok-form" href="https://svenskarnaochinternet.se/rapporter/barnen-och-internet-2025/" target="_blank" rel="noopener"><span style="font-size:1.6rem">📊</span><span><b>Barnen och internet 2025</b><br>Statistik, Internetstiftelsen</span></a></div>
+
 ## Fördelar
 
 - **Kommunikation:** vi kan prata, skriva och ha videosamtal med vem som helst, var som helst.

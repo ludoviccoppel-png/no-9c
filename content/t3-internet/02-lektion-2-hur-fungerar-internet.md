@@ -3,6 +3,8 @@ title: Hur fungerar internet?
 ---
 **Lektionens mål:** Du kan förklara vilka delar som ingår i internet och hur de samverkar.
 
+<div class="bok-rad"><a class="bok bok-form" href="https://internetkunskap.se/sa-funkar-internet/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Så funkar internet</b><br>Internetkunskap</span></a><a class="bok bok-form" href="https://digitalalektioner.se/lektion/tekniska-losningar-inom-kommunikations-och-informationsteknik-for-utbyte-av-information/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Kommunikations- och informationsteknik</b><br>Digitala lektioner</span></a><a class="bok bok-form" href="https://digitalalektioner.se/lektion/vad-ar-internet-egentligen/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🌐</span><span><b>Vad är internet?</b><br>Digitala lektioner</span></a></div>
+
 ## Internet – ett globalt tekniskt system
 
 Ett **tekniskt system** består av många delar (komponenter och delsystem) som samverkar. Internet är ett av världens största tekniska system: miljarder enheter, routrar, kablar och servrar som är kopplade till varandra över hela jorden.

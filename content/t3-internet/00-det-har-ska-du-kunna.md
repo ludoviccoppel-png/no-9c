@@ -36,4 +36,13 @@ Arbetsområdet tränar framför allt två av betygskriterierna:
 - Möjligheter, risker och säkerhet vid teknikanvändning i samhället, däribland vid lagring av data.
 - Hur föreställningar om teknik påverkar individers användning av tekniska lösningar och yrkesval.
 
-<details><summary>Till läraren: kommunikationshistoria i Lgr11 och Lgr22</summary>I Lgr11 fanns en egen innehållspunkt om informations- och kommunikationsteknik för informationsutbyte (datorer, internet, mobiltelefoner), och i åk 4–6 om hur tekniska system förändrats över tid. I Lgr22:s centrala innehåll för åk 7–9 finns ingen egen punkt om kommunikationens historia – fokus ligger på internet som globalt system, risker och säkerhet. Men betygskriteriet om hur tekniska lösningar har förändrats över tid och orsakerna till det finns kvar. Därför används historien i lektion 1 som en väg in till internet och AI, inte som ett eget område.</details>
+## Mer material från Internetstiftelsen
+
+Internetstiftelsen ger ut fritt material om internet och digital kompetens. Det finns kort med länkar på varje lektionssida.
+
+- [Digitala lektioner – teknik](https://digitalalektioner.se/amnesomrade/teknik/): färdiga lektioner för åk 7–9 om internet, teknikhistoria och informationssäkerhet.
+- [Internetkunskap](https://internetkunskap.se/): korta guider och snabbkurser om hur internet fungerar, säkerhet, källkritik och AI.
+- [Internetmuseum](https://www.internetmuseum.se/): svensk internethistoria.
+- [Svenskarna och internet](https://svenskarnaochinternet.se/): årlig statistik om hur svenskar – och barn och unga – använder internet och AI.
+
+<details><summary>Till läraren: kommunikationshistoria i Lgr11 och Lgr22</summary>I Lgr11 fanns en egen innehållspunkt om informations- och kommunikationsteknik för informationsutbyte (datorer, internet, mobiltelefoner), och i åk 4–6 om hur tekniska system förändrats över tid. I Lgr22:s centrala innehåll för åk 7–9 finns ingen egen punkt om kommunikationens historia – fokus ligger på internet som globalt system, risker och säkerhet. Men betygskriteriet om hur tekniska lösningar har förändrats över tid och orsakerna till det finns kvar. Därför används historien i lektion 1 som en väg in till internet och AI, inte som ett eget område. Lärarhandledning: [Teknik och digital kompetens (PDF, Internetstiftelsen)](https://internetstiftelsen.se/app/uploads/2022/04/teknik-och-digital-kompetens-lararhandledning.pdf).</details>
