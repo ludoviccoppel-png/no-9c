@@ -291,6 +291,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj=('
 <main>{crumbs}<h1>{html.escape(title)}</h1>
 {body}
 </main></div>
+<script>(function(){{try{{var q=location.search;if(/[?&]redigera=av/.test(q))localStorage.removeItem("no9c-edit");else if(/[?&]redigera\\b/.test(q))localStorage.setItem("no9c-edit","1");if(localStorage.getItem("no9c-edit")==="1")document.querySelectorAll(".edit-btn,.gdoc-link").forEach(function(e){{e.hidden=false}})}}catch(e){{}}}})()</script>
 <footer>Egen sammanställning{' för ' + klass if klass else ''}, läsåret 2026/27. Texter och bilder är skrivna och ritade för den här sidan; läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.</footer>
 </body></html>'''
 
@@ -336,10 +337,7 @@ def build():
             body += '<div class="pn">' + ''.join(pn) + '</div>'
             src = p['file'][:-5] + '.md'
             body += (f'<a class="edit-btn" hidden href="https://github.com/ludoviccoppel-png/no-9c/edit/main/content/{s["dir"]}/{src}" '
-                     'target="_blank" rel="noopener">✏️ Redigera sidan</a>'
-                     '<script>(function(){try{var q=location.search;if(/[?&]redigera=av/.test(q))localStorage.removeItem("no9c-edit");'
-                     'else if(/[?&]redigera\\b/.test(q))localStorage.setItem("no9c-edit","1");'
-                     'if(localStorage.getItem("no9c-edit")==="1")document.querySelector(".edit-btn").hidden=false}catch(e){}})()</script>')
+                     'target="_blank" rel="noopener">✏️ Redigera sidan</a>')
             crumbs = f'<div class="crumb"><a href="index.html">{secname(s["name"])}</a></div>'
             open(os.path.join(OUT, s['dir'], p['file']), 'w', encoding='utf-8').write(
                 page(p['title'], body, nav(secs, s['dir'], p['file']), color=s['color'], crumbs=crumbs, subj=s['subj']))
