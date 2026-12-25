@@ -22,6 +22,7 @@ SECTIONS = {
     'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
     'b7-oversikt':   ('Översikt', '#c9a227', 'bio7'),
     'k7-oversikt':   ('Översikt', '#c9a227', 'kemi7'),
+    't0-oversikt':   ('Översikt', '#c9a227', 'tek7'),
     'f0a-resonera':  ('RESONERA', '#b0428f', ('fys', 'bio7', 'kemi7')),
     'f0b-planera':   ('UNDERSÖKA', '#c99a12', ('fys', 'bio7', 'kemi7')),
     '01-periodiska': ('1) Periodiska systemet och kemisk bindning', '#2b7bb9', ('kemi', 'kemi8')),
