@@ -13,12 +13,12 @@ SECTIONS = {
     '0-planering':   ('Planering', '#e0b43a', ('kemi', 'bio', 'fys9')),
     '00-oversikt':   ('Översikt', '#c9a227', 'kemi'),
     'b0-oversikt':   ('Översikt', '#c9a227', 'bio'),
-    'p0-oversikt':   ('Översikt', '#c9a227', 'fys9'),
-    'k8-planering':  ('Planering', '#e0b43a', ('kemi8', 'bio8')),
+    'k8-planering':  ('Planering', '#e0b43a', ('kemi8', 'bio8', 'fys8')),
+    'p0-oversikt':   ('Översikt', '#c9a227', ('fys9', 'fys8')),
     'k8-oversikt':   ('Översikt', '#c9a227', 'kemi8'),
     'b8-oversikt':   ('Översikt', '#c9a227', 'bio8'),
-    '00a-resonera':  ('RESONERA', '#b0428f', ('kemi', 'bio', 'fys9', 'kemi8', 'bio8')),
-    '00b-undersoka': ('UNDERSÖKA', '#c99a12', ('kemi', 'bio', 'fys9', 'kemi8', 'bio8')),
+    '00a-resonera':  ('RESONERA', '#b0428f', ('kemi', 'bio', 'fys9', 'kemi8', 'bio8', 'fys8')),
+    '00b-undersoka': ('UNDERSÖKA', '#c99a12', ('kemi', 'bio', 'fys9', 'kemi8', 'bio8', 'fys8')),
     'f00-planering': ('Planering', '#e0b43a', ('fys', 'bio7', 'kemi7', 'tek7')),
     'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
     'b7-oversikt':   ('Översikt', '#c9a227', 'bio7'),
@@ -43,9 +43,11 @@ SECTIONS = {
     'k8-organisk':   ('Organisk kemi', '#3a8a4a', 'kemi8'),
     'b7-evolution':  ('Evolution', '#2f8f5b', 'bio7'),
     'b7-ekologi':    ('Ekologi', '#5b9a2a', 'bio7'),
-    'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
-    'f2-tryck':      ('Tryck', '#2a8ab0', 'fys'),
-    'f3-varme':      ('Värme', '#c0392b', 'fys'),
+    'o1-optik':      ('Optik', '#1f7a8c', 'fys8'),
+    'o2-akustik':    ('Akustik', '#b0428f', 'fys8'),
+    'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', ('fys', 'fys8')),
+    'f2-tryck':      ('Tryck', '#2a8ab0', ('fys', 'fys8')),
+    'f3-varme':      ('Värme', '#c0392b', ('fys', 'fys8')),
     'f4-elektromagnetism': ('Elektromagnetism', '#6b3fb5', ('fys', 'fys9')),
     'p2-atomfysik':  ('Atomfysik', '#b8452e', 'fys9'),
     'p3-energi':     ('Kraft, rörelse och energi', '#d0682a', 'fys9'),
@@ -62,11 +64,12 @@ SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
         'kemi7': ('7B Kemi', '7B – Kemi', 'kemi7b.html'),
         'tek7': ('7B Teknik', '7B – Teknik', 'teknik7b.html'),
         'kemi8': ('8D Kemi', '8D – Kemi', 'kemi8d.html'),
-        'bio8': ('8D Biologi', '8D – Biologi', 'biologi8d.html')}
+        'bio8': ('8D Biologi', '8D – Biologi', 'biologi8d.html'),
+        'fys8': ('8D Fysik', '8D – Fysik', 'fysik8d.html')}
 # Sidor som ska ligga först i ett avsnitt (i denna ordning), övriga sorteras på filnamn
 PAGE_FIRST = {'07-grundkemi': ['00-det-har-ska-du-kunna.md', '07-laxforhor-grundkemi.md', '00-kemisakerhet.md']}
 
-CLASS = {'kemi': '9C', 'bio': '9C', 'fys9': '9C', 'fys': '7B', 'bio7': '7B', 'kemi7': '7B', 'tek7': '7B', 'kemi8': '8D', 'bio8': '8D'}
+CLASS = {'kemi': '9C', 'bio': '9C', 'fys9': '9C', 'fys': '7B', 'bio7': '7B', 'kemi7': '7B', 'tek7': '7B', 'kemi8': '8D', 'bio8': '8D', 'fys8': '8D'}
 SITE = '9C – Kemi'
 import hashlib as _h
 CSS_V = _h.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'style.css'), 'rb').read()).hexdigest()[:8]
@@ -363,12 +366,20 @@ def build():
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
             cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{secname(s["name"])}</a></h2><ul>{lis}</ul></section>'
-        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten', 'bio7': 'biologiavsnitten', 'bio8': 'biologiavsnitten', 'kemi7': 'kemiavsnitten', 'tek7': 'teknikavsnitten', 'fys9': 'fysikavsnitten'}[subj]
+        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten', 'bio7': 'biologiavsnitten', 'bio8': 'biologiavsnitten', 'kemi7': 'kemiavsnitten', 'tek7': 'teknikavsnitten', 'fys9': 'fysikavsnitten', 'fys8': 'fysikavsnitten'}[subj]
         if subj == 'kemi8':
             intro = ('<p class="lead">Här finns kemiavsnitten från 8D:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
                      'Avsnittet om periodiska systemet och RESONERA/UNDERSÖKA är samma som för 9C.</p>'
                      '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
+                     '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-8d.html" data-book="8d">Laddar veckans planering …</div>'
+                     '<a href="k8-planering/01-veckoplanering.html">Hela veckoplaneringen →</a>' + gdoc_a('8d') + '</div>'
+                     '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
+        elif subj == 'fys8':
+            intro = ('<p class="lead">Här finns fysikavsnitten för 8D: optik och akustik. '
+                     'Längre ner finns åk 7-avsnitten Mekanik, Tryck och Värme som repetition – de är samma som för 7B. '
+                     'Byt ämne/klass uppe till vänster. Planering, RESONERA och UNDERSÖKA är gemensamma med 8D:s kemi och biologi.</p>'
+                     '<p class="note">Filmerna från Begreppa och Studi kräver inloggning via skolan.</p>'
                      '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-8d.html" data-book="8d">Laddar veckans planering …</div>'
                      '<a href="k8-planering/01-veckoplanering.html">Hela veckoplaneringen →</a>' + gdoc_a('8d') + '</div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')

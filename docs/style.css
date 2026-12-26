@@ -192,7 +192,15 @@ html[data-subj="bio7"] nav.side details.sec:not(.s-bio7),
 html[data-subj="bio8"] nav.side details.sec:not(.s-bio8),
 html[data-subj="kemi7"] nav.side details.sec:not(.s-kemi7),
 html[data-subj="tek7"] nav.side details.sec:not(.s-tek7),
-html[data-subj="fys9"] nav.side details.sec:not(.s-fys9) { display: none; }
+html[data-subj="fys9"] nav.side details.sec:not(.s-fys9),
+html[data-subj="fys8"] nav.side details.sec:not(.s-fys8) { display: none; }
+html[data-subj="fys8"] .subj-switch .sw-fys8 { background: #1f7a8c; color: #fff !important; }
+html[data-subj="fys8"] .card h2 a[href^="f1-"]::after,
+html[data-subj="fys8"] .card h2 a[href^="f2-"]::after,
+html[data-subj="fys8"] .card h2 a[href^="f3-"]::after { content: " · repetition åk 7"; font-size: .75em; font-weight: normal; opacity: .75; }
+html[data-subj="fys8"] nav.side details.d-f1-mekanik > summary::before,
+html[data-subj="fys8"] nav.side details.d-f2-tryck > summary::before,
+html[data-subj="fys8"] nav.side details.d-f3-varme > summary::before { content: "Repetition åk 7"; display: block; font-size: .7rem; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); }
 html[data-subj="fys9"] .subj-switch .sw-fys9 { background: #d0682a; color: #fff !important; }
 html[data-subj="tek7"] .subj-switch .sw-tek7 { background: #2f6f6a; color: #fff !important; }
 html[data-subj="bio7"] .subj-switch .sw-bio7 { background: #3f9a4f; color: #fff !important; }
