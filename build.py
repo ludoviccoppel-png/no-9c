@@ -10,14 +10,15 @@ OUT = os.path.join(ROOT, 'docs')
 
 # (namn, färg, ämne) – ämne: 'gem' = gemensamt, 'kemi' eller 'bio'. Ordningen här = ordningen i menyn.
 SECTIONS = {
-    '0-planering':   ('Planering', '#e0b43a', ('kemi', 'bio')),
+    '0-planering':   ('Planering', '#e0b43a', ('kemi', 'bio', 'fys9')),
     '00-oversikt':   ('Översikt', '#c9a227', 'kemi'),
     'b0-oversikt':   ('Översikt', '#c9a227', 'bio'),
+    'p0-oversikt':   ('Översikt', '#c9a227', 'fys9'),
     'k8-planering':  ('Planering', '#e0b43a', ('kemi8', 'bio8')),
     'k8-oversikt':   ('Översikt', '#c9a227', 'kemi8'),
     'b8-oversikt':   ('Översikt', '#c9a227', 'bio8'),
-    '00a-resonera':  ('RESONERA', '#b0428f', ('kemi', 'bio', 'kemi8', 'bio8')),
-    '00b-undersoka': ('UNDERSÖKA', '#c99a12', ('kemi', 'bio', 'kemi8', 'bio8')),
+    '00a-resonera':  ('RESONERA', '#b0428f', ('kemi', 'bio', 'fys9', 'kemi8', 'bio8')),
+    '00b-undersoka': ('UNDERSÖKA', '#c99a12', ('kemi', 'bio', 'fys9', 'kemi8', 'bio8')),
     'f00-planering': ('Planering', '#e0b43a', ('fys', 'bio7', 'kemi7', 'tek7')),
     'f0-oversikt':   ('Översikt', '#c9a227', 'fys'),
     'b7-oversikt':   ('Översikt', '#c9a227', 'bio7'),
@@ -45,13 +46,17 @@ SECTIONS = {
     'f1-mekanik':    ('Mekanik – kraft och rörelse', '#d0682a', 'fys'),
     'f2-tryck':      ('Tryck', '#2a8ab0', 'fys'),
     'f3-varme':      ('Värme', '#c0392b', 'fys'),
-    'f4-elektromagnetism': ('Elektromagnetism', '#6b3fb5', 'fys'),
+    'f4-elektromagnetism': ('Elektromagnetism', '#6b3fb5', ('fys', 'fys9')),
+    'p2-atomfysik':  ('Atomfysik', '#b8452e', 'fys9'),
+    'p3-energi':     ('Kraft, rörelse och energi', '#d0682a', 'fys9'),
+    'p4-universum':  ('Universum', '#24307a', 'fys9'),
     't1-teknik':     ('Design och teknikutveckling', '#2f6f6a', 'tek7'),
     't2-hallfasthet': ('Hållfasthet', '#8a5a2b', 'tek7'),
     't3-internet':   ('Internet och digital teknik', '#2a6f97', 'tek7'),
 }
 SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
         'bio':  ('9C Biologi', '9C – Biologi', 'biologi.html'),
+        'fys9': ('9C Fysik', '9C – Fysik', 'fysik9c.html'),
         'fys':  ('7B Fysik', '7B – Fysik', 'fysik.html'),
         'bio7': ('7B Biologi', '7B – Biologi', 'biologi7b.html'),
         'kemi7': ('7B Kemi', '7B – Kemi', 'kemi7b.html'),
@@ -61,7 +66,7 @@ SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
 # Sidor som ska ligga först i ett avsnitt (i denna ordning), övriga sorteras på filnamn
 PAGE_FIRST = {'07-grundkemi': ['00-det-har-ska-du-kunna.md', '07-laxforhor-grundkemi.md', '00-kemisakerhet.md']}
 
-CLASS = {'kemi': '9C', 'bio': '9C', 'fys': '7B', 'bio7': '7B', 'kemi7': '7B', 'tek7': '7B', 'kemi8': '8D', 'bio8': '8D'}
+CLASS = {'kemi': '9C', 'bio': '9C', 'fys9': '9C', 'fys': '7B', 'bio7': '7B', 'kemi7': '7B', 'tek7': '7B', 'kemi8': '8D', 'bio8': '8D'}
 SITE = '9C – Kemi'
 import hashlib as _h
 CSS_V = _h.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'style.css'), 'rb').read()).hexdigest()[:8]
@@ -358,7 +363,7 @@ def build():
                 continue
             lis = ''.join(f'<li><a href="{s["dir"]}/{p["file"]}">{html.escape(p["title"])}</a></li>' for p in s['pages'])
             cards += f'<section class="card" style="--c:{s["color"]}"><h2><a href="{s["dir"]}/index.html">{secname(s["name"])}</a></h2><ul>{lis}</ul></section>'
-        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten', 'bio7': 'biologiavsnitten', 'bio8': 'biologiavsnitten', 'kemi7': 'kemiavsnitten', 'tek7': 'teknikavsnitten'}[subj]
+        amne = {'kemi': 'kemiavsnitten', 'bio': 'biologiavsnitten', 'fys': 'fysikavsnitten', 'kemi8': 'kemiavsnitten', 'bio7': 'biologiavsnitten', 'bio8': 'biologiavsnitten', 'kemi7': 'kemiavsnitten', 'tek7': 'teknikavsnitten', 'fys9': 'fysikavsnitten'}[subj]
         if subj == 'kemi8':
             intro = ('<p class="lead">Här finns kemiavsnitten från 8D:s digitala anteckningsbok i OneNote, samlade som en webbplats. '
                      'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
@@ -366,6 +371,14 @@ def build():
                      '<p class="note">Filmerna från SLI och Begreppa kräver inloggning via skolan.</p>'
                      '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week" data-src="data/veckoplanering-8d.html" data-book="8d">Laddar veckans planering …</div>'
                      '<a href="k8-planering/01-veckoplanering.html">Hela veckoplaneringen →</a>' + gdoc_a('8d') + '</div>'
+                     '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
+        elif subj == 'fys9':
+            intro = ('<p class="lead">Här finns fysikavsnitten för 9C: elektromagnetism, atomfysik, kraft–rörelse–energi och universum. '
+                     'Välj ett avsnitt nedan eller i menyn. Byt ämne/klass uppe till vänster. '
+                     'Planering, RESONERA och UNDERSÖKA är gemensamma med kemi och biologi. Avsnittet om elektromagnetism är samma som för 7B.</p>'
+                     '<p class="note">Filmerna från Begreppa kräver inloggning via skolan.</p>'
+                     '<div class="week-box"><div class="veckoplanering" data-prefix="./" data-mode="week">Laddar veckans planering …</div>'
+                     '<a href="0-planering/01-veckoplanering.html">Hela veckoplaneringen →</a>' + gdoc_a('9c') + '</div>'
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         elif subj == 'tek7':
             intro = ('<p class="lead">Här finns teknikavsnitten för 7B. '

@@ -133,7 +133,7 @@
         const s = document.createElement("span"); s.className = "onenote-only"; s.title = "Finns i OneNote-anteckningsboken"; s.innerHTML = a.innerHTML; a.replaceWith(s);
       });
       // Rader utan länk i OneNote: länka om texten motsvarar en sidtitel eller rubrik på webbplatsen
-      const BOOKSUBJ = { "7b": ["fys", "bio7", "kemi7", "tek7"], "8d": ["kemi8", "bio8"], "9c": ["kemi", "bio"] };
+      const BOOKSUBJ = { "7b": ["fys", "bio7", "kemi7", "tek7"], "8d": ["kemi8", "bio8"], "9c": ["kemi", "bio", "fys9"] };
       const want = BOOKSUBJ[el.dataset.book] || BOOKSUBJ["9c"];
       const subjOf = {}; pages.forEach(p => { subjOf[p.dir] = [].concat(p.subj || []); });
       const okDir = d => (subjOf[d] || []).some(x => want.includes(x));
