@@ -261,3 +261,20 @@ html[data-subj="kemi8"] nav.side .d-07-grundkemi { order: 9; }
 .edit-btn{position:fixed;left:16px;bottom:16px;z-index:50;background:#24292f;color:#fff!important;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 .edit-btn[hidden]{display:none}
 .gdoc-link{margin:.2rem 0 .8rem;font-size:.85rem}.gdoc-link a{color:#8a94a0}.gdoc-link[hidden]{display:none}
+
+/* Kryssbara checklistor (assets/checklist.js) */
+ul.chk-list { list-style: none; padding-left: 0; }
+ul.chk-list > li { margin: .35rem 0; }
+.chk-item { display: flex; gap: .6rem; align-items: flex-start; cursor: pointer; padding: .35rem .5rem; border-radius: 8px; }
+.chk-item:hover { background: #f3f6f9; }
+.chk-item input { width: 1.2rem; height: 1.2rem; margin-top: .2rem; flex: none; accent-color: #2e7d32; cursor: pointer; }
+li.chk-done > .chk-item { color: #5f6b73; }
+.chk-prog { font-size: .8rem; font-weight: 600; color: #6b7780; background: #eef2f5; border-radius: 999px; padding: .1rem .55rem; margin-left: .6rem; vertical-align: middle; }
+.chk-prog.chk-all { background: #e3f3e5; color: #2e7d32; }
+.chk-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; background: #f6faf6; border: 1px solid #cfe3d1; border-radius: 10px; padding: .6rem .9rem; margin: .2rem 0 1.2rem; }
+.chk-total { font-weight: 700; color: #2e7d32; }
+.chk-meter { flex: 1 1 120px; max-width: 260px; height: 10px; background: #e0e7e1; border-radius: 999px; overflow: hidden; }
+.chk-meter span { display: block; height: 100%; width: 0; background: #43a047; transition: width .25s; }
+.chk-reset { font: inherit; font-size: .85rem; padding: .25rem .7rem; border-radius: 8px; border: 1px solid #b0bec5; background: #fff; cursor: pointer; }
+.chk-note { font-size: .8rem; color: #6b7780; }
+@media print { .chk-bar, .chk-reset { display: none; } }

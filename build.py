@@ -227,6 +227,7 @@ def md(text):
         text = strip_ai(text)
     text = re.sub(r'<!--LAX ([\w ]+)-->', lambda m: lax_block(m.group(1).split()), text)
     text = re.sub(r'<!--APP ([\w ]+)-->', lambda m: app_block(m.group(1).split()), text)
+    text = text.replace('<!--CHECKLIST-->', '<script src="../assets/checklist.js" defer></script>')
     text = re.sub(r'(\.\./assets/[\w.-]+\.(?:js|css))', r'\1?v='+ASSET_V, text)
     text = fix_lists(text)
     text = re.sub(r'<details>', '<details markdown="1">', text)

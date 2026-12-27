@@ -96,3 +96,5 @@ Träna också med läxförhören och AI-läxförhören längst ned på sidan.
 ## Interaktiva övningar
 
 <!--APP periodiska jonbildning molekyl organisk-->
+
+<!--CHECKLIST-->
