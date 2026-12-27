@@ -306,7 +306,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj=('
 {body}
 </main></div>
 <script>(function(){{try{{var q=location.search;if(/[?&]redigera=av/.test(q))localStorage.removeItem("no9c-edit");else if(/[?&]redigera\\b/.test(q))localStorage.setItem("no9c-edit","1");if(localStorage.getItem("no9c-edit")==="1")document.querySelectorAll(".edit-btn,.gdoc-link").forEach(function(e){{e.hidden=false}})}}catch(e){{}}}})()</script>
-<footer>Egen sammanställning{' för ' + klass if klass else ''}, läsåret 2026/27. Läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.<br><b>Alla bilder och animeringar är genererade med AI.</b> Inga cookies – <a href="{prefix}om-webbplatsen.html">om webbplatsen och vad som sparas</a>.</footer>
+<footer>Egen sammanställning{' för ' + klass if klass else ''}, läsåret 2026/27. Läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.<br><b>Bilder och animeringar är genererade med AI om inget annat anges.</b> Inga cookies – <a href="{prefix}om-webbplatsen.html">om webbplatsen och vad som sparas</a>.</footer>
 </body></html>'''
 
 

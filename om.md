@@ -2,9 +2,11 @@
 
 Webbplatsen är en egen sammanställning av undervisningen i NO och teknik för klasserna 9C, 8D och 7B. Texterna bygger på lärarens anteckningar i OneNote och på Skolverkets kursplaner (Lgr22). Läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här – i stället finns sidhänvisningar och länkar.
 
-## Bilder och animeringar
+## Bilder, animeringar och filmer
 
-**Alla bilder, figurer och animeringar på webbplatsen är genererade med AI** (Claude från Anthropic). Det gäller även ikonerna för läroböckerna. Inga fotografier av personer och inga bilder från läroböcker eller andra webbplatser används.
+**Bilder och animeringar på webbplatsen är genererade med AI, om inget annat anges.** Bilder från läroböcker och andra webbplatser används inte. Egna fotografier märks som egna.
+
+En del filmer är lärarens egna och ligger på YouTube. Andra filmer kommer från till exempel Begreppa, Studi och Binogi.
 
 ## Sparas något på din dator?
 
