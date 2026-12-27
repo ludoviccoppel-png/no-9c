@@ -29,7 +29,7 @@ Uppgifterna finns bara i den webbläsare du använder och kan inte läsas av lä
 <script>
 document.getElementById('clear-ls').addEventListener('click',function(){
   if(!confirm('Ta bort alla kryss och inställningar som den här webbplatsen har sparat i webbläsaren?'))return;
-  var n=0;try{Object.keys(localStorage).forEach(function(k){if(/^(chk:|no9c-|lu-)/.test(k)){localStorage.removeItem(k);n++}})}catch(e){}
+  var n=0;try{Object.keys(localStorage).forEach(function(k){if(/^(chk:|no9c-|lu-|prov-fysik7-)/.test(k)){localStorage.removeItem(k);n++}})}catch(e){}
   document.getElementById('clear-msg').textContent='Klart – '+n+' sparade uppgifter togs bort.';
 });
 </script>

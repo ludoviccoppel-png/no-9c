@@ -71,11 +71,4 @@ Bocka av punkterna i listorna när du kan dem.
 
 <!--LAX kraft7 tryck7 varme7 el7-->
 
-<style>.chk li{list-style:none;margin-left:-1.2em}.chk input{margin-right:.5em;transform:scale(1.15);accent-color:#2a8ab0}.chk li.klar{color:#6b7a8c}</style>
-<script>
-(function(){var m=document.querySelector('main');if(!m)return;var k='prov-fysik7-';
-m.querySelectorAll('h2').forEach(function(h){var ul=h.nextElementSibling;while(ul&&ul.tagName!=='UL'&&ul.tagName!=='H2')ul=ul.nextElementSibling;if(!ul||ul.tagName!=='UL')return;ul.classList.add('chk');
-ul.querySelectorAll('li').forEach(function(li,i){var id=k+h.textContent.trim().slice(0,20)+i,c=document.createElement('input');c.type='checkbox';c.setAttribute('aria-label','Klar');try{c.checked=localStorage.getItem(id)==='1'}catch(e){}li.classList.toggle('klar',c.checked);c.onchange=function(){li.classList.toggle('klar',c.checked);try{localStorage.setItem(id,c.checked?'1':'0')}catch(e){}};li.insertBefore(c,li.firstChild)})});})();
-</script>
-
 <!--CHECKLIST-->

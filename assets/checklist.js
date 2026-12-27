@@ -7,6 +7,8 @@
   var OPT = 'no9c-chk-spara';
   function persist() { try { return localStorage.getItem(OPT) === '1'; } catch (e) { return false; } }
   function box() { return persist() ? localStorage : sessionStorage; }
+  // städa bort kryss som en äldre version av provsidan i fysik sparade utan att fråga
+  try { Object.keys(localStorage).forEach(function (k) { if (k.indexOf('prov-fysik7-') === 0) localStorage.removeItem(k); }); } catch (e) {}
   var saved = {};
   try { saved = JSON.parse(box().getItem(KEY) || '{}'); } catch (e) {}
   function store() { try { box().setItem(KEY, JSON.stringify(saved)); } catch (e) {} }
