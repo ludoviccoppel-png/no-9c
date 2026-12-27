@@ -26,3 +26,5 @@ title: Det här ska du kunna
 ## Träna
 
 - [Läxförhör – elektricitet och elektromagnetism](01-laxforhor.html) med svar
+
+<!--CHECKLIST-->

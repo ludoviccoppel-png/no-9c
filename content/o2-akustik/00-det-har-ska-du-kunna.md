@@ -21,3 +21,5 @@ title: Det här ska du kunna
 
 - [Uppgifter – akustik](05-uppgifter.html) med facit
 - [Interaktiv: lyssna på frekvens och amplitud](02-ljudvagor-och-ton.html)
+
+<!--CHECKLIST-->

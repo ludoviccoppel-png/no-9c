@@ -24,3 +24,5 @@ title: Det här ska du kunna
 
 - [Uppgifter – optik](08-uppgifter.html) med facit
 - [Interaktiv: reflektion och brytning](03-brytning-och-linser.html#prova-själv-reflektion-och-brytning)
+
+<!--CHECKLIST-->

@@ -77,3 +77,5 @@ Bocka av punkterna i listorna när du kan dem.
 m.querySelectorAll('h2').forEach(function(h){var ul=h.nextElementSibling;while(ul&&ul.tagName!=='UL'&&ul.tagName!=='H2')ul=ul.nextElementSibling;if(!ul||ul.tagName!=='UL')return;ul.classList.add('chk');
 ul.querySelectorAll('li').forEach(function(li,i){var id=k+h.textContent.trim().slice(0,20)+i,c=document.createElement('input');c.type='checkbox';c.setAttribute('aria-label','Klar');try{c.checked=localStorage.getItem(id)==='1'}catch(e){}li.classList.toggle('klar',c.checked);c.onchange=function(){li.classList.toggle('klar',c.checked);try{localStorage.setItem(id,c.checked?'1':'0')}catch(e){}};li.insertBefore(c,li.firstChild)})});})();
 </script>
+
+<!--CHECKLIST-->

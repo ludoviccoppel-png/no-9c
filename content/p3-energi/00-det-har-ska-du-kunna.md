@@ -24,3 +24,5 @@ Krafter och rörelse läste ni i åk 7. Repetera vid behov:
 - vad energikvalitet är
 - skillnaden mellan förnybara och icke-förnybara energikällor
 - hur jordens strålningsbalans och växthuseffekten fungerar, och hur sol och värme skapar väder och vind
+
+<!--CHECKLIST-->

@@ -108,3 +108,5 @@ Träna på människokroppen, och på att resonera och planera undersökningar in
 - Jag har tittat på filmerna och länkarna (Begreppa, UMO, 1177) för de områden jag känner mig osäker på.
 - Jag har förklarat några av punkterna här ovan högt för någon annan.
 - Jag har sovit ordentligt natten före provet.
+
+<!--CHECKLIST-->

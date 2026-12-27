@@ -90,3 +90,5 @@ Provet har två delar: flervalsfrågor där flera svar kan vara rätt, och öppn
 ## Träna med AI-läxförhör
 
 <!--LAX biologi9 resonera9 planera9-->
+
+<!--CHECKLIST-->

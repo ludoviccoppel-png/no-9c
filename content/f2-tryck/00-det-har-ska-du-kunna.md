@@ -37,3 +37,5 @@ title: Det här ska du kunna
 - AI-läxförhöret om tryck nedan: klicka på kortet, svara, få ditt svar bedömt och ställ följdfrågor.
 
 <!--LAX tryck7-->
+
+<!--CHECKLIST-->

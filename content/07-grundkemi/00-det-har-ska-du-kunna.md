@@ -40,3 +40,5 @@ title: Det här ska du kunna
 ## Träna
 
 - [Läxförhör grundkemi](07-laxforhor-grundkemi.html) – frågor med svar, som PDF och som AI-läxförhör
+
+<!--CHECKLIST-->

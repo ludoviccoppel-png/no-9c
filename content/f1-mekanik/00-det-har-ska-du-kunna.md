@@ -47,3 +47,5 @@ title: Det här ska du kunna
 - AI-läxförhöret nedan: klicka på kortet, svara, få ditt svar bedömt och ställ följdfrågor.
 
 <!--LAX kraft7-->
+
+<!--CHECKLIST-->

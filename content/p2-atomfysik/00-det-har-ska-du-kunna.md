@@ -24,3 +24,5 @@ title: Det här ska du kunna
 
 - [Läxförhör – atomfysik](01-laxforhor.html) med svar
 - [Uppgifter – atomsönderfall, fission och fusion](08-uppgifter.html) med facit
+
+<!--CHECKLIST-->

@@ -12,7 +12,16 @@
   function store() { try { box().setItem(KEY, JSON.stringify(saved)); } catch (e) {} }
   function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) | 0; } return 'h' + (h >>> 0).toString(36); }
   var lists = Array.prototype.filter.call(main.querySelectorAll('ul'), function (ul) {
-    return !ul.closest('details, nav, .bok-rad, .week-box, .bio-lax, .app-grid') && ul.parentElement.closest('ul') === null;
+    if (ul.closest('details, nav, .bok-rad, .week-box, .bio-lax, .app-grid') || ul.parentElement.closest('ul') !== null) return false;
+    var h = ul.previousElementSibling; while (h && !/^H[23]$/.test(h.tagName)) h = h.previousElementSibling;
+    if (h && /träna|repetera|material|lektion|centralt innehåll|bedöm|läs mer|länkar/i.test(h.textContent)) return false;
+    // listor som bara består av länkar är inte checklistor
+    var lis = Array.prototype.filter.call(ul.children, function (li) { return li.tagName === 'LI'; });
+    var linkOnly = lis.every(function (li) {
+      var t = li.textContent.replace(/\s+/g, ''), a = Array.prototype.reduce.call(li.querySelectorAll('a'), function (n, x) { return n + x.textContent.replace(/\s+/g, '').length; }, 0);
+      return t.length && a / t.length > 0.6;
+    });
+    return !linkOnly;
   });
   var all = [];
   lists.forEach(function (ul) {
