@@ -12,16 +12,18 @@ En del filmer är lärarens egna och ligger på YouTube. Andra filmer kommer fr�
 
 Webbplatsen använder **inga cookies** och ingen statistik eller spårning. Inget du gör här skickas till någon server, och ingenting kopplas till ditt namn.
 
-Däremot sparas några små uppgifter i din webbläsare med tekniken **localStorage**, för att de funktioner du själv använder ska komma ihåg dina val:
+Däremot sparas några små uppgifter i din webbläsare med tekniken **localStorage**:
 
-| Vad | Varför |
-|---|---|
-| Valt ämne och klass | så att menyn visar rätt ämne nästa gång |
-| Kryss i checklistor (t.ex. *Prov kemi åk 9*) | så att dina kryss finns kvar när du kommer tillbaka |
-| Uppläsningens hastighet och röst (*Lyssna*) | så att du slipper ställa in dem varje gång |
-| Lärarens redigeringsläge | visar redigeringsknappar för läraren |
+| Vad | När | Varför |
+|---|---|---|
+| Senast valda ämne och klass | automatiskt | så att menyn visar rätt ämne nästa gång |
+| Uppläsningens hastighet och röst (*Lyssna*) | när du ändrar dem | så att du slipper ställa in dem varje gång |
+| Kryss i checklistor (t.ex. *Prov kemi åk 9*) – alltså vad du själv anger att du kan | **bara om du bockar i** *Spara mina kryss på den här datorn* | så att dina kryss finns kvar när du kommer tillbaka |
+| Lärarens redigeringsläge | bara för läraren | visar redigeringsknappar |
 
-Uppgifterna finns bara i den webbläsare du använder och kan inte läsas av läraren, skolan eller någon annan. De följer inte med till en annan dator. Eftersom de bara sparas för att du själv har valt en funktion behövs inget samtycke (9 kap. 28 § lagen om elektronisk kommunikation).
+Utan *Spara mina kryss* finns kryssen bara kvar tills du stänger fliken. Tar du bort bocken raderas alla sparade kryss.
+
+Uppgifterna finns bara i den webbläsare du använder och kan inte läsas av läraren, skolan eller någon annan. De skickas aldrig till någon server och följer inte med till en annan dator.
 
 <div class="chk-bar" style="margin-top:1rem"><button type="button" class="chk-reset" id="clear-ls">Rensa allt som webbplatsen har sparat i den här webbläsaren</button><span class="chk-note" id="clear-msg"></span></div>
 <script>

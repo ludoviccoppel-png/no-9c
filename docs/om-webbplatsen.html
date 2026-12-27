@@ -2,10 +2,10 @@
 <html lang="sv"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Om webbplatsen – NO</title>
-<link rel="stylesheet" href="style.css?v=216ed26e">
+<link rel="stylesheet" href="style.css?v=ea77dda7">
 <link rel="icon" href="img/favicon.svg">
 <script>var a=['kemi','bio','fys9','fys','bio7','kemi7','tek7','kemi8','bio8','fys8'],s=a[0];try{var t=localStorage.getItem('no9c-subj');if(a.indexOf(t)>=0)s=t}catch(e){};document.documentElement.setAttribute('data-subj',s)</script>
-<script src="assets/lasupp.js?v=3b40b18c" defer></script>
+<script src="assets/lasupp.js?v=e02f1997" defer></script>
 </head><body style="--c:#2b7bb9">
 <header class="top"><button class="menu" onclick="document.body.classList.toggle('navopen')" aria-label="Meny">☰</button><div class="subj-switch" role="tablist" aria-label="Välj ämne"><a class="sw-kemi" href="index.html" onclick="try{localStorage.setItem('no9c-subj','kemi')}catch(e){}">9C Kemi</a><a class="sw-bio" href="biologi.html" onclick="try{localStorage.setItem('no9c-subj','bio')}catch(e){}">9C Biologi</a><a class="sw-fys9" href="fysik9c.html" onclick="try{localStorage.setItem('no9c-subj','fys9')}catch(e){}">9C Fysik</a><a class="sw-fys" href="fysik.html" onclick="try{localStorage.setItem('no9c-subj','fys')}catch(e){}">7B Fysik</a><a class="sw-bio7" href="biologi7b.html" onclick="try{localStorage.setItem('no9c-subj','bio7')}catch(e){}">7B Biologi</a><a class="sw-kemi7" href="kemi7b.html" onclick="try{localStorage.setItem('no9c-subj','kemi7')}catch(e){}">7B Kemi</a><a class="sw-tek7" href="teknik7b.html" onclick="try{localStorage.setItem('no9c-subj','tek7')}catch(e){}">7B Teknik</a><a class="sw-kemi8" href="kemi8d.html" onclick="try{localStorage.setItem('no9c-subj','kemi8')}catch(e){}">8D Kemi</a><a class="sw-bio8" href="biologi8d.html" onclick="try{localStorage.setItem('no9c-subj','bio8')}catch(e){}">8D Biologi</a><a class="sw-fys8" href="fysik8d.html" onclick="try{localStorage.setItem('no9c-subj','fys8')}catch(e){}">8D Fysik</a></div></header>
 <div class="wrap"><nav class="side"><div class="subj-switch" role="tablist" aria-label="Välj ämne"><a class="sw-kemi" href="index.html" onclick="try{localStorage.setItem('no9c-subj','kemi')}catch(e){}">9C Kemi</a><a class="sw-bio" href="biologi.html" onclick="try{localStorage.setItem('no9c-subj','bio')}catch(e){}">9C Biologi</a><a class="sw-fys9" href="fysik9c.html" onclick="try{localStorage.setItem('no9c-subj','fys9')}catch(e){}">9C Fysik</a><a class="sw-fys" href="fysik.html" onclick="try{localStorage.setItem('no9c-subj','fys')}catch(e){}">7B Fysik</a><a class="sw-bio7" href="biologi7b.html" onclick="try{localStorage.setItem('no9c-subj','bio7')}catch(e){}">7B Biologi</a><a class="sw-kemi7" href="kemi7b.html" onclick="try{localStorage.setItem('no9c-subj','kemi7')}catch(e){}">7B Kemi</a><a class="sw-tek7" href="teknik7b.html" onclick="try{localStorage.setItem('no9c-subj','tek7')}catch(e){}">7B Teknik</a><a class="sw-kemi8" href="kemi8d.html" onclick="try{localStorage.setItem('no9c-subj','kemi8')}catch(e){}">8D Kemi</a><a class="sw-bio8" href="biologi8d.html" onclick="try{localStorage.setItem('no9c-subj','bio8')}catch(e){}">8D Biologi</a><a class="sw-fys8" href="fysik8d.html" onclick="try{localStorage.setItem('no9c-subj','fys8')}catch(e){}">8D Fysik</a></div>
@@ -349,34 +349,40 @@
 <p>En del filmer är lärarens egna och ligger på YouTube. Andra filmer kommer från till exempel Begreppa, Studi och Binogi.</p>
 <h2 id="sparas-något-på-din-dator">Sparas något på din dator?</h2>
 <p>Webbplatsen använder <strong>inga cookies</strong> och ingen statistik eller spårning. Inget du gör här skickas till någon server, och ingenting kopplas till ditt namn.</p>
-<p>Däremot sparas några små uppgifter i din webbläsare med tekniken <strong>localStorage</strong>, för att de funktioner du själv använder ska komma ihåg dina val:</p>
+<p>Däremot sparas några små uppgifter i din webbläsare med tekniken <strong>localStorage</strong>:</p>
 <table>
 <thead>
 <tr>
 <th>Vad</th>
+<th>När</th>
 <th>Varför</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Valt ämne och klass</td>
+<td>Senast valda ämne och klass</td>
+<td>automatiskt</td>
 <td>så att menyn visar rätt ämne nästa gång</td>
 </tr>
 <tr>
-<td>Kryss i checklistor (t.ex. <em>Prov kemi åk 9</em>)</td>
-<td>så att dina kryss finns kvar när du kommer tillbaka</td>
-</tr>
-<tr>
 <td>Uppläsningens hastighet och röst (<em>Lyssna</em>)</td>
+<td>när du ändrar dem</td>
 <td>så att du slipper ställa in dem varje gång</td>
 </tr>
 <tr>
+<td>Kryss i checklistor (t.ex. <em>Prov kemi åk 9</em>) – alltså vad du själv anger att du kan</td>
+<td><strong>bara om du bockar i</strong> <em>Spara mina kryss på den här datorn</em></td>
+<td>så att dina kryss finns kvar när du kommer tillbaka</td>
+</tr>
+<tr>
 <td>Lärarens redigeringsläge</td>
-<td>visar redigeringsknappar för läraren</td>
+<td>bara för läraren</td>
+<td>visar redigeringsknappar</td>
 </tr>
 </tbody>
 </table>
-<p>Uppgifterna finns bara i den webbläsare du använder och kan inte läsas av läraren, skolan eller någon annan. De följer inte med till en annan dator. Eftersom de bara sparas för att du själv har valt en funktion behövs inget samtycke (9 kap. 28 § lagen om elektronisk kommunikation).</p>
+<p>Utan <em>Spara mina kryss</em> finns kryssen bara kvar tills du stänger fliken. Tar du bort bocken raderas alla sparade kryss.</p>
+<p>Uppgifterna finns bara i den webbläsare du använder och kan inte läsas av läraren, skolan eller någon annan. De skickas aldrig till någon server och följer inte med till en annan dator.</p>
 <div class="chk-bar" style="margin-top:1rem"><button type="button" class="chk-reset" id="clear-ls">Rensa allt som webbplatsen har sparat i den här webbläsaren</button><span class="chk-note" id="clear-msg"></span></div>
 <script>
 document.getElementById('clear-ls').addEventListener('click',function(){

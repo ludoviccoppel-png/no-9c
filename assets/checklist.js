@@ -1,11 +1,15 @@
-/* Gör punktlistor till kryssrutor. Kryssen sparas bara i elevens egen webbläsare (localStorage). */
+/* Gör punktlistor till kryssrutor. Som standard finns kryssen bara kvar under besöket (sessionStorage).
+   Bara om eleven själv bockar i "Spara mina kryss" sparas de i webbläsaren (localStorage). */
 (function () {
   var main = document.querySelector('main');
   if (!main) return;
   var KEY = 'chk:' + location.pathname.replace(/\/index\.html$/, '/');
+  var OPT = 'no9c-chk-spara';
+  function persist() { try { return localStorage.getItem(OPT) === '1'; } catch (e) { return false; } }
+  function box() { return persist() ? localStorage : sessionStorage; }
   var saved = {};
-  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
-  function store() { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {} }
+  try { saved = JSON.parse(box().getItem(KEY) || '{}'); } catch (e) {}
+  function store() { try { box().setItem(KEY, JSON.stringify(saved)); } catch (e) {} }
   function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) | 0; } return 'h' + (h >>> 0).toString(36); }
   var lists = Array.prototype.filter.call(main.querySelectorAll('ul'), function (ul) {
     return !ul.closest('details, nav, .bok-rad, .week-box, .bio-lax, .app-grid') && ul.parentElement.closest('ul') === null;
@@ -34,9 +38,29 @@
   if (!all.length) return;
   var bar = document.createElement('div'); bar.className = 'chk-bar';
   bar.innerHTML = '<span class="chk-total"></span><span class="chk-meter"><span></span></span>' +
+    '<label class="chk-save"><input type="checkbox"> Spara mina kryss på den här datorn</label>' +
     '<button type="button" class="chk-reset">Rensa mina kryss</button>' +
-    '<span class="chk-note">Kryssen sparas bara på den här datorn.</span>';
+    '<span class="chk-note"></span>';
   var h1 = main.querySelector('h1'); (h1 ? h1.nextSibling : main.firstChild) && main.insertBefore(bar, h1 ? h1.nextSibling : main.firstChild);
+  var sv = bar.querySelector('.chk-save input'), note = bar.querySelector('.chk-note');
+  function noteText() {
+    note.innerHTML = sv.checked
+      ? 'Dina kryss – alltså vad du säger att du kan – sparas i den här webbläsaren tills du tar bort dem. Ingen annan kan se dem. <a href="' + (document.querySelector('footer a') || {}).getAttribute('href') + '">Läs mer</a>'
+      : 'Kryssen finns bara kvar tills du stänger fliken. Bocka i rutan om du vill att datorn ska komma ihåg dem.';
+  }
+  sv.checked = persist();
+  sv.addEventListener('change', function () {
+    try {
+      if (sv.checked) { localStorage.setItem(OPT, '1'); localStorage.setItem(KEY, JSON.stringify(saved)); sessionStorage.removeItem(KEY); }
+      else {
+        localStorage.removeItem(OPT);
+        Object.keys(localStorage).forEach(function (k) { if (k.indexOf('chk:') === 0) localStorage.removeItem(k); });
+        sessionStorage.setItem(KEY, JSON.stringify(saved));
+      }
+    } catch (e) {}
+    noteText();
+  });
+  noteText();
   bar.querySelector('.chk-reset').addEventListener('click', function () {
     if (!confirm('Ta bort alla dina kryss på den här sidan?')) return;
     saved = {}; store(); all.forEach(function (o) { o.cb.checked = false; o.cb.closest('li').classList.remove('chk-done'); }); update();
