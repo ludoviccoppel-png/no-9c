@@ -3,7 +3,7 @@ name: Bygg sajten
 on:
   push:
     branches: [main]
-    paths: ['content/**', 'build.py', 'style.css', 'assets/**', 'img/**', 'pdf/**']
+    paths: ['content/**', 'build.py', 'style.css', 'assets/**', 'img/**', 'pdf/**', 'om.md']
   workflow_dispatch:
 permissions:
   contents: write

@@ -306,7 +306,7 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj=('
 {body}
 </main></div>
 <script>(function(){{try{{var q=location.search;if(/[?&]redigera=av/.test(q))localStorage.removeItem("no9c-edit");else if(/[?&]redigera\\b/.test(q))localStorage.setItem("no9c-edit","1");if(localStorage.getItem("no9c-edit")==="1")document.querySelectorAll(".edit-btn,.gdoc-link").forEach(function(e){{e.hidden=false}})}}catch(e){{}}}})()</script>
-<footer>Egen sammanställning{' för ' + klass if klass else ''}, läsåret 2026/27. Texter och bilder är skrivna och ritade för den här sidan; läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.</footer>
+<footer>Egen sammanställning{' för ' + klass if klass else ''}, läsåret 2026/27. Läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.<br><b>Alla bilder och animeringar är genererade med AI.</b> Inga cookies – <a href="{prefix}om-webbplatsen.html">om webbplatsen och vad som sparas</a>.</footer>
 </body></html>'''
 
 
@@ -426,6 +426,9 @@ def build():
                      '<script src="assets/planering.js?v=' + ASSET_V + '"></script>')
         open(os.path.join(OUT, fname), 'w', encoding='utf-8').write(
             page(site, intro + f'<div class="cards">{cards}</div>', nav(secs, prefix=''), prefix='', subj=subj).replace('<h1>', '<h1 class="hero">'))
+    om = open(os.path.join(ROOT, 'om.md'), encoding='utf-8').read()
+    open(os.path.join(OUT, 'om-webbplatsen.html'), 'w', encoding='utf-8').write(
+        page('Om webbplatsen', md(om), nav(secs, prefix=''), prefix='', subj=tuple(SUBJ)))
     total = sum(len(s['pages']) for s in secs)
     print(f'Byggt: {total} sidor i {len(secs)} avsnitt -> {OUT}')
 
