@@ -1,7 +1,9 @@
 ---
 title: Lösningar och blandningar
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_kemi.svg" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 58–64 (Blandningar)</span></div><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/kemi/blandningar-separation-och-analys/blandningar-uppslamningar-och-emulsioner" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Blandningar, uppslamningar och emulsioner</b><br>Begreppa</span></a><a class="bok bok## Rena ämnen och blandningar
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_kemi.svg" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 58–64 (Blandningar)</span></div><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/kemi/blandningar-separation-och-analys/blandningar-uppslamningar-och-emulsioner" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Blandningar, uppslamningar och emulsioner</b><br>Begreppa</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/kemi/blandningar-separation-och-analys/losningar" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Lösningar</b><br>Begreppa</span></a></div>
+
+## Rena ämnen och blandningar
 
 När man undersöker vilka egenskaper ett ämne har måste ämnet vara **rent**. Ett **rent ämne** innehåller bara ett slags byggstenar – antingen ett grundämne eller en kemisk förening. Rent järn består bara av järnatomer, och rent vatten består bara av vattenmolekyler.
 
@@ -100,10 +102,6 @@ Ett ämne som löser upp ett annat ämne kallas **lösningsmedel**. Vatten är d
 - **Koncentration** – hur mycket löst ämne det finns i en viss mängd lösning. Mycket löst ämne ger en *koncentrerad* lösning, lite ger en *utspädd*.
 - **Lika löser lika** – polära ämnen (socker, salt) löser sig i vatten, opolära (fett, olja) i opolära lösningsmedel som bensin.
 - **Legering** – en blandning av sammansmälta metaller, t.ex. brons och mässing.
-
-Läs mer: [naturvetenskap.se – blandningar](https://naturvetenskap.se/kemi/hogstadiekemi/blandningar/)
-
- **Lika löser lika** – polära ämnen (socker, salt) löser sig i vatten, opolära (fett, olja) i opolära lösningsmedel som bensin.
 
 Läs mer: [naturvetenskap.se – blandningar](https://naturvetenskap.se/kemi/hogstadiekemi/blandningar/)
 
