@@ -9,6 +9,26 @@ De vanligaste organiska syrorna har en **karboxylgrupp** (–COOH): en kolatom m
 
 ![Karboxylsyror](../img/org_syror.svg)
 
+## Varför är karboxylsyror syror?
+
+När karboxylsyran kommer i kontakt med vatten, är bindningen till vätet så svag att vätekärnan kan lossna.
+
+- Vätekärnan lämnar kvar sin elektron hos syret.
+- Vätekärnan H⁺ kallas nu för en **vätejon** eller **proton**.
+- Eftersom lösningen nu innehåller fria vätejoner blir den **sur**.
+
+<p style="font-size:1.3rem;font-family:Georgia,serif;margin:.6rem 0 .6rem 1rem">CH₃COOH → CH₃COO⁻ + H⁺</p>
+
+Karboxylsyror är **svaga syror** och alla molekyler lämnar inte ifrån sig en vätejon (samtidigt).
+
+<div markdown="1" style="border:1px solid #c9b8e0;border-left:5px solid #8e44ad;background:#faf7fd;border-radius:10px;padding:.8rem 1.1rem;margin:1.2rem 0">
+
+### 🔍 Stark eller svag syra?
+
+I en **stark syra**, till exempel saltsyra (HCl), släpper i stort sett varenda molekyl sin vätejon. I en **svag syra** som ättiksyra gör bara ungefär en molekyl av hundra det – resten är hela ättiksyramolekyler. Därför är ättika mycket mindre frätande än saltsyra med samma koncentration, fast båda smakar surt. Det är bara väteatomen i karboxylgruppen som kan lossna – väteatomerna som sitter på kolatomerna sitter kvar.
+
+</div>
+
 ## Alkoholer kan bli syror
 
 Står en flaska vin öppen länge blir vinet surt: etanolen reagerar med syret i luften och det bildas **ättiksyra**. På samma sätt kan andra alkoholer bli syror.
