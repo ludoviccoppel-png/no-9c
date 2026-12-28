@@ -50,6 +50,25 @@ Det går mycket långsamt när en alkohol och en syra blir till en ester. För a
 
 **En katalysator får en reaktion att gå snabbare utan att själv förändras.**
 
+## Testa dig själv
+
+Försök svara själv först. Klicka sedan på frågan för att se ett förslag på svar.
+
+### Estrar
+
+<details><summary>1) Vilka två sorters ämnen reagerar när en ester bildas?</summary>En alkohol och en syra.</details>
+<details><summary>2) Vilket ämne bildas också, förutom estern?</summary>Vatten.</details>
+<details><summary>3) Ge tre exempel på vad estrar används till.</summary>Parfymer, smakämnen i läsk och godis, lösningsmedel i färg, lack och lim.</details>
+<details><summary>4) Hur kan ett äpple smaka päron?</summary>Doften påverkar smaken mycket. Luktar du på ett päron medan du äter äpplet känner du päronets estrar.</details>
+<details><summary>5) Vilka ämnen behövs för att göra en ester som luktar banan?</summary>Butanol och ättiksyra.</details>
+<details><summary>6) Varför smakar en skumbanan annorlunda än en riktig banan?</summary>Skumbananen smaksätts med en enda ester. En riktig banan innehåller många estrar och andra ämnen som tillsammans ger smaken.</details>
+<details><summary>7) Vad bildas när etanol reagerar med ättiksyra, och vad används ämnet till?</summary>Etylacetat och vatten. Etylacetat är ett vanligt lösningsmedel i färger, lacker och lim.</details>
+<details><summary>8) Vilka tre ämnen finns i Salubrin, och vilket ger doften?</summary>Ättiksyra, etanol och etylacetat. Det är etylacetat som ger doften.</details>
+<details><summary>9) Vad bildas när glycerol reagerar med fettsyror?</summary>Fett. Fett är estrar av glycerol och fettsyror.</details>
+<details><summary>10) Nitroglycerin är en ester. Av vilken alkohol och vilken syra?</summary>Glycerol och salpetersyra.</details>
+<details><summary>11) Vad är en katalysator? Vilken katalysator används när man gör estrar?</summary>Ett ämne som får en reaktion att gå snabbare utan att själv förändras. Svavelsyra.</details>
+<details><summary>12) Hur skiljer man estern från svavelsyran efteråt?</summary>Genom destillation.</details>
+
 ## Interaktiv övning
 
 Träna på strukturformler för alkoholer, organiska syror och estrar.

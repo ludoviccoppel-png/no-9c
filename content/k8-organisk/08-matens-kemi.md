@@ -104,3 +104,41 @@ Proteiner som upphettas stelnar. Det beror på att kedjor av aminosyror fastnar 
 Det kan vara farligt med kroppstemperaturer på över 40 °C. Då finns det risk att viktiga proteiner i kroppen förstörs.
 
 Förr kallades proteiner för äggviteämnen. Äggvita är nämligen speciellt rikt på protein. När du steker ett ägg ser du hur proteinet koagulerar (stelnar).
+
+## Testa dig själv
+
+Försök svara själv först. Klicka sedan på frågan för att se ett förslag på svar.
+
+### Energi
+
+<details><summary>1) Varifrån kommer energin i maten ursprungligen?</summary>Från solen. Växterna fångar den vid fotosyntesen.</details>
+<details><summary>2) Skriv fotosyntesen och cellandningen med ord.</summary>Fotosyntes: vatten + koldioxid + solenergi → glukos + syrgas. Cellandning: socker + syrgas → vatten + koldioxid + energi.</details>
+
+### Kolhydrater
+
+<details><summary>3) Vad är en monosackarid, en disackarid och en polysackarid? Ge ett exempel på varje.</summary>En, två respektive många sockerringar. T.ex. glukos, sackaros (eller laktos), stärkelse (eller cellulosa).</details>
+<details><summary>4) Glukos och fruktos är isomerer. Vad betyder det?</summary>De har samma molekylformel (C₆H₁₂O₆) men olika strukturformel.</details>
+<details><summary>5) Vilka två monosackarider bygger upp vanligt socker (sackaros)?</summary>Glukos och fruktos.</details>
+<details><summary>6) Vad använder växterna stärkelse och cellulosa till?</summary>Stärkelse är energireserv. Cellulosa är växternas skelett.</details>
+<details><summary>7) Varför kallas cellulosa för kostfiber, och varför ger den långsamma kolhydrater?</summary>Vi kan inte bryta ned cellulosa, men den är bra för tarmen. Den bromsar spjälkningen av stärkelse, så sockret går långsammare ut i blodet.</details>
+<details><summary>8) Varför måste blodet alltid innehålla druvsocker?</summary>Hjärnan och cellerna behöver ständigt glukos som bränsle.</details>
+
+### Fetter
+
+<details><summary>9) Vilket näringsämne innehåller mest energi?</summary>Fett – mer än dubbelt så mycket som kolhydrat eller protein.</details>
+<details><summary>10) Ge tre uppgifter som fettet i kroppen har.</summary>Energireserv, håller kvar värmen och skyddar mot slag och stötar. Dessutom behövs fett för vissa vitaminer och för att bygga nya celler.</details>
+<details><summary>11) Varför är många frön, t.ex. nötter, rika på fett?</summary>Energin i fröet ska räcka tills den nya växten kan börja med fotosyntes.</details>
+<details><summary>12) Vilken alkohol finns alltid i fett, och hur många OH-grupper har den?</summary>Glycerol, med tre OH-grupper.</details>
+<details><summary>13) Vad är skillnaden mellan mättade, omättade och fleromättade fettsyror? Ge ett exempel på varje.</summary>Mättad: bara enkelbindningar (stearinsyra). Omättad: en dubbelbindning (oljesyra). Fleromättad: flera dubbelbindningar (linolsyra).</details>
+<details><summary>14) Varför rekommenderas omättat fett framför mättat?</summary>Mycket mättat fett anses öka kolesterolet i blodet, som ökar risken för hjärt- och kärlsjukdomar. Omättat fett sänker kolesterolhalten.</details>
+<details><summary>15) Vad är härdat fett, och varför är det kritiserat?</summary>Omättat fett som fått reagera med väte så att dubbelbindningarna försvinner och det blir fast. Det blir onyttigare och vid delvis härdning bildas transfetter.</details>
+
+### Proteiner
+
+<details><summary>16) Ge tre exempel på vad proteiner gör i kroppen.</summary>Byggnadsmaterial (muskler, hud, hår, naglar), enzymer, hormoner, antikroppar.</details>
+<details><summary>17) Vad är proteiner uppbyggda av, och hur många sorter finns det?</summary>Aminosyror. Det finns 20 olika.</details>
+<details><summary>18) Vilket grundämne finns i proteiner men inte i kolhydrater och fetter?</summary>Kväve.</details>
+<details><summary>19) Vad betyder att en aminosyra är essentiell?</summary>Kroppen kan inte tillverka den själv, så den måste finnas i maten.</details>
+<details><summary>20) Vad händer med proteinet när du steker ett ägg?</summary>Proteinet koagulerar: kedjorna av aminosyror fastnar i varandra, ändrar form och stelnar.</details>
+<details><summary>21) Varför är feber över 40 °C farligt?</summary>Viktiga proteiner i kroppen kan förstöras.</details>
+
