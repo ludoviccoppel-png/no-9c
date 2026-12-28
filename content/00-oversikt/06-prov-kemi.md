@@ -3,13 +3,13 @@ title: Prov kemi åk 9
 ---
 <div class="bok-rad"><a class="bok bok-form" href="../pdf/joner-och-periodiska-systemet-tabeller.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">🧂</span><span><b>Joner och periodiska systemet (tabeller)</b><br>Det här får du ha med på provet</span></a></div>
 
-Provet handlar om teori, begrepp och förklaringsmodeller i kemi. Det har två delar: flervalsfrågor där flera påståenden kan stämma, och öppna frågor där du förklarar med hela meningar och kemiska begrepp. Du får använda periodiska systemet och [tabellerna över joner, syror och baser](../06-salter/06-joner-och-periodiska-systemet.html).
+Provet handlar om teori, begrepp och förklaringsmodeller i kemi: periodiska systemet och kemisk bindning, kemiska reaktioner, syror och baser, vatten och organisk kemi (med estrar och matens kemi) samt salter. Det har två delar: flervalsfrågor där flera påståenden kan stämma, och öppna frågor där du förklarar med hela meningar och kemiska begrepp. Du får använda periodiska systemet och [tabellerna över joner, syror och baser](../06-salter/06-joner-och-periodiska-systemet.html).
 
 Träna också med läxförhören och AI-läxförhören längst ned på sidan.
 
 ## Atomen och periodiska systemet
 
-**Material:** [Sammanfattning](../01-periodiska/02-sammanfattning.html) · [1. Atomen](../01-periodiska/03-atomen.html) · [2. Periodiska systemet](../01-periodiska/04-periodiska-systemet.html) · [Läxförhör periodiska systemet och kemisk bindning](../01-periodiska/01-laxforhor.html)
+**Material:** [Sammanfattning](../01-periodiska/02-sammanfattning.html) · [Atomen](../01-periodiska/03-atomen.html) · [Periodiska systemet](../01-periodiska/04-periodiska-systemet.html) · [Läxförhör periodiska systemet och kemisk bindning](../01-periodiska/01-laxforhor.html)
 
 - Jag kan beskriva hur en atom är uppbyggd och vilken laddning protoner, neutroner och elektroner har.
 - Jag kan förklara vad atomnummer och masstal betyder, och vad isotoper är.
@@ -21,7 +21,7 @@ Träna också med läxförhören och AI-läxförhören längst ned på sidan.
 
 ## Kemisk bindning och joner
 
-**Material:** [3. Kemisk bindning](../01-periodiska/05-kemisk-bindning.html) · [Surt och basiskt beror på joner](../03-syror/04-surt-och-basiskt.html) · [Läxförhör salter](../06-salter/01-laxforhor.html)
+**Material:** [Kemisk bindning](../01-periodiska/05-kemisk-bindning.html) · [Surt och basiskt beror på joner](../03-syror/04-surt-och-basiskt.html) · [Läxförhör salter](../06-salter/01-laxforhor.html)
 
 - Jag kan förklara hur en atom blir en positiv eller negativ jon.
 - Jag kan förklara vad en sammansatt jon är och ge exempel, till exempel sulfatjonen.
@@ -49,29 +49,44 @@ Träna också med läxförhören och AI-läxförhören längst ned på sidan.
 
 ## Vatten och lösningar
 
-**Material:** [Vatten, vätebindning och partikelmodell](../05-vatten/01-vatten.html) · [3. Identifiering och löslighet](../06-salter/05b-identifiering-och-loslighet.html)
+**Material:** [Vatten, vätebindning och partikelmodell](../05-vatten/01-vatten.html) · [Lösningar och blandningar](../07-grundkemi/05-losningar-blandningar.html) · [Identifiering och löslighet](../06-salter/05b-identifiering-och-loslighet.html) · [Repetitionshäfte (PDF)](../pdf/repetition-vatten-och-organisk-kemi.pdf)
 
 - Jag kan förklara varför vattenmolekylen är en dipol och vad vätebindningar är.
 - Jag kan förklara vattnets egenskaper: hög kokpunkt, is flyter, ytspänning.
 - Jag kan förklara varför salt och socker löser sig i vatten men inte olja (lika löser lika).
-- Jag kan skilja på lösning, slamning och emulsion, och på utspädd, koncentrerad och mättad lösning.
+- Jag kan skilja på lösning, uppslamning och emulsion, och på utspädd, koncentrerad och mättad lösning.
+- Jag kan förklara vad en legering är och ge exempel, till exempel brons, mässing och stål.
 - Jag vet att fasta ämnen oftast löser sig bättre i varmt vatten och gaser bättre i kallt.
 
 ## Organisk kemi
 
-**Material:** [Organisk kemi](../05-vatten/02-organisk-kemi.html)
+**Material:** [Organisk kemi](../05-vatten/02-organisk-kemi.html) · [Estrar](../05-vatten/03-estrar.html) · [Matens kemi](../05-vatten/04-matens-kemi.html) · [Repetitionshäfte (PDF)](../pdf/repetition-vatten-och-organisk-kemi.pdf)
 
 - Jag vet att en kolatom alltid bildar fyra bindningar och kan rita strukturformler för enkla kolväten.
 - Jag kan förklara vad isomerer är, till exempel butan och isobutan.
 - Jag kan förklara skillnaden mellan mättade och omättade kolväten (enkel-, dubbel- och trippelbindning).
 - Jag kan känna igen alkoholer på hydroxylgruppen (–OH) och organiska syror på karboxylgruppen (–COOH).
 - Jag kan förklara hur en alkohol kan bli en organisk syra, till exempel etanol → ättiksyra.
+- Jag kan förklara varför karboxylsyror är sura (vätejonen lossnar) och varför de räknas som svaga syror.
 - Jag kan förklara varför alkoholer och organiska syror har högre kokpunkt än alkaner av samma storlek.
 - Jag kan förklara varför korta alkoholer löser sig i vatten men långa kolkedjor inte gör det (lika löser lika).
 
+## Estrar och matens kemi
+
+**Material:** [Estrar](../05-vatten/03-estrar.html) · [Matens kemi](../05-vatten/04-matens-kemi.html)
+
+- Jag vet att en ester bildas när en alkohol och en syra reagerar, och att det då också bildas vatten.
+- Jag kan ge exempel på vad estrar används till: dofter och smakämnen, lösningsmedel (etylacetat) och fett.
+- Jag kan förklara vad en katalysator är, till exempel svavelsyra när man gör estrar.
+- Jag kan förklara hur energin i maten kommer från solen via fotosyntesen och frigörs vid cellandningen.
+- Jag kan skilja på monosackarider, disackarider och polysackarider och ge exempel (glukos, sackaros, stärkelse, cellulosa).
+- Jag kan förklara att fett är estrar av glycerol och fettsyror, och skillnaden mellan mättade, omättade och fleromättade fettsyror.
+- Jag kan förklara varför omättat fett rekommenderas och vad härdat fett och transfetter är.
+- Jag vet att proteiner är byggda av aminosyror, innehåller kväve och kan koagulera vid upphettning.
+
 ## Salter
 
-**Material:** [Sammanfattning – salter](../06-salter/02-sammanfattning.html) · [1. Salter består av joner](../06-salter/04-salter-bestar-av-joner.html) · [2. Framställning av salter](../06-salter/05-framstallning-av-salter.html) · [Joner och periodiska systemet](../06-salter/06-joner-och-periodiska-systemet.html)
+**Material:** [Sammanfattning – salter](../06-salter/02-sammanfattning.html) · [Salter består av joner](../06-salter/04-salter-bestar-av-joner.html) · [Framställning av salter](../06-salter/05-framstallning-av-salter.html) · [Joner och periodiska systemet](../06-salter/06-joner-och-periodiska-systemet.html)
 
 - Jag kan förklara att salter består av positiva och negativa joner i en kristall, och varför saltet är oladdat.
 - Jag kan skriva formeln för ett salt med hjälp av jontabellerna, till exempel MgCl₂ och Na₂SO₄.
@@ -84,6 +99,7 @@ Träna också med läxförhören och AI-läxförhören längst ned på sidan.
 ## Inför provet
 
 - Jag har gått igenom läxförhören och kan svara på frågorna utan att titta.
+- Jag har gjort repetitionshäftet om vatten och organisk kemi och kollat mina svar mot ”Testa dig själv” på sidorna.
 - Jag har övat på att skriva formler för salter, balansera reaktionsformler och rita strukturformler.
 - Jag vet hur jontabellerna och periodiska systemet är upplagda, så att jag hittar snabbt i dem.
 - Jag vet att det kan finnas flera rätta svar på flervalsfrågorna.

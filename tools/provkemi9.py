@@ -1,9 +1,10 @@
 # Prov kemi åk 9 (9C) – genererar elevversion och facit som PDF (+ md för ev. publicering)
 import html
-R={'atom':'1) Periodiska systemet → 1. Atomen','ps':'1) → 2. Periodiska systemet','bind':'1) → 3. Kemisk bindning','sam1':'1) → Sammanfattning',
-   'reak':'2) Kemiska reaktioner','form':'2) → Reaktionsformler','syra':'3) Syror och baser','ph':'3) → pH visar hur surt det är','ind':'3) → Indikatorer',
-   'jon':'3) → Surt och basiskt beror på joner','bas':'3) → Baser bildar hydroxidjoner','vatten':'5) Vatten, vätebindning och partikelmodell','org':'5) → Organisk kemi',
-   'salt1':'6) → 1. Salter består av joner','salt2':'6) → 2. Framställning av salter','salt3':'6) → 3. Identifiering och löslighet','tab':'6) → Joner och periodiska systemet (tabellerna)'}
+R={'atom':'Periodiska systemet och kemisk bindning → Atomen','ps':'→ Periodiska systemet','bind':'→ Kemisk bindning','sam1':'→ Sammanfattning',
+   'reak':'Kemiska reaktioner','form':'→ Reaktionsformler','syra':'Syror och baser','ph':'→ pH visar hur surt det är','ind':'→ Indikatorer',
+   'jon':'→ Surt och basiskt beror på joner','bas':'→ Baser bildar hydroxidjoner','vatten':'Rep. Vatten och organisk kemi → Vatten, vätebindning och partikelmodell','org':'→ Organisk kemi',
+   'ester':'→ Estrar','mat':'→ Matens kemi','losn':'Grundkemi → Lösningar och blandningar',
+   'salt1':'Salter → Salter består av joner','salt2':'→ Framställning av salter','salt3':'→ Identifiering och löslighet','tab':'→ Joner och periodiska systemet (tabellerna)'}
 A=[
 ("Atomen. Vilka påståenden stämmer?",["Atomnumret talar om hur många protoner atomen har.","Neutronerna i atomkärnan är negativt laddade.","En natriumatom har 11 elektroner.","Valenselektronerna är elektronerna i det innersta skalet.","Alla atomer av samma grundämne har lika många neutroner."],"AC",
  "Neutroner är oladdade. Valenselektronerna sitter i det yttersta skalet. Atomer av samma grundämne har lika många protoner, men antalet neutroner kan variera (isotoper).",['atom','sam1']),
@@ -27,8 +28,12 @@ A=[
  "Eten har en dubbelbindning och är omättat. Alkoholer har en hydroxylgrupp (–OH) – karboxylgruppen finns i de organiska syrorna.",['org']),
 ("Salter. Vilka påståenden stämmer?",["Salter består av positiva och negativa joner.","Formeln för kalciumklorid är CaCl₂.","Salter av svavelsyra kallas nitrater.","Syra + metall → salt + vätgas.","En fast saltkristall leder elektrisk ström."],"ABD",
  "Svavelsyra ger sulfater, salpetersyra ger nitrater. Jonerna i en fast kristall sitter fast och kan inte röra sig – först när saltet löses i vatten leder lösningen ström.",['salt1','salt2','tab']),
-("Lösningar och identifiering av salter. Vilka påståenden stämmer?",["En lösning är genomskinlig, men den kan vara färgad.","I en slamning är jonerna jämnt fördelade i vätskan.","Lågfärgen kan avslöja vilken positiv jon ett salt innehåller.","Silvernitrat ger en vit fällning med kloridjoner.","Gaser löser sig bättre i varmt vatten än i kallt."],"ACD",
- "I en slamning svävar olösta bitar som sjunker eller flyter upp. Gaser löser sig bättre i kallt vatten – därför kan det bli syrebrist för fiskar när vattnet blir varmt.",['salt3']),
+("Lösningar och identifiering av salter. Vilka påståenden stämmer?",["En lösning är genomskinlig, men den kan vara färgad.","I en uppslamning är jonerna jämnt fördelade i vätskan.","Lågfärgen kan avslöja vilken positiv jon ett salt innehåller.","Silvernitrat ger en vit fällning med kloridjoner.","Gaser löser sig bättre i varmt vatten än i kallt."],"ACD",
+ "I en uppslamning svävar olösta bitar som sjunker eller flyter upp. Gaser löser sig bättre i kallt vatten – därför kan det bli syrebrist för fiskar när vattnet blir varmt.",['salt3','losn']),
+("Estrar. Vilka påståenden stämmer?",["En ester bildas när en alkohol och en syra reagerar.","När en ester bildas frigörs det också koldioxid.","Etylacetat är en ester som används som lösningsmedel i färg, lack och lim.","En katalysator förbrukas när den får en reaktion att gå snabbare.","Fett är estrar av glycerol och fettsyror."],"ACE",
+ "Förutom estern bildas vatten, inte koldioxid. En katalysator får reaktionen att gå snabbare utan att själv förbrukas eller förändras.",['ester']),
+("Matens kemi. Vilka påståenden stämmer?",["Glukos och fruktos är isomerer – samma molekylformel men olika struktur.","Stärkelse och cellulosa är disackarider.","Omättade fettsyror har minst en dubbelbindning mellan två kolatomer.","Proteiner innehåller kväve, till skillnad från kolhydrater och fett.","Fett innehåller mindre energi än samma mängd kolhydrat."],"ACD",
+ "Stärkelse och cellulosa är polysackarider (många sockerringar), sackaros och laktos är disackarider. Fett innehåller mer än dubbelt så mycket energi som samma mängd kolhydrat.",['mat']),
 ]
 B=[
 ("13. Atomer och joner (4 p)","Klor har atomnummer 17 och natrium har atomnummer 11.",None,[
@@ -49,6 +54,10 @@ B=[
 ("17. Neutralisation (3 p)","I en bägare finns saltsyra med några droppar BTB. Du droppar försiktigt i natriumhydroxid och rör om.",None,[
  ("Beskriv hur färgen ändras och förklara vad som händer med jonerna. Skriv också reaktionsformeln. (3 p)",
   "1 p: Färgen går från gul (sur) till grön (neutral, pH 7) och blir blå om man droppar i för mycket bas.<br>1 p: Vätejonerna från syran reagerar med hydroxidjonerna från basen och bildar vatten: H⁺ + OH⁻ → H₂O. Natrium- och kloridjonerna blir kvar i lösningen (natriumklorid).<br>1 p: HCl + NaOH → NaCl + H₂O (eller H⁺ + Cl⁻ + Na⁺ + OH⁻ → Na⁺ + Cl⁻ + H₂O).")],['ind','bas','salt2']),
+("18. Estrar och fett (3 p)","Fett är en ester. Matolja innehåller mycket omättade fettsyror, medan smör innehåller mycket mättade fettsyror.",None,[
+ ("a) Vilka två slags ämnen bildar en ester? Vilka ämnen bildar fett? (1 p)","1 p: En alkohol och en syra. Fett bildas av alkoholen glycerol och fettsyror (och det bildas vatten)."),
+ ("b) Förklara skillnaden mellan en mättad och en omättad fettsyra. Varför rekommenderas omättat fett framför mättat? (2 p)",
+  "1 p: En mättad fettsyra har bara enkelbindningar mellan kolatomerna. En omättad har en (eller flera) dubbelbindningar.<br>1 p: Mycket mättat fett anses höja halten kolesterol i blodet, vilket ökar risken för hjärt- och kärlsjukdomar. Omättat fett sänker kolesterolhalten.")],['ester','mat']),
 ]
 CSS='''body{font:11pt/1.45 Arial,sans-serif;color:#000;margin:0}h1{font-size:17pt;margin:0 0 .2em}h2{font-size:13pt;border-bottom:1px solid #999;margin-top:1.2em;break-after:avoid}
 .q{break-inside:avoid;margin:.8em 0}.q b.t{display:block;margin-bottom:.2em}ul{list-style:none;padding-left:1em;margin:.2em 0}li{margin:.1em 0}
@@ -57,9 +66,9 @@ CSS='''body{font:11pt/1.45 Arial,sans-serif;color:#000;margin:0}h1{font-size:17p
 def doc(facit):
     o=[f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body>',
        '<h1>Prov kemi åk 9'+(' – facit och bedömning' if facit else '')+'</h1>',
-       '<p class="intro">Periodiska systemet och kemisk bindning · Kemiska reaktioner · Syror och baser · Vatten och organisk kemi · Salter</p>']
+       '<p class="intro">Periodiska systemet och kemisk bindning · Kemiska reaktioner · Syror och baser · Vatten och organisk kemi · Estrar och matens kemi · Salter</p>']
     if not facit: o.append('<p>Namn: ______________________________ &nbsp; Klass: ________</p>')
-    o.append('<p class="intro">Provet har två delar och ger totalt 29 poäng. Du får använda periodiska systemet och tabellerna över joner, syror och baser.<br><b>Del A (12 poäng):</b> Flervalsfrågor. Varje fråga har 1–3 påståenden som stämmer. Kryssa i alla påståenden som du tycker stämmer. Du får 1 poäng om du har kryssat alla rätta och inga felaktiga, och 0,5 poäng om du har högst ett missat eller felaktigt kryss.<br><b>Del B (17 poäng):</b> Öppna frågor. Svara med hela meningar och använd kemiska begrepp.</p>')
+    o.append('<p class="intro">Provet har två delar och ger totalt 34 poäng. Du får använda periodiska systemet och tabellerna över joner, syror och baser.<br><b>Del A (14 poäng):</b> Flervalsfrågor. Varje fråga har 1–3 påståenden som stämmer. Kryssa i alla påståenden som du tycker stämmer. Du får 1 poäng om du har kryssat alla rätta och inga felaktiga, och 0,5 poäng om du har högst ett missat eller felaktigt kryss.<br><b>Del B (20 poäng):</b> Öppna frågor. Svara med hela meningar och använd kemiska begrepp.</p>')
     o.append('<h2>Del A – Flervalsfrågor</h2>')
     for n,(t,alts,rt,why,refs) in enumerate(A,1):
         lis=''.join(f'<li>{("✅" if L in rt else "❌") if facit else "☐"} {L}. {html.escape(a)}</li>' for L,a in zip('ABCDE',alts))
@@ -72,7 +81,7 @@ def doc(facit):
         for sq,a in subs:
             o.append(f'<div class="sub"><p>{sq}</p>'+(f'<div class="svar">{a}</div>' if facit else '<div class="box"></div>')+'</div>')
         if facit: o.append(f'<div class="ref">Läs: {" · ".join(R[r] for r in refs)}</div>')
-    if facit: o.append('<h2>Betygsgränser (förslag)</h2><p>Anpassa efter era vanliga gränser. Förslag: E ≈ 12 p, C ≈ 18 p, A ≈ 24 p, där en del av poängen för C och A bör komma från Del B.</p>')
+    if facit: o.append('<h2>Betygsgränser (förslag)</h2><p>Anpassa efter era vanliga gränser. Förslag: E ≈ 14 p, C ≈ 21 p, A ≈ 28 p, där en del av poängen för C och A bör komma från Del B.</p>')
     return '\n'.join(o)+'</body></html>'
 import random
 _rng=random.Random(9)
