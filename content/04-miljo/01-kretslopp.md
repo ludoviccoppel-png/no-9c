@@ -87,7 +87,4 @@ Det stora problemet i dag gäller **fosfor**. Vi bryter fosfatmalm i gruvor för
 
 ## Filmer (SLI, inloggning via skolan)
 
-- [Kolets kretslopp](https://sliplay.se/mediecenter-jarfalla/play/products/27-kolets-kretslopp)
-- [Kvävets kretslopp](https://sliplay.se/mediecenter-jarfalla/play/products/28-kvavets-kretslopp)
-- [Vattnets kretslopp](https://sliplay.se/mediecenter-jarfalla/play/products/26-vattnets-kretslopp)
-- [Fosforns kretslopp](https://sliplay.se/mediecenter-jarfalla/play/products/29-fosforns-kretslopp)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://sliplay.se/mediecenter-jarfalla/play/products/27-kolets-kretslopp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Kolets kretslopp</b><br>SLI</span></a><a class="bok bok-form bok-film" href="https://sliplay.se/mediecenter-jarfalla/play/products/28-kvavets-kretslopp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Kvävets kretslopp</b><br>SLI</span></a><a class="bok bok-form bok-film" href="https://sliplay.se/mediecenter-jarfalla/play/products/26-vattnets-kretslopp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vattnets kretslopp</b><br>SLI</span></a><a class="bok bok-form bok-film" href="https://sliplay.se/mediecenter-jarfalla/play/products/29-fosforns-kretslopp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Fosforns kretslopp</b><br>SLI</span></a></div>

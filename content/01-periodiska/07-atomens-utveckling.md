@@ -1,7 +1,7 @@
 ---
 title: Atomens utveckling
 ---
-> **Film:** [Atomens historia](https://app.begreppa.se/videos/kemi/atomen/atomens-historia-del-1)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/kemi/atomen/atomens-historia-del-1" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Atomens historia</b><br>Begreppa</span></a></div>
 
 Människor har i tusentals år funderat över vad allting är gjort av. Med tiden har vetenskapen tagit fram allt bättre **modeller** av materiens minsta delar – den värld som kallas **mikrokosmos**. Men gåtan är inte helt löst, och nya upptäckter görs fortfarande.
 

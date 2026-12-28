@@ -21,4 +21,4 @@ Att resonera utifrån flera perspektiv betyder att du tar upp flera olika konsek
 
 **Exempel:** Ett fiskeförbud på torsk gör att torskbeståndet kan återhämta sig (fördel). Samtidigt kan vi börja äta mer lax i stället, och då kan laxen i sin tur bli hotad (nackdel).
 
-▶ Film: [Förstå kunskapskraven: Att utveckla ett resonemang (YouTube)](https://www.youtube.com/watch?v=KxbabP0EBGk)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=KxbabP0EBGk" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Förstå kunskapskraven: Att utveckla ett resonemang</b><br>YouTube</span></a></div>

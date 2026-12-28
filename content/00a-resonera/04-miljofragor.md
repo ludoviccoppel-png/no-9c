@@ -6,7 +6,7 @@ title: Miljöfrågor (kemi)
 - Övergödning
 - Spridning och ackumulering av miljögifter
 
-▶ Film: [Tungmetaller, försurning och övergödning (Begreppa)](https://app.begreppa.se/videos/kemi/kemin-och-miljon/tungmetaller-forsurning-och-overgodning)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/kemi/kemin-och-miljon/tungmetaller-forsurning-och-overgodning" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Tungmetaller, försurning och övergödning</b><br>Begreppa</span></a></div>
 
 ## Frågor
 

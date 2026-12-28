@@ -29,5 +29,4 @@ Men fosfor är inte förnybart på samma sätt som kväve, som vi kan hämta ur 
 | **Tillgång** | I praktiken oändlig, så länge vi har energi att göra om luftens kväve till gödsel (Haber–Bosch-metoden). | När fosforn väl spridits finns inget sätt att hämta tillbaka den – förr eller senare sköljs den ut i havet. |
 
 ## Filmer
-- [Fosforns kretslopp (YouTube)](https://www.youtube.com/watch?v=H2HgG-sJOmU)
-- [Fosforns kretslopp (SLI)](https://sliplay.se/mediecenter-jarfalla/play/products/29-fosforns-kretslopp)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=H2HgG-sJOmU" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Fosforns kretslopp</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://sliplay.se/mediecenter-jarfalla/play/products/29-fosforns-kretslopp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Fosforns kretslopp</b><br>SLI</span></a></div>

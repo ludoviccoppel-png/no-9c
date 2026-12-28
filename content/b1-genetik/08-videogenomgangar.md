@@ -1,9 +1,4 @@
 ---
 title: Videogenomgångar
 ---
-- [Genetik del 1](https://www.youtube.com/watch?v=cuzuqog6-gU)
-- [Genetik del 2](https://www.youtube.com/watch?v=5Pz1KPwniBc)
-- [Kort om DNA och RNA](https://www.youtube.com/watch?v=lbpfAIaFT-I&list=PLSSeM7wjIlbPcsSBVy43DG5dGOcTr1eAO)
-- [Celldelning](https://www.youtube.com/watch?v=lSZQHXJfvwI&list=PLSSeM7wjIlbPcsSBVy43DG5dGOcTr1eAO&index=4)
-- [Genetik](https://www.youtube.com/watch?v=ton7ocGpayA)
-- [Proteinsyntesen (UR Play)](https://urplay.se/program/223155-naturkunskap-forklarad-syntolkat-proteinsyntesen)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=cuzuqog6-gU" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Genetik del 1</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=5Pz1KPwniBc" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Genetik del 2</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=lbpfAIaFT-I&list=PLSSeM7wjIlbPcsSBVy43DG5dGOcTr1eAO" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Kort om DNA och RNA</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=lSZQHXJfvwI&list=PLSSeM7wjIlbPcsSBVy43DG5dGOcTr1eAO&index=4" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Celldelning</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=ton7ocGpayA" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Genetik</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://urplay.se/program/223155-naturkunskap-forklarad-syntolkat-proteinsyntesen" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Proteinsyntesen</b><br>UR Play</span></a></div>

@@ -1,7 +1,7 @@
 ---
 title: Kolväten
 ---
-📺 [Film: Kolväten](https://www.youtube.com/watch?v=6cORgX7yXY8&list=PLp3NbHYYT6eRhhiGvjO8zQffYsm_zr1m8&index=2)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=6cORgX7yXY8&list=PLp3NbHYYT6eRhhiGvjO8zQffYsm_zr1m8&index=2" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Kolväten</b><br>YouTube</span></a></div>
 
 **Kolväten** består bara av **kol** och **väte**. Alla kolväten kan brinna, så de används ofta som bränslen. Kolväten med små molekyler är gaser eller vätskor som lätt blandas med luft – de är brandfarliga. Kolväten med stora molekyler är fasta och brinner inte lika lätt.
 

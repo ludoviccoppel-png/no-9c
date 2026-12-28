@@ -32,4 +32,4 @@ När ett ämne byter aggregationsform kallas det en **fasövergång**.
 
 Smältning, kokning och avdunstning kräver att värme tillförs. Vid stelning och kondensation avges värme.
 
-▶ Film: [Ämnens egenskaper (YouTube)](https://www.youtube.com/watch?v=VG8xxJsYoUg) · Läs mer: [naturvetenskap.se – materiens tre former](https://naturvetenskap.se/kemi/hogstadiekemi/materiens-tre-former/)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=VG8xxJsYoUg" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Ämnens egenskaper</b><br>YouTube</span></a><a class="bok bok-form" href="https://naturvetenskap.se/kemi/hogstadiekemi/materiens-tre-former/" target="_blank" rel="noopener"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: materiens tre former</b><br>naturvetenskap.se</span></a></div>

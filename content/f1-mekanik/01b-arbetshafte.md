@@ -75,7 +75,7 @@ Teori: [Hastighet, fart och acceleration](07-hastighet-fart-acceleration.html)
 
 <details><summary>16) En bil ökar farten från 0 till 30 m/s på 10 sekunder. Vilken är medelaccelerationen?</summary>Farten ökar med 30 m/s på 10 s, alltså 30 / 10 = <b>3 m/s²</b> (farten ökar 3 m/s varje sekund).</details>
 
-📺 Mer om hastighet och acceleration: [film 1](https://www.youtube.com/watch?v=YUMqHN8lpbA) · [film 2 (svårare)](https://www.youtube.com/watch?v=odLFIFf_41o)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=YUMqHN8lpbA" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hastighet och acceleration – film 1</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=odLFIFf_41o" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hastighet och acceleration – film 2 (svårare)</b><br>YouTube</span></a></div>
 
 ## Tröghet och kraft och motkraft
 

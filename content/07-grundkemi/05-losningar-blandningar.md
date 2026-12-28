@@ -1,7 +1,7 @@
 ---
 title: Lösningar och blandningar
 ---
-▶ Korta filmer: [Begreppa – Blandningar, uppslamningar och emulsioner](https://app.begreppa.se/videos/kemi/blandningar-separation-och-analys/blandningar-uppslamningar-och-emulsioner) · [Begreppa – Lösningar](https://app.begreppa.se/videos/kemi/blandningar-separation-och-analys/losningar)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/kemi/blandningar-separation-och-analys/blandningar-uppslamningar-och-emulsioner" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Blandningar, uppslamningar och emulsioner</b><br>Begreppa</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/kemi/blandningar-separation-och-analys/losningar" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Lösningar</b><br>Begreppa</span></a></div>
 
 ## Rena ämnen och blandningar
 

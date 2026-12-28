@@ -70,4 +70,4 @@ Vanligt salt består av natriumjoner och kloridjoner som attraherar varandra i e
 
 ![Natriumklorid](img/kristall.svg)
 
-▶ Film: [Ämnens uppbyggnad (YouTube)](https://www.youtube.com/watch?v=AUtT02D80uo)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=AUtT02D80uo" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Ämnens uppbyggnad</b><br>YouTube</span></a></div>

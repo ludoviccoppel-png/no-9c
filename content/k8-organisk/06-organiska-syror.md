@@ -1,7 +1,7 @@
 ---
 title: Organiska syror
 ---
-📺 [Film: Organiska syror och estrar](https://www.youtube.com/watch?v=O7Zg2BOJH8M&list=PLp3NbHYYT6eRhhiGvjO8zQffYsm_zr1m8&index=5)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=O7Zg2BOJH8M&list=PLp3NbHYYT6eRhhiGvjO8zQffYsm_zr1m8&index=5" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Organiska syror och estrar</b><br>YouTube</span></a></div>
 
 Många syror i naturen innehåller kol – de kallas **organiska syror**. Växter, djur och bakterier tillverkar dem. Frukter innehåller syror som skyddar mot bakterier och mögel; när frukten mognar bildas socker som döljer den sura smaken.
 

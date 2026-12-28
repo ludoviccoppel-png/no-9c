@@ -54,7 +54,7 @@ Grupp 1 består av väte och ett antal metaller som kallas **alkalimetaller**, t
 
 ### Alkalimetaller och vatten
 
-> **Film:** [Reaction of Alkali Metals with Water](https://www.youtube.com/watch?v=M8Eovgaa2QE)
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=M8Eovgaa2QE" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Reaction of Alkali Metals with Water</b><br>YouTube</span></a></div>
 
 <div class="video-short"><iframe src="https://www.youtube-nocookie.com/embed/UUiFbuIj4aA" title="Alkalimetaller i vatten" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
