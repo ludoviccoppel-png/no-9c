@@ -152,7 +152,10 @@ def read_page(path):
         for line in m.group(1).splitlines():
             if line.startswith('include:'):
                 # Sidan visar samma innehåll som en annan sida (en källa att underhålla)
+                extra = txt.strip()
                 t2, txt = read_page(os.path.join(os.path.dirname(path), line.split(':', 1)[1].strip()))
+                if extra:
+                    txt = extra + '\n\n' + txt
                 if not any(l.startswith('title:') for l in m.group(1).splitlines()):
                     title = t2
     return title, txt
