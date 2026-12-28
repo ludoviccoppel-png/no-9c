@@ -126,7 +126,7 @@
       const SITE = "https://ludoviccoppel-png.github.io/no-9c/";
       tbl.querySelectorAll("a").forEach(a => {
         const h0 = a.getAttribute("href") || "";
-        if (h0.startsWith(SITE)) { a.href = prefix + h0.slice(SITE.length); a.classList.add("site"); return; }
+        if (h0.startsWith(SITE)) { a.href = prefix + h0.slice(SITE.length); a.classList.add("site"); if (/\.pdf([?#]|$)/i.test(h0)) { a.target = "_blank"; a.rel = "noopener"; } return; }
         const r = (el.dataset.book === "7b" ? resolve7b : el.dataset.book === "8d" ? resolve8d : resolve)(a.getAttribute("href") || "", pages, prefix);
         if (!r) { a.target = "_blank"; a.rel = "noopener"; return; }
         if (r.url) { a.href = r.url; a.classList.add("site"); return; }

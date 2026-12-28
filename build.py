@@ -230,7 +230,7 @@ def yt_facade(m):
             f'<span class="yt-play">▶</span><span class="yt-t">{title}</span>'
             '<span class="yt-n">Filmen laddas från YouTube när du klickar.</span></button>')
 
-def md(text):
+def _md(text):
     text = re.sub(r'<iframe[^>]*src="https://www\.youtube(?:-nocookie)?\.com/embed/[^"]*"[^>]*>\s*</iframe>', yt_facade, text)
     if not AI_ENABLED:
         text = strip_ai(text)
@@ -252,6 +252,11 @@ def md(text):
 
 CSS = open(os.path.join(ROOT, 'style.css'), encoding='utf-8').read() if os.path.exists(os.path.join(ROOT, 'style.css')) else ''
 
+
+
+def md(text):
+    # PDF:er (häften, läxförhör m.m.) öppnas alltid i en ny flik
+    return re.sub(r'<a href="([^"]+\.pdf)"(?![^>]*target=)', r'<a href="\1" target="_blank" rel="noopener"', _md(text))
 
 def secname(n):
     m = re.match(r'^(\d+\) )?(.*?)( \(åk 7\))?$', n)
