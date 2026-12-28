@@ -1,5 +1,5 @@
 ---
-title: 4) Arv och miljö, bioteknik och genteknik
+title: Arv och miljö, bioteknik och genteknik
 ---
 ## Arv och miljö – epigenetik
 

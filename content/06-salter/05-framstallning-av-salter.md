@@ -1,5 +1,5 @@
 ---
-title: 2. Framställning av salter
+title: Framställning av salter
 ---
 Salter kan framställas på flera sätt: när en metall reagerar med syre, när syror och baser blandas, och när en syra löser en metall eller en metalloxid.
 

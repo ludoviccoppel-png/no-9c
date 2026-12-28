@@ -1,5 +1,5 @@
 ---
-title: 3) Arv och ärftliga sjukdomar
+title: Arv och ärftliga sjukdomar
 ---
 ## Genetisk mångfald
 

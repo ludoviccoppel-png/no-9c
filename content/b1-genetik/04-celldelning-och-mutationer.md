@@ -1,5 +1,5 @@
 ---
-title: 2) Celldelning och mutationer
+title: Celldelning och mutationer
 ---
 I din kropp delar sig celler hela tiden. Allt levande växer och förökar sig genom att celler delar sig och blir fler – **celldelning**.
 

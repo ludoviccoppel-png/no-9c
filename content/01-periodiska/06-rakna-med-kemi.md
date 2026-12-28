@@ -1,5 +1,5 @@
 ---
-title: 4. Räkna med kemi
+title: Räkna med kemi
 ---
 > **Övning:** [Google-formulär](https://docs.google.com/forms/d/e/1FAIpQLSf6sizuwx06exv70OJ9wviOVjPhX4N1oGxTXaYFuhViK7vJrw/viewform?usp=preview)
 

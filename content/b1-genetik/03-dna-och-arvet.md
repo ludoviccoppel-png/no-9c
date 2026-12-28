@@ -1,5 +1,5 @@
 ---
-title: 1) DNA och arvet
+title: DNA och arvet
 ---
 **Genetik** är läran om ärftlighet – hur egenskaper och sjukdomar förs vidare från föräldrar till barn. All information som styr hur du byggs finns i ditt **DNA** (*deoxyribonucleic acid*), en ”kokbok” med recept för **proteiner**. Proteinerna bygger upp kroppen och har många viktiga uppgifter i den.
 

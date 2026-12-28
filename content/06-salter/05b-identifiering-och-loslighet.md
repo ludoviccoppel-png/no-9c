@@ -1,5 +1,5 @@
 ---
-title: 3. Identifiering och löslighet
+title: Identifiering och löslighet
 ---
 <div class="bok-rad"><div class="bok"><img src="../img/bok_titano_kemi.svg" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 42–51 (Blandningar)<br>sid. 136–137 (Kemiskt detektivarbete)</span></div><a class="bok bok-form" href="https://naturvetenskap.se/kemi/hogstadiekemi/blandningar/" target="_blank" rel="noopener"><span style="font-size:1.6rem">🔗</span><span><b>Lösningar och blandningar</b><br>naturvetenskap.se (åk 7)</span></a></div>
 

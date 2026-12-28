@@ -1,5 +1,5 @@
 ---
-title: 1. Atomen
+title: Atomen
 ---
 <div class="bok-rad"><div class="bok"><img src="../img/bok_titano_kemi.svg" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 32–38</span></div><a class="bok bok-form" href="https://app.begreppa.se/videos/kemi/atomen/hur-ar-en-atom-uppbyggd" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur är en atom uppbyggd?</b><br>Begreppa</span></a><a class="bok bok-form" href="https://app.begreppa.se/videos/kemi/atomen/var-kommer-atomerna-ifran" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Var kommer atomerna ifrån?</b><br>Begreppa</span></a></div>
 

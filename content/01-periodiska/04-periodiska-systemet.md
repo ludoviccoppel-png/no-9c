@@ -1,5 +1,5 @@
 ---
-title: 2. Periodiska systemet
+title: Periodiska systemet
 ---
 <div class="bok-rad"><div class="bok"><img src="../img/bok_titano_kemi.svg" alt="Omslag: Titano Kemi" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Kemi, sid. 249–257</span></div><a class="bok bok-form" href="https://docs.google.com/forms/d/e/1FAIpQLSekv0-NTxBBkoT1x-hkXspkbCx26W7n5sirYxBZfSZhteUimw/viewform" target="_blank" rel="noopener"><span style="font-size:1.6rem">📝</span><span><b>Svara på frågorna</b><br>Google Formulär</span></a><a class="bok bok-form" href="https://app.begreppa.se/videos/kemi/kemiska-bindningar-och-periodiska-systemet/periodiska-systemet-del-1" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Periodiska systemet I</b><br>Begreppa</span></a><a class="bok bok-form" href="https://app.begreppa.se/videos/kemi/kemiska-bindningar-och-periodiska-systemet/periodiska-systemet-del-2" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Periodiska systemet II</b><br>Begreppa</span></a></div>
 

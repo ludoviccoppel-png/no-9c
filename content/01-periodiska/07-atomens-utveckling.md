@@ -1,5 +1,5 @@
 ---
-title: 5. Atomens utveckling
+title: Atomens utveckling
 ---
 > **Film:** [Atomens historia](https://app.begreppa.se/videos/kemi/atomen/atomens-historia-del-1)
 

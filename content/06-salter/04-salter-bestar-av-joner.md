@@ -1,5 +1,5 @@
 ---
-title: 1. Salter består av joner
+title: Salter består av joner
 ---
 Vid matbordet betyder ”salt” koksalt. I kemin är salter en hel grupp ämnen, och koksaltet kallas därför **natriumklorid** (NaCl).
 

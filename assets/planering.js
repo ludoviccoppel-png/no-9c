@@ -18,7 +18,7 @@
     "Ekologi": "b3-ekologi",
     "Manniskokroppen": "b4-manniskokroppen"
   };
-  const norm = s => s.toLowerCase().normalize("NFC").replace(/[–—\-,.()]/g, " ").replace(/\b(och|mm)\b/g, " ").replace(/\s+/g, " ").trim();
+  const norm = s => s.toLowerCase().normalize("NFC").replace(/^\s*\d+\s*[.)]\s+/, "").replace(/[–—\-,.()]/g, " ").replace(/\b(och|mm)\b/g, " ").replace(/\s+/g, " ").trim();
   const words = s => new Set(norm(s).split(" ").filter(w => w.length > 1));
   function findPage(pages, dir, title) {
     const cands = dir ? pages.filter(p => p.dir === dir) : pages;
@@ -139,12 +139,15 @@
       const okDir = d => (subjOf[d] || []).some(x => want.includes(x));
       const targets = [];
       pages.filter(p => okDir(p.dir)).forEach(p => {
-        targets.push([norm(p.title), prefix + p.dir + "/" + p.file]);
-        (p.h || []).forEach(([id, t]) => targets.push([norm(t), prefix + p.dir + "/" + p.file + "#" + encodeURIComponent(id)]));
+        targets.push([norm(p.title), prefix + p.dir + "/" + p.file, 0]);
+        (p.h || []).forEach(([id, t]) => targets.push([norm(t), prefix + p.dir + "/" + p.file + "#" + encodeURIComponent(id), 1]));
       });
+      // Formuleringar i planeringen som inte är exakt samma som sidans titel
+      const ALIAS = { "identifiering av salter": "06-salter/05b-identifiering-och-loslighet.html" };
       const lookup = txt => {
-        const n = norm(txt); if (n.length < 4 || /^(uppgift(er)?|exempel|svar|rep|repetition|labb|film)$/.test(n)) return null;
-        const hit = targets.find(([t]) => t === n) || targets.find(([t]) => t.startsWith(n + " ") && n.split(" ").length >= 2);
+        const n = norm(txt);
+        if (ALIAS[n] && (el.dataset.book || "9c") === "9c") return prefix + ALIAS[n]; if (n.length < 4 || /^(uppgift(er)?|frågor|exempel|svar|rep|repetition|labb|film)$/.test(n)) return null;
+        const hit = targets.find(([t, , k]) => k === 0 && t === n) || targets.find(([t]) => t === n) || targets.find(([t, , k]) => k === 0 && t.startsWith(n + " ") && n.split(" ").length >= 2) || targets.find(([t]) => t.startsWith(n + " ") && n.split(" ").length >= 2);
         return hit ? hit[1] : null;
       };
       tbl.querySelectorAll("td").forEach(td => {
