@@ -58,8 +58,25 @@ def inline(node):
         out.append(inner)
     return ''.join(out).replace('\xa0', ' ')
 
+COUNTERS = {}
+
+def para(p):
+    txt = inline(p).strip()
+    ol = p.find_parent('ol') if p.name == 'li' else None
+    if ol is None or not txt:
+        return txt
+    # numrerade listor i Google Docs: behåll numreringen (räknas vidare mellan celler som i dokumentet)
+    cls = ol.get('class') or []
+    key = next((c for c in cls if c.startswith('lst-')), id(ol))
+    if 'start' in cls or key not in COUNTERS:
+        if ol.get('_started') is None:
+            COUNTERS[key] = int(ol.get('start', 1)) - 1
+            ol['_started'] = '1'
+    COUNTERS[key] += 1
+    return f'{COUNTERS[key]}. {txt}'
+
 def cell(td):
-    paras = [inline(p).strip() for p in td.find_all(['p', 'li'], recursive=True)] or [inline(td).strip()]
+    paras = [para(p) for p in td.find_all(['p', 'li'], recursive=True)] or [inline(td).strip()]
     paras = [p for p in paras if p]
     txt = ' <br>'.join(paras)
     txt = re.sub(r'</b><b>', '', txt)
