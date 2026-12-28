@@ -81,7 +81,6 @@ def doc(facit):
         for sq,a in subs:
             o.append(f'<div class="sub"><p>{sq}</p>'+(f'<div class="svar">{a}</div>' if facit else '<div class="box"></div>')+'</div>')
         if facit: o.append(f'<div class="ref">Läs: {" · ".join(R[r] for r in refs)}</div>')
-    if facit: o.append('<h2>Nivåer 1–5 (förslag)</h2><p>Förslag på poänggränser – justera efter klassen.</p><table style="border-collapse:collapse"><tr><th style="padding:2px 14px;border:1px solid #bbb">Nivå</th><th style="padding:2px 14px;border:1px solid #bbb">Poäng</th></tr><tr><td style="padding:2px 14px;border:1px solid #bbb;text-align:center"><b>1</b></td><td style="padding:2px 14px;border:1px solid #bbb">0–8 p</td></tr><tr><td style="padding:2px 14px;border:1px solid #bbb;text-align:center"><b>2</b></td><td style="padding:2px 14px;border:1px solid #bbb">9–15 p</td></tr><tr><td style="padding:2px 14px;border:1px solid #bbb;text-align:center"><b>3</b></td><td style="padding:2px 14px;border:1px solid #bbb">16–22 p</td></tr><tr><td style="padding:2px 14px;border:1px solid #bbb;text-align:center"><b>4</b></td><td style="padding:2px 14px;border:1px solid #bbb">23–28 p</td></tr><tr><td style="padding:2px 14px;border:1px solid #bbb;text-align:center"><b>5</b></td><td style="padding:2px 14px;border:1px solid #bbb">29–34 p</td></tr></table><p>För nivå 4 och 5 bör en del av poängen komma från Del B, där eleven förklarar med egna ord och kemiska/fysikaliska begrepp.</p>')
     return '\n'.join(o)+'</body></html>'
 import random
 _rng=random.Random(9)
