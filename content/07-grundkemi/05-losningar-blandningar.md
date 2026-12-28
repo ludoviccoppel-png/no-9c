@@ -1,8 +1,6 @@
 ---
 title: Lösningar och blandningar
 ---
-*Sidan i anteckningsboken består av inskannade lärobokssidor, som inte kan publiceras här. Nedan finns en egen sammanfattning.*
-
 ▶ Korta filmer: [Begreppa – Blandningar, uppslamningar och emulsioner](https://app.begreppa.se/videos/kemi/blandningar-separation-och-analys/blandningar-uppslamningar-och-emulsioner) · [Begreppa – Lösningar](https://app.begreppa.se/videos/kemi/blandningar-separation-och-analys/losningar)
 
 ## Rena ämnen och blandningar
