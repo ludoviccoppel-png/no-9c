@@ -149,6 +149,12 @@ def read_page(path):
             if line.startswith('title:'):
                 title = line.split(':', 1)[1].strip()
         txt = txt[m.end():]
+        for line in m.group(1).splitlines():
+            if line.startswith('include:'):
+                # Sidan visar samma innehåll som en annan sida (en källa att underhålla)
+                t2, txt = read_page(os.path.join(os.path.dirname(path), line.split(':', 1)[1].strip()))
+                if not any(l.startswith('title:') for l in m.group(1).splitlines()):
+                    title = t2
     return title, txt
 
 
