@@ -44,6 +44,18 @@ Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket innebär att
 
 ![Partiklarna i fast form, vätskeform och gasform](img/fys_tillstand.svg)
 
+<div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+🏃 **Tänk dig barn på en skolgård.** Barnen är partiklarna – och de står aldrig helt stilla.
+
+- **Fast form:** barnen håller varandra i händerna i en ring. De kan inte springa iväg, bara vagga och hoppa på stället.
+- **Vätskeform:** barnen har släppt taget men trängs tätt. De kan glida förbi varandra.
+- **Gasform:** barnen springer fritt över hela skolgården, långt ifrån varandra.
+
+**Temperaturen** är hur fort barnen rör sig i genomsnitt. Ju varmare, desto livligare. Vid **den absoluta nollpunkten** skulle alla barn stå helt stilla – lugnare än så går inte.
+
+</div>
+
 ## Värme sprids på tre sätt
 
 <div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/hur-sprids-varme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur sprids värme?</b><br>Begreppa</span></a></div>
@@ -51,6 +63,16 @@ Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket innebär att
 När det är varmt på en plats sprider sig värmen. Naturen vill gärna göra så att det blir samma temperatur överallt. Värme sprids på tre olika sätt.
 
 ![Värme sprids genom ledning, strömning och strålning](img/fys_varmespridning.svg)
+
+<div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+🏃 **Samma skolgård – tre sätt att sprida rörelsen:**
+
+- **Ledning – knuffar som skickas vidare:** barnen står tätt i ett led. De ivriga i ena änden knuffar på grannen, som knuffar på nästa … Rörelsen sprids, men **inget barn byter plats**. Står barnen tätt och håller i varandra (metall) går knuffarna fort. Står de glest (luft, ull, frigolit) når knuffarna knappt fram – det är en isolator.
+- **Strömning – barnen springer själva dit:** barnen i den livliga delen springer över till den lugna delen och **tar med sig sin energi**. Lugna barn fyller platsen de lämnade – det blir en rundgång. Det går bara där barnen kan röra sig fritt: i vätskor och gaser.
+- **Strålning – bollar som kastas:** ett barn kastar bollar till barn långt bort. Den som fångar en boll blir livligare. **Det behövs inga barn emellan** – bollen flyger genom tomrummet, som solens strålning genom rymden. Mörka, matta kläder fångar många bollar (absorberar), blanka ytor får dem att studsa tillbaka (reflekterar).
+
+</div>
 
 ### 1. Ledning
 
