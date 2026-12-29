@@ -7,9 +7,9 @@ title: Värme och temperatur
 
 Allt omkring oss – luft, vatten, din hand, en stekpanna – är uppbyggt av mycket små **partiklar**. Partiklar är ett samlingsnamn för de minsta byggstenarna i ett ämne: **atomer** och **molekyler** (flera atomer som sitter ihop). De är så små att man inte kan se dem, inte ens i ett vanligt mikroskop. Att beskriva ämnen som uppbyggda av partiklar kallas **partikelmodellen**.
 
-Partiklarna är i ständig rörelse. De kan flytta på sig och vibrera runt en medelposition. Summan av partiklarnas rörelseenergi kallas för **termisk energi** eller **värmeenergi**. Ju varmare ett materia är desto mer rör sig partiklarna som bygger upp materia. **Temperatur** är ett mått på hur snabbt partiklarna vibrerar och rör sig.
+Partiklarna är i ständig rörelse. De kan flytta på sig och vibrera runt en medelposition. Summan av partiklarnas rörelseenergi kallas för **termisk energi** eller **värmeenergi**. Ju varmare ett ämne är, desto mer rör sig partiklarna som bygger upp det. **Temperatur** är ett mått på hur snabbt partiklarna vibrerar och rör sig.
 
-Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket innebär att de är helt stilla och då är även temperaturen så låg som den kan bli. Denna absolut lägsta temperatur som något kan ha kallas för **den absoluta nollpunkten** och ligger på ungefär **−273,15 °C**.
+Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket (förenklat) innebär att de är helt stilla och då är även temperaturen så låg som den kan bli. Denna absolut lägsta temperatur som något kan ha kallas för **den absoluta nollpunkten** och ligger på ungefär **−273,15 °C**.
 
 ![Partiklarna i fast form, vätskeform och gasform](img/fys_tillstand_anim.svg)
 
@@ -44,7 +44,7 @@ I vardagen säger vi ofta att något ”har mycket värme” när det är varmt.
 | Jämför | **Temperatur** | **Värme** |
 |---|---|---|
 | Vad är det? | Ett mått på hur snabbt partiklarna rör sig i ett föremål | Energi som **flyttas** från något varmare till något kallare |
-| Mäts med | termometer | mäts inte med termometer – man räknar ut hur mycket energi som flyttas |
+| Mäts med | termometer | mäts inte med termometer – man räknar ut hur mycket energi som flyttas (i labb kan man mäta det indirekt, t.ex. med en vattenkokares effekt och hur lång tid den är på) |
 | Enhet | grader Celsius (°C) | joule (J) |
 | Kännetecken | Beskriver hur varmt något **är** | Finns bara när energin **är på väg** – värme går alltid från varmt till kallt |
 
@@ -70,7 +70,7 @@ När det är varmt på en plats sprider sig värmen. Naturen vill gärna göra s
 
 ### 1. Ledning
 
-Ledning kan ske i fasta material, vätskor och gaser. **Metaller** är överlägset bäst på att sprida värme genom ledning. Om du värmer något i ena änden kommer värmen ledas vidare till den andra änden, till exempel som på stekpannans handtag. Partiklarna (järnatomer) kommer ha högre rörelse i den varma delen. De kommer att knuffa på de andra järnatomerna så att de till slut också rör sig lika mycket. Värmen sprids sakta till hela föremålet. Att värmen, i olika föremål, sprids olika bra beror främst på hur föremålets atomer är bundna till varandra. Till viss del beror det också på föremålets densitet.
+Ledning kan ske i fasta material, vätskor och gaser. **Metaller** är överlägset bäst på att sprida värme genom ledning. Om du värmer något i ena änden kommer värmen ledas vidare till den andra änden, till exempel som på stekpannans handtag. Partiklarna (järnatomer) kommer ha högre rörelse i den varma delen. De kommer att knuffa på de andra järnatomerna så att de till slut också rör sig lika mycket. Värmen sprids sakta till hela föremålet. Att värmen, i olika föremål, sprids olika bra beror främst på hur föremålets atomer är bundna till varandra. Till viss del beror det också på föremålets densitet. **Metaller** har dessutom **fria elektroner** som kan röra sig genom hela metallen och snabbt föra energin vidare. Det är därför metaller leder värme så mycket bättre än trä och plast.
 
 **Trä och luft är dåliga värmeledare.** Genom att ha ett lager luft mellan kläder (som fleece) så förhindrar man att värme överförs från kroppen till den kalla luften.
 
@@ -78,11 +78,11 @@ När man tar i ett metalliskt föremål känns det kallt. Det beror på att vär
 
 ### 2. Strömning
 
-Strömning sker i **vätskor och gaser**. Enkelt förklarat blandas det varma materialet med det kalla. Om det är varmt vatten i den ena änden av badkaret och kallt i andra kommer vattnet till slut att ha blandat sig och då få samma temperatur. Samma sak gäller gaser, till exempel värmer elementet luften, som sprids i rummet på grund av strömning.
+Strömning sker i **vätskor och gaser**. Enkelt förklarat blandas det varma materialet med det kalla. Det som driver strömningen är att varm vätska eller gas har **lägre densitet** – partiklarna rör sig mer och tar större plats – och därför **stiger**, medan kallare vätska eller gas **sjunker**. Då uppstår en rundgång. Om det är varmt vatten i den ena änden av badkaret och kallt i andra kommer vattnet till slut att ha blandat sig och då få samma temperatur. Samma sak gäller gaser, till exempel värmer elementet luften, som sprids i rummet på grund av strömning.
 
 ### 3. Strålning
 
-Strålning är ljuspartiklar (**fotoner**) från solen, lampor eller någon annan varm källa. När ljuspartiklar träffar ett föremål omvandlas deras energi till värme.
+Strålning är ljuspartiklar (**fotoner**) från solen, lampor eller någon annan varm källa. Det är **elektromagnetisk strålning**, och värmestrålningen är oftast **infraröd strålning** som är osynlig för ögat – inte bara synligt ljus. Alla varma föremål sänder ut infraröd strålning, även din kropp. Strålning behöver inga partiklar och kan därför gå genom tomrum, som solens strålning genom rymden. När ljuspartiklar träffar ett föremål omvandlas deras energi till värme.
 
 <div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
 
@@ -98,8 +98,8 @@ Strålning är ljuspartiklar (**fotoner**) från solen, lampor eller någon anna
 
 Svara först själv. Klicka sedan på frågan för att se svaret.
 
-<details><summary>1) Vad är värme?</summary>Värme är energi som överförs från ett område med högre temperatur till ett område med lägre temperatur. Ju varmare något är, desto mer rör sig partiklarna.</details>
-<details><summary>2) Redogör för de tre olika sätt värme sprids på.</summary><b>Ledning:</b> partiklarna knuffar på varandra så att rörelsen (värmen) förs vidare, t.ex. i en stekpanna. <b>Strömning:</b> varm vätska eller gas blandas med kall, t.ex. luften runt ett element. <b>Strålning:</b> ljus (fotoner) från en varm källa, t.ex. solen, träffar ett föremål och blir värme.</details>
+<details><summary>1) Vad är värme?</summary>Värme är energi som överförs från ett område med högre temperatur till ett område med lägre temperatur.</details>
+<details><summary>2) Redogör för de tre olika sätt värme sprids på.</summary><b>Ledning:</b> partiklarna krockar med och knuffar på varandra, så att energin förs vidare genom materialet, t.ex. i en stekpanna. <b>Strömning:</b> varm vätska eller gas har lägre densitet och stiger, kall sjunker, t.ex. luften runt ett element. <b>Strålning:</b> elektromagnetisk strålning (oftast infraröd) från en varm källa, t.ex. solen, träffar ett föremål och tas upp som energi – fungerar även genom tomrum.</details>
 <details><summary>3) Vilka material leder värme bäst?</summary>Metaller, till exempel koppar, aluminium och järn.</details>
 <details><summary>4) Ge exempel på materia som leder värme dåligt.</summary>Trä, luft, plast, ull och frigolit. Därför isolerar kläder med luft emellan, som fleece, bra.</details>
 <details><summary>5) Varför känns en järnstav kallare än en trästav vid samma temperatur?</summary>Järn leder värme mycket bättre än trä. Värmen leds snabbt bort från handen till järnet, så handen kyls och det känns kallt. Trä leder bort värmen dåligt.</details>
