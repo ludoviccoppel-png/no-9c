@@ -37,6 +37,15 @@ Energin som lagrats finns kvar i ämnet. När ämnet svalnar ger det ifrån sig 
 - **Fyllningen i en pizza** (som innehåller mycket vatten) bränner i munnen, fast kanten redan har svalnat.
 - **Havet** lagrar värme från sommaren och avger den på hösten – därför är det ofta mildare vid kusten.
 
+### Samma temperatur – olika mycket energi
+
+I en ugn på 200 °C har både luften och bakplåten temperaturen 200 °C. Ändå kan du snabbt sticka in handen i ugnen utan att bränna dig – men tar du i plåten bränner du dig direkt. Varför?
+
+- **Luften** har få partiklar som ligger långt ifrån varandra, och den leder värme dåligt. Det är bara ett fåtal luftpartiklar som krockar med handen, så det går över lite energi per sekund.
+- **Plåten** består av tätt packade metallatomer, och metall leder värme mycket bra. När du tar i plåten krockar väldigt många partiklar med huden samtidigt, och det går över mycket energi på kort tid – huden hinner inte leda bort värmen, och dess temperatur stiger så mycket att du bränner dig.
+
+Temperaturen säger alltså hur snabbt partiklarna rör sig – inte hur mycket energi som kan gå över till dig. Det beror också på hur mycket ämne det finns och hur bra det leder värme. (Jämför med badkaret och tändstickan på sidan [Värme och temperatur](01-varme-och-temperatur.html).)
+
 ### Hur mycket energi behövs?
 
 Energin som behövs för att värma **1 kg** av ett ämne **1 grad**:
@@ -69,3 +78,4 @@ Det gör att vattnets temperatur förändras långsamt. Vatten i sjö och hav v�
 <details><summary>4) Var lagras energin när vatten tar upp värme?</summary>Dels som rörelseenergi – molekylerna rör sig snabbare (det höjer temperaturen). Dels i krafterna mellan molekylerna – energi går åt till att töja ”fjädrarna” mellan molekylerna och få dem att snurra. Den delen höjer inte temperaturen.</details>
 <details><summary>5) Varför bränner fyllningen i en pizza mer än kanten?</summary>Fyllningen innehåller mycket vatten, som har hög värmekapacitet. Den har lagrat mycket energi och ger ifrån sig mycket värme till munnen.</details>
 <details><summary>6) Vatten och matolja får lika mycket värme. Vilken vätska får störst temperaturökning, och varför?</summary>Matoljan. Vatten behöver ungefär dubbelt så mycket energi för att temperaturen ska stiga lika mycket, eftersom en stor del av energin i vatten går till att molekylerna snurrar och drar i varandra – inte till att de rör sig snabbare.</details>
+<details><summary>7) Varför kan du sticka in handen i en ugn på 200 °C utan att bränna dig, men inte ta i bakplåten?</summary>Luften och plåten har samma temperatur. Men luften har få partiklar och leder värme dåligt, så lite energi går över till handen. Plåten har tätt packade atomer och metall leder värme bra, så mycket energi går över till huden på kort tid och hudens temperatur stiger så mycket att du bränner dig.</details>
