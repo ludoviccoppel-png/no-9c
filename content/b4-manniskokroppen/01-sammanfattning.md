@@ -5,6 +5,8 @@ Människokroppen består av flera stora **organsystem** som samarbetar och styrs
 
 ## Cellen – livets byggsten
 
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=AUyQAAis4Us" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Cellspecialisering och stamceller</b><br>Binogi (YouTube)</span></a><a class="bok bok-form" href="../b8-manniskokroppen/04-cellen.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Cellen</b><br>Människokroppen åk 8</span></a></div>
+
 Allt liv är uppbyggt av celler. Djur- och växtceller har många gemensamma delar, som cellkärna och mitokondrier. **Växtceller** har dessutom en stödjande **cellvägg**, en vattenfylld **vakuol** och **kloroplaster** där fotosyntesen sker. I cellernas **mitokondrier** sker **cellandningen**: socker och syre omvandlas till energi, koldioxid och vatten.
 
 ![Djurcell och växtcell](../img/bio_cell.svg)
@@ -12,6 +14,8 @@ Allt liv är uppbyggt av celler. Djur- och växtceller har många gemensamma del
 ![Cell, vävnad, organ och organsystem](../img/bio_organisation.svg)
 
 ## Rörelse och stadga – skelett och muskler
+
+<div class="bok-rad"><a class="bok bok-form" href="../b8-manniskokroppen/05-skelett-muskler-hud.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Skelett, muskler och hud</b><br>Människokroppen åk 8</span></a></div>
 
 **Skelettet** ger kroppen stadga, skyddar inre organ och bildar blodkroppar i **benmärgen**. För att vi ska kunna röra oss behövs **leder** och **muskler**. Vi har tre sorters muskler:
 
@@ -22,6 +26,8 @@ Allt liv är uppbyggt av celler. Djur- och växtceller har många gemensamma del
 Skelettmusklerna drar ihop sig när de får signaler från hjärnan.
 
 ## Andning och blodomlopp – syre och transport
+
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/manniskokroppen/hur-fungerar-vara-luftvagar-och-lungor" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Luftvägar och lungor</b><br>Begreppa</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=7AKyO3at93g" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Andningen</b><br>Binogi (YouTube)</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=GkobdULYCrQ" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Människans andningsorgan</b><br>YouTube (avancerat)</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=UZkH4jGhw_8" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Människans cirkulationssystem</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/manniskokroppen/vad-innehaller-blodet" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad innehåller blodet?</b><br>Begreppa</span></a><a class="bok bok-form" href="../b8-manniskokroppen/06-andning.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Andning</b><br>Människokroppen åk 8</span></a><a class="bok bok-form" href="../b8-manniskokroppen/07-blodomloppet.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Blodomloppet</b><br>Människokroppen åk 8</span></a><a class="bok bok-form" href="../b8-manniskokroppen/08-blod-blodgrupper.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Blod och blodgrupper</b><br>Människokroppen åk 8</span></a></div>
 
 Andningsorganen ska förse cellerna med syre till cellandningen och föra bort koldioxid. Luften går genom luftvägarna ner till lungornas **lungblåsor**, där gasutbytet med blodet sker genom tunna kapillärväggar.
 
@@ -38,6 +44,8 @@ Andningsorganen ska förse cellerna med syre till cellandningen och föra bort k
 
 ## Matspjälkning – kroppens bränsle
 
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/manniskokroppen/kroppens-matspjalkningssystem" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Kroppens matspjälkningssystem</b><br>Begreppa</span></a><a class="bok bok-form" href="../b8-manniskokroppen/10-matspjalkning.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Matspjälkning</b><br>Människokroppen åk 8</span></a></div>
+
 Maten bryts ner till så små molekyler att de kan tas upp av blodet – både mekaniskt (tuggning, muskelarbete) och kemiskt med hjälp av **enzymer**. Näringsämnena tas upp i **tunntarmen**, vars yta förstoras av **tarmludd**. I tjocktarmen tas vatten upp innan resterna lämnar kroppen.
 
 - **Kolhydrater:** nedbrytningen börjar redan i **munnen**, där saliven innehåller enzymer. Slutprodukten är **glukos** (druvsocker).
@@ -47,6 +55,8 @@ Maten bryts ner till så små molekyler att de kan tas upp av blodet – både m
 **Levern** tillverkar galla, lagrar socker som energireserv och renar blodet från gifter som alkohol och läkemedel.
 
 ## Styrning – nervsystemet och hormonerna
+
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/manniskokroppen/kroppens-signalsystem" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Kroppens signalsystem</b><br>Begreppa</span></a><a class="bok bok-form" href="../b8-manniskokroppen/11-nervsystemet.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Nervsystemet</b><br>Människokroppen åk 8</span></a><a class="bok bok-form" href="../b8-manniskokroppen/12-hormonsystemet.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Hormonsystemet</b><br>Människokroppen åk 8</span></a></div>
 
 - **Nervsystemet:** hjärnan, ryggmärgen och nerverna, som skickar snabba elektriska signaler. Det har en viljestyrd del och en självständig del som t.ex. styr hjärtslagen.
 - **Hormonsystemet:** använder kemiska signalämnen, **hormoner**, som sprids med blodet. Det är långsammare än nervsystemet men effekterna varar ofta längre. **Hypofysen** i hjärnan är en ”chefskörtel” som styr andra körtlar, t.ex. sköldkörteln och binjurarna.
@@ -60,9 +70,13 @@ Maten bryts ner till så små molekyler att de kan tas upp av blodet – både m
 
 ## Huden – kroppens skyddsbarriär
 
+<div class="bok-rad"><a class="bok bok-form" href="../b8-manniskokroppen/05-skelett-muskler-hud.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Skelett, muskler och hud</b><br>Människokroppen åk 8</span></a></div>
+
 Huden är kroppens största organ och har tre lager: **överhuden**, **läderhuden** och **underhuden**. Den **skyddar mot bakterier** och UV-strålning, **reglerar kroppstemperaturen** med svett och blodflöde och ger oss **känsel** genom olika känselkroppar.
 
 ## Rening och försvar
+
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/bakterier-virus-sjukdomar-och-smittspridning/hur-fungerar-immunforsvaret" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur fungerar immunförsvaret?</b><br>Begreppa</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=63QPHE4teY4" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Försvar</b><br>YouTube</span></a><a class="bok bok-form" href="../b8-manniskokroppen/09-kroppens-forsvar.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Kroppens försvar</b><br>Människokroppen åk 8</span></a></div>
 
 - **Urinorganen:** **njurarna** filtrerar blodet från avfallsämnen, som lämnar kroppen som urin via urinblåsan.
 - **Lymfsystemet:** tar upp överskottsvätska från vävnaderna och gör den till **lymfa**. Lymfan renas av vita blodkroppar i **lymfknutorna** innan den förs tillbaka till blodet.
@@ -91,11 +105,21 @@ Vissa sjukdomar, t.ex. gonorré, har redan resistenta varianter som är svåra a
 
 ## Fortplantning och sexuell hälsa
 
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=mIP76wZ7nwg" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Livets mirakel</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://urplay.se/program/242347-genom-mina-ogon-jag-var-kar-men-nu-har-jag-forstort-allt" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Jag var kär, men nu har jag förstört allt</b><br>UR Play</span></a><a class="bok bok-form bok-film" href="https://urplay.se/program/242346-genom-mina-ogon-kompisar-ar-viktigare-an-killar" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Kompisar är viktigare än killar</b><br>UR Play</span></a><a class="bok bok-form bok-film" href="https://urplay.se/program/209996-snacka-om-sex-konssjukdomar-och-skydd" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Könssjukdomar och skydd</b><br>UR Play</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=P9V5BY1Kk9E" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: HBTQ, normer och makt</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=TNLxV_87Smw" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Könsidentitet</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=5Bt0S6XWYF4" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Vad är skillnaden mellan cis och trans?</b><br>YouTube</span></a><a class="bok bok-form bok-film" href="https://www.youtube.com/watch?v=ohVWGIGX8JM" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Mobbning</b><br>YouTube</span></a><a class="bok bok-form" href="../b8-manniskokroppen/14-mens-fortplantning.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Mens, fortplantning och graviditet</b><br>Människokroppen åk 8</span></a><a class="bok bok-form" href="../b8-manniskokroppen/15-smittskyddslagen.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Smittskyddslagen</b><br>Människokroppen åk 8</span></a><a class="bok bok-form" href="../b8-manniskokroppen/16-preventivmedel-konssjukdomar.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Preventivmedel och könssjukdomar</b><br>Människokroppen åk 8</span></a><a class="bok bok-form" href="../b8-manniskokroppen/17-sexuell-laggning-konsidentitet.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Sexuell läggning och könsidentitet</b><br>Människokroppen åk 8</span></a></div>
+
 **Puberteten** startar när hypofysen skickar ut hormoner som får könskörtlarna att bilda könshormoner (testosteron och östrogen). De sätter igång kroppsliga förändringar och produktionen av spermier och ägg.
 
 - **Menscykeln:** styrs av hormoner och förbereder varje månad livmodern för ett befruktat ägg. Blir ägget inte befruktat stöts livmoderslemhinnan ut som en blödning (mens).
 - **Graviditet:** vid befruktning bildas ett embryo som utvecklas till ett foster. Fostret får näring via **moderkakan** och navelsträngen under graviditetens cirka 40 veckor.
 - **Skydd och lagar:** det finns barriärmetoder (t.ex. kondom) och hormonella metoder (t.ex. p-piller) mot graviditet. **Smittskyddslagen** gäller vissa sexuellt överförbara sjukdomar och kräver att man testar sig vid misstanke om smitta.
+
+<div markdown="1" style="border:1px solid #f0c36d;border-left:5px solid #d97706;background:#fffaf0;border-radius:10px;padding:.8rem 1.1rem;margin:1.2rem 0">
+
+⚠️ **Den osynliga risken:** Till skillnad från en graviditet, som har ett biologiskt tidsfönster, finns risken för könssjukdomar vid **varje enskilt tillfälle** av oskyddat sex. Det mest förrädiska är att könssjukdomar **inte alltid ger symtom**; du eller din partner kan bära på en infektion utan att veta om det och ändå föra den vidare.
+
+**Bara kondom skyddar:** Det är viktigt att förstå att preventivmedel som p-piller, p-stav eller spiral **inte ger något som helst skydd** mot könssjukdomar – de skyddar enbart mot oönskad graviditet. Det enda effektiva skyddet vid vaginala, anala eller orala samlag är kondom eller femidom.
+
+</div>
 
 **Var och när sker befruktningen?**
 
@@ -103,6 +127,12 @@ Vissa sjukdomar, t.ex. gonorré, har redan resistenta varianter som är svåra a
 - **Utanför kroppen (IVF):** vid **provrörsbefruktning** tas ägg ut ur äggstocken och befruktas med spermier i en **odlingsskål**. Det befruktade ägget förs sedan in i livmodern.
 - **Efter ägglossningen:** naturlig befruktning kräver **ägglossning**, oftast runt dag 14 i menscykeln, då ett moget ägg lossnar från äggstocken.
 - **Spermierna lever länge:** spermier kan leva **upp till fem dagar** i livmodern och äggledarna och ”vänta” på att ett ägg lossnar.
+
+<div markdown="1" style="border:1px solid #f0c36d;border-left:5px solid #d97706;background:#fffaf0;border-radius:10px;padding:.8rem 1.1rem;margin:1.2rem 0">
+
+⚠️ **Ett vilseledande tidsfönster:** Det är sant att själva befruktningen bara kan ske under äggets korta färd genom äggledaren (ofta kring dag 14 i cykeln). Men detta innebär **inte** att det bara är riskfyllt att ha sex just då. Eftersom spermier är uthålliga och kan **överleva i upp till fem dygn** inuti livmodern och äggledarna, kan ett samlag som sker långt före ägglossningen ändå leda till en oönskad graviditet eftersom spermierna "väntar in" ägget. Då menscykeln ofta är oregelbunden, särskilt hos unga, är det i praktiken omöjligt att veta när man är "säker". Att förlita sig på beräkningar eller "säkra perioder" är därför en **mycket osäker metod**; för ett fungerande skydd krävs alltid säkra preventivmedel som kondom eller p-piller.
+
+</div>
 
 När en spermie har trängt in i ägget ändras äggets yta så att inga fler kan ta sig in. Det befruktade ägget börjar dela sig och kallas **embryo**.
 
@@ -112,6 +142,8 @@ När en spermie har trängt in i ägget ändras äggets yta så att inga fler ka
 - **Sexuell läggning** handlar om vem du blir **kär i eller attraherad av**. I puberteten ökar intresset för sex, styrt av hormoner, sinnesorgan och nervsystem.
 
 ## Fysisk och psykisk hälsa
+
+<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/biologi/kost-och-halsa/hur-paverkas-kroppen-av-tobak-alkohol-och-narkotika" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Tobak, alkohol och narkotika</b><br>Begreppa</span></a><a class="bok bok-form" href="../b8-manniskokroppen/13-halsa-droger-sinnen.html"><span style="font-size:1.6rem">📖</span><span><b>Läs mer: Hälsa, droger och beroende, sinnen, sömn</b><br>Människokroppen åk 8</span></a></div>
 
 Enligt WHO är hälsa ett tillstånd av fullständigt fysiskt, psykiskt och socialt välbefinnande.
 
