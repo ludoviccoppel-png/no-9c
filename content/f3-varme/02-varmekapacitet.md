@@ -39,12 +39,18 @@ Energin som lagrats finns kvar i ämnet. När ämnet svalnar ger det ifrån sig 
 
 ### Samma temperatur – olika mycket energi
 
-I en ugn på 200 °C har både luften och bakplåten temperaturen 200 °C. Ändå kan du snabbt sticka in handen i ugnen utan att bränna dig – men tar du i plåten bränner du dig direkt. Varför?
+<div markdown="1" style="border:1px solid #b9dfc6;border-left:5px solid #2e9e5b;background:#f3fbf6;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+🔥 **Ugnen och plåten:** I en ugn på 200 °C har både luften och bakplåten temperaturen 200 °C. Ändå kan du snabbt sticka in handen i ugnen utan att bränna dig – men tar du i plåten bränner du dig direkt. Varför?
 
 - **Luften** har få partiklar som ligger långt ifrån varandra, och den leder värme dåligt. Det är bara ett fåtal luftpartiklar som krockar med handen, så det går över lite energi per sekund.
 - **Plåten** består av tätt packade metallatomer, och metall leder värme mycket bra. När du tar i plåten krockar väldigt många partiklar med huden samtidigt, och det går över mycket energi på kort tid – huden hinner inte leda bort värmen, och dess temperatur stiger så mycket att du bränner dig.
 
-**Samma sak i bastun:** I en bastu på 80 °C kan man sitta en stund utan problem. Men vatten på 80 °C ger svåra brännskador på några sekunder – fast temperaturen är densamma.
+</div>
+
+<div markdown="1" style="border:1px solid #b9dfc6;border-left:5px solid #2e9e5b;background:#f3fbf6;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+🧖 **Bastun och det varma vattnet:** I en bastu på 80 °C kan man sitta en stund utan problem. Men vatten på 80 °C ger svåra brännskador på några sekunder – fast temperaturen är densamma.
 
 - Vatten är ungefär **800 gånger tätare** än luft. Mot huden finns därför enormt många fler partiklar som lämnar över energi.
 - Vatten **leder värme** ungefär 25 gånger bättre än luft.
@@ -52,6 +58,8 @@ I en ugn på 200 °C har både luften och bakplåten temperaturen 200 °C. Änd�
 - I bastun **avdunstar svetten**, och det kyler huden. Under vatten fungerar inte det.
 
 Kastar man vatten på bastuaggregatet känns det plötsligt mycket hetare, fast lufttemperaturen knappt ändras. Det beror på att vattenångan blir till vattendroppar på huden och då lämnar över mycket energi på kort tid.
+
+</div>
 
 Temperaturen säger alltså hur snabbt partiklarna rör sig – inte hur mycket energi som kan gå över till dig. Det beror också på hur mycket ämne det finns och hur bra det leder värme. (Jämför med badkaret och tändstickan på sidan [Värme och temperatur](01-varme-och-temperatur.html).)
 
