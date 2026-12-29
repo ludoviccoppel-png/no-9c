@@ -20,7 +20,7 @@ När ett ämne tar upp värme får partiklarna mer energi. Den energin kan lagra
 
 Energin som tas upp delas alltså upp. Ju mer som går till det andra sättet, desto långsammare stiger temperaturen – och desto högre värmekapacitet har ämnet.
 
-<img src="../img/fys_varmekapacitet.svg" alt="Järnatomer vibrerar snabbare och blir varma fort, vattenmolekyler snurrar och töjer sina bindningar och blir varma långsamt" style="max-width:640px;width:100%" loading="lazy">
+<img src="../img/fys_varmekapacitet.svg" alt="Järnatomer vibrerar snabbare och temperaturen stiger fort, vattenmolekyler snurrar och töjer krafterna mellan sig och temperaturen stiger långsamt" style="max-width:640px;width:100%" loading="lazy">
 
 ### Varför har vatten så hög värmekapacitet?
 
