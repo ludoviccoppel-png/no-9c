@@ -35,6 +35,8 @@ I fysiken är **energi** det som gör att saker kan förändras – till exempel
 - Energi som finns i ett föremål (t.ex. termisk energi i vattnet i ett badkar).
 - Energi som är på väg mellan föremål på grund av en temperaturskillnad – det kallar vi **värme**.
 
+Energi kan inte skapas eller försvinna. Den kan **tas upp**, **ges ifrån** eller **byta form** – till exempel från elektrisk energi i en spisplatta till värme som går in i kastrullen.
+
 </div>
 
 **Värme är överföring av energi från ett område till ett annat område med lägre temperatur.**

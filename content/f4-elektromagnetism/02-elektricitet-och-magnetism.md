@@ -27,7 +27,7 @@ Så länge det inte finns något som kan leda elektronerna mellan sidorna hände
 
 ## Resistans
 
-När elektronerna rör sig genom kabeln möter de motstånd. De krockar med atomerna i kabeln. Kabeln ”resisterar” (engelska *resist*), och därför kallas egenskapen **resistans**. Det gör att kabeln blir varm – rörelseenergi omvandlas till värme. Därför blir glödlampor varma, och så fungerar elektriska element och spisplattor.
+När elektronerna rör sig genom kabeln möter de motstånd. De krockar med atomerna i kabeln. Kabeln ”resisterar” (engelska *resist*), och därför kallas egenskapen **resistans**. Det gör att kabeln blir varm – den elektriska energin byter form till termisk energi, och kabeln ger ifrån sig värme. Därför blir glödlampor varma, och så fungerar elektriska element och spisplattor.
 
 Olika material leder ström olika bra. De som inte leder alls kallas **isolatorer**, till exempel plast och glas. Metaller leder bäst – de är **ledare**. Koppar och silver är bra ledare, järn och kromnickel är sämre. När resistansen är större krävs mer spänning för att få samma ström. Resistansen blir högre ju längre kabeln är och lägre ju tjockare kabeln är.
 
