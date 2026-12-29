@@ -3,6 +3,30 @@ title: Värme och temperatur
 ---
 <div class="bok-rad"><div class="bok"><img src="../img/bok_titano_fysik.svg" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 24–29</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp/read?position=epubcfi(%2F6%2F4%5Bitemref_1%5D!%2F4%2F188%5Btext_005f%5D~14.25556)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik, sid. 25</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/varme-och-temperatur" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Temperatur och värme</b><br>Begreppa</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/hur-sprids-varme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur sprids värme?</b><br>Begreppa</span></a></div>
 
+## Partiklarna är i ständig rörelse
+
+Allt omkring oss – luft, vatten, din hand, en stekpanna – är uppbyggt av mycket små **partiklar**. Partiklar är ett samlingsnamn för de minsta byggstenarna i ett ämne: **atomer** och **molekyler** (flera atomer som sitter ihop). De är så små att man inte kan se dem, inte ens i ett vanligt mikroskop. Att beskriva ämnen som uppbyggda av partiklar kallas **partikelmodellen**.
+
+Partiklarna är i ständig rörelse. De kan flytta på sig och vibrera runt en medelposition. Summan av partiklarnas rörelseenergi kallas för **termisk energi** eller **värmeenergi**. Ju varmare ett materia är desto mer rör sig partiklarna som bygger upp materia. **Temperatur** är ett mått på hur snabbt partiklarna vibrerar och rör sig.
+
+Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket innebär att de är helt stilla och då är även temperaturen så låg som den kan bli. Denna absolut lägsta temperatur som något kan ha kallas för **den absoluta nollpunkten** och ligger på ungefär **−273,15 °C**.
+
+![Partiklarna i fast form, vätskeform och gasform](img/fys_tillstand.svg)
+
+<div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+🏃 **Tänk dig barn på en skolgård.** Barnen är partiklarna – och de står aldrig helt stilla.
+
+- **Fast form:** barnen håller varandra i händerna i en ring. De kan inte springa iväg, bara vagga och hoppa på stället.
+- **Vätskeform:** barnen har släppt taget men trängs tätt. De kan glida förbi varandra.
+- **Gasform:** barnen springer fritt över hela skolgården, långt ifrån varandra.
+
+**Temperaturen** är hur fort barnen rör sig i genomsnitt. Ju varmare, desto livligare. Vid **den absoluta nollpunkten** skulle alla barn stå helt stilla – lugnare än så går inte.
+
+</div>
+
+## Värme och temperatur
+
 **Värme är överföring av energi från ett område till ett annat område med lägre temperatur.**
 
 <div markdown="1" style="border:1px solid #f0c36d;border-left:5px solid #d97706;background:#fffaf0;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
@@ -35,26 +59,6 @@ I vardagen säger vi ofta att något ”har mycket värme” när det är varmt.
 **Exempel 3 – kall hand:** När du håller i en snöboll är det inte ”kyla” som går in i handen. Det är värme som går **ut** från handen till snöbollen – därför fryser du.
 
 <img src="../img/fys_varme_snoboll.svg" alt="Värme går från handen till snöbollen" style="max-width:420px;width:100%" loading="lazy">
-
-## Partiklarna är i ständig rörelse
-
-Partiklarna är i ständig rörelse. De kan flytta på sig och vibrera runt en medelposition. Summan av partiklarnas rörelseenergi kallas för **termisk energi** eller **värmeenergi**. Ju varmare ett materia är desto mer rör sig partiklarna som bygger upp materia. **Temperatur** är ett mått på hur snabbt partiklarna vibrerar och rör sig.
-
-Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket innebär att de är helt stilla och då är även temperaturen så låg som den kan bli. Denna absolut lägsta temperatur som något kan ha kallas för **den absoluta nollpunkten** och ligger på ungefär **−273,15 °C**.
-
-![Partiklarna i fast form, vätskeform och gasform](img/fys_tillstand.svg)
-
-<div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
-
-🏃 **Tänk dig barn på en skolgård.** Barnen är partiklarna – och de står aldrig helt stilla.
-
-- **Fast form:** barnen håller varandra i händerna i en ring. De kan inte springa iväg, bara vagga och hoppa på stället.
-- **Vätskeform:** barnen har släppt taget men trängs tätt. De kan glida förbi varandra.
-- **Gasform:** barnen springer fritt över hela skolgården, långt ifrån varandra.
-
-**Temperaturen** är hur fort barnen rör sig i genomsnitt. Ju varmare, desto livligare. Vid **den absoluta nollpunkten** skulle alla barn stå helt stilla – lugnare än så går inte.
-
-</div>
 
 ## Värme sprids på tre sätt
 
