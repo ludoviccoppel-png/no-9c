@@ -28,6 +28,12 @@ Samma frågor som i läxförhöret. Försök svara själv först, klicka sedan p
 
 ### Värme
 
+<div markdown="1" style="border:1px solid #f0c36d;border-left:5px solid #d97706;background:#fffaf0;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+📖 **Obs – i boken:** I boken står att *värme är rörelse hos molekylerna*. Mer exakt: molekylernas rörelse är ämnets **inre energi** (termisk energi). **Värme** är den energi som går över från något varmt till något kallare. En kopp te *har* alltså inte värme – den har inre energi och *avger* värme till rummet.
+
+</div>
+
 <details><summary>11) Vad är värme, och vad är temperatur ett mått på?</summary>Värme är energi som överförs från något varmare till något kallare. Temperatur är ett mått på hur snabbt partiklarna (molekylerna) i ett ämne rör sig.</details>
 <details><summary>12) Beskriv hur partiklarna rör sig i fast form, vätskeform och gasform.</summary>Fast form: partiklarna sitter tätt på fasta platser och vibrerar. Vätskeform: partiklarna sitter tätt men kan glida förbi varandra. Gasform: partiklarna är långt ifrån varandra och rör sig snabbt och fritt åt alla håll.</details>
 <details><summary>13) Vad är den absoluta nollpunkten?</summary>Den lägsta temperatur som finns, ca <b>−273 °C</b> (0 K). Där har partiklarna så lite rörelse som det överhuvudtaget går.</details>
