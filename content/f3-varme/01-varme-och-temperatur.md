@@ -68,16 +68,6 @@ När det är varmt på en plats sprider sig värmen. Naturen vill gärna göra s
 
 ![Värme sprids genom ledning, strömning och strålning](img/fys_varmespridning.svg)
 
-<div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
-
-🏃 **Samma skolgård – tre sätt att sprida rörelsen:**
-
-- **Ledning – knuffar som skickas vidare:** barnen står tätt i ett led. De ivriga i ena änden knuffar på grannen, som knuffar på nästa … Rörelsen sprids, men **inget barn byter plats**. Står barnen tätt och håller i varandra (metall) går knuffarna fort. Står de glest (luft, ull, frigolit) når knuffarna knappt fram – det är en isolator.
-- **Strömning – barnen springer själva dit:** barnen i den livliga delen springer över till den lugna delen och **tar med sig sin energi**. Lugna barn fyller platsen de lämnade – det blir en rundgång. Det går bara där barnen kan röra sig fritt: i vätskor och gaser.
-- **Strålning – bollar som kastas:** ett barn kastar bollar till barn långt bort. Den som fångar en boll blir livligare. **Det behövs inga barn emellan** – bollen flyger genom tomrummet, som solens strålning genom rymden. Mörka, matta kläder fångar många bollar (absorberar), blanka ytor får dem att studsa tillbaka (reflekterar).
-
-</div>
-
 ### 1. Ledning
 
 Ledning kan ske i fasta material, vätskor och gaser. **Metaller** är överlägset bäst på att sprida värme genom ledning. Om du värmer något i ena änden kommer värmen ledas vidare till den andra änden, till exempel som på stekpannans handtag. Partiklarna (järnatomer) kommer ha högre rörelse i den varma delen. De kommer att knuffa på de andra järnatomerna så att de till slut också rör sig lika mycket. Värmen sprids sakta till hela föremålet. Att värmen, i olika föremål, sprids olika bra beror främst på hur föremålets atomer är bundna till varandra. Till viss del beror det också på föremålets densitet.
@@ -93,6 +83,16 @@ Strömning sker i **vätskor och gaser**. Enkelt förklarat blandas det varma ma
 ### 3. Strålning
 
 Strålning är ljuspartiklar (**fotoner**) från solen, lampor eller någon annan varm källa. När ljuspartiklar träffar ett föremål omvandlas deras energi till värme.
+
+<div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+🏃 **Samma skolgård – tre sätt att sprida rörelsen:**
+
+- **Ledning – knuffar som skickas vidare:** barnen står tätt i ett led. De ivriga i ena änden knuffar på grannen, som knuffar på nästa … Rörelsen sprids, men **inget barn byter plats**. Står barnen tätt och håller i varandra (metall) går knuffarna fort. Står de glest (luft, ull, frigolit) når knuffarna knappt fram – det är en isolator.
+- **Strömning – barnen springer själva dit:** barnen i den livliga delen springer över till den lugna delen och **tar med sig sin energi**. Lugna barn fyller platsen de lämnade – det blir en rundgång. Det går bara där barnen kan röra sig fritt: i vätskor och gaser.
+- **Strålning – bollar som kastas:** ett barn kastar bollar till barn långt bort. Den som fångar en boll blir livligare. **Det behövs inga barn emellan** – bollen flyger genom tomrummet, som solens strålning genom rymden. Mörka, matta kläder fångar många bollar (absorberar), blanka ytor får dem att studsa tillbaka (reflekterar).
+
+</div>
 
 ## Testa dig själv
 
