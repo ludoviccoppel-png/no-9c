@@ -66,7 +66,7 @@ I vardagen säger vi ofta att något ”har mycket värme” när det är varmt.
 
 När det är varmt på en plats sprider sig värmen. Naturen vill gärna göra så att det blir samma temperatur överallt. Värme sprids på tre olika sätt.
 
-![Värme sprids genom ledning, strömning och strålning](img/fys_varmespridning.svg)
+![Värme sprids genom ledning, strömning och strålning](img/fys_varmespridning_anim.svg)
 
 ### 1. Ledning
 
