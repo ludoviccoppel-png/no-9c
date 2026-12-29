@@ -1,0 +1,27 @@
+name: Publicering
+# Kopierar lärarens val (Publicerad/Dold) från databasen till docs/data/pub.json,
+# som elevernas sidor läser. Körs var 10:e minut och kan startas med "Run workflow".
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicering
+  cancel-in-progress: true
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/sync_pub.py
+      - name: Spara
+        run: |
+          git add docs/data/pub.json
+          if git diff --cached --quiet; then echo "Inget att uppdatera"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publicering: uppdatera dolda sidor"
+          git pull --rebase
+          git push

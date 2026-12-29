@@ -43,3 +43,7 @@ Filmer från YouTube laddas först när du klickar på dem. Länkar till Begrepp
 ## Webbhotell
 
 Sidan ligger på GitHub Pages. Som för alla webbplatser tar webbhotellet emot tekniska uppgifter, till exempel IP-adress, när sidan laddas.
+
+## Vad som är publicerat
+
+Läraren väljer vilka sidor och avsnitt som syns. Listan över dolda sidor ligger på den här webbplatsen, så elevernas sidor hämtar inget från andra webbplatser. Bara läraren loggar in, med sitt Google-konto, för att ändra vad som är publicerat.

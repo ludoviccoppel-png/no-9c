@@ -313,6 +313,8 @@ def page(title, body, navhtml, prefix='../', color='#2b7bb9', crumbs='', subj=('
 <link rel="icon" href="{prefix}img/favicon.svg">
 <script>{js}</script>
 <script src="{prefix}assets/lasupp.js?v={ASSET_V}" defer></script>
+<script>document.documentElement.classList.add('pub-wait');setTimeout(function(){{document.documentElement.classList.remove('pub-wait')}},1500)</script>
+<script src="{prefix}assets/pub.js?v={ASSET_V}" defer></script>
 </head><body style="--c:{color}">
 <header class="top"><button class="menu" onclick="document.body.classList.toggle('navopen')" aria-label="Meny">☰</button>{switcher(prefix)}</header>
 <div class="wrap">{navhtml}
@@ -328,7 +330,7 @@ def build():
     secs = collect()
     # docs/data/veckoplanering.html uppdateras dagligen direkt på GitHub (från OneNote) – behåll den
     keep = {}
-    for fn in ('veckoplanering.html', 'veckoplanering-7b.html', 'veckoplanering-8d.html'):
+    for fn in ('veckoplanering.html', 'veckoplanering-7b.html', 'veckoplanering-8d.html', 'pub.json'):
         vp = os.path.join(OUT, 'data', fn)
         if os.path.exists(vp):
             keep[fn] = open(vp, encoding='utf-8').read()
@@ -343,6 +345,9 @@ def build():
     os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
     for k, v in keep.items():
         open(os.path.join(OUT, 'data', k), 'w', encoding='utf-8').write(v)
+    # data/pub.json: dolda sidor/avsnitt (skrivs av GitHub-flödet Publicering från lärarens val)
+    if 'pub.json' not in keep:
+        open(os.path.join(OUT, 'data', 'pub.json'), 'w', encoding='utf-8').write('{"hidden": []}\n')
     import json as _json
     def heads(body):
         return [[slugify_unicode(re.sub(r'[*_`]', '', h).strip(), '-'), re.sub(r'[*_`]', '', h).strip()]

@@ -280,3 +280,6 @@ li.chk-done > .chk-item { color: #5f6b73; }
 .chk-save { display: inline-flex; align-items: center; gap: .4rem; font-size: .9rem; cursor: pointer; }
 .chk-save input { width: 1.05rem; height: 1.05rem; accent-color: #2e7d32; }
 @media print { .chk-bar, .chk-reset { display: none; } }
+
+/* publicering: göm innehållet tills listan över dolda sidor är läst (max 1,5 s) */
+html.pub-wait main,html.pub-wait nav.side,html.pub-wait .cards{visibility:hidden}
