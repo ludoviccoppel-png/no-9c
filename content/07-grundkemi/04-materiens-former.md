@@ -3,7 +3,7 @@ title: Materiens olika former – partikelmodell
 ---
 Nästan all materia kan finnas i tre **aggregationsformer** (faser): **fast fas**, **vätskefas** och **gasfas**. Luften du andas innehåller syre i gasfas, vattnet du dricker är i vätskefas och asfalten på trottoaren är i fast fas.
 
-I **partikelmodellen** ritar vi ämnets minsta delar – atomer, molekyler eller joner – som kulor. Partiklarna rör sig hela tiden: de vibrerar och flyttar sig. Partiklarnas sammanlagda rörelseenergi kallas **värmeenergi**, och **temperaturen** är ett mått på hur snabbt de rör sig. Ju varmare, desto snabbare.
+I **partikelmodellen** ritar vi ämnets minsta delar – atomer, molekyler eller joner – som kulor. Partiklarna rör sig hela tiden: de vibrerar och flyttar sig. Partiklarnas sammanlagda rörelseenergi kallas **värmeenergi**, och **temperaturen** är ett mått på hur snabbt de rör sig. Ju högre temperatur, desto snabbare.
 
 Lägre än att partiklarna står helt stilla kan det inte bli. Den lägsta möjliga temperaturen kallas **absoluta nollpunkten** och ligger vid ungefär −273,15 °C.
 
