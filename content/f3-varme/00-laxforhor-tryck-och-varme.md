@@ -30,7 +30,9 @@ Samma frågor som i läxförhöret. Försök svara själv först, klicka sedan p
 
 <div markdown="1" style="border:1px solid #f0c36d;border-left:5px solid #d97706;background:#fffaf0;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
 
-📖 **Obs – i boken:** I boken står att *värme är rörelse hos molekylerna*. Mer exakt: molekylernas rörelse är ämnets **inre energi** (termisk energi). **Värme** är den energi som går över från något varmt till något kallare. Ta bokens exempel: när man gnuggar händerna känns händerna varmare. Molekylerna i huden rör sig snabbare, så händernas inre energi har ökat. Temperaturen har också stigit, och det är den som en termometer mäter – inte den inre energin. Därefter avger händerna **värme** till luften.
+📖 **Obs – i boken:** I boken står att *värme är rörelse hos molekylerna*. Mer exakt: **temperatur** är ett mått på hur snabbt partiklarna rör sig, och **värme** är energi som överförs från högre till lägre temperatur.
+
+Ta bokens exempel: när man gnuggar händerna stiger temperaturen, eftersom partiklarna i huden far snabbare. Därefter avger händerna **värme** till luften – partiklarna i händerna rör sig långsammare och partiklarna i luften snabbare.
 
 </div>
 
