@@ -52,7 +52,7 @@ Värme går alltid **från högre till lägre temperatur**, aldrig tvärtom. Öv
 
 📖 **Obs:** I boken står att *värme är rörelse hos molekylerna*. Mer exakt: **temperatur** är ett mått på hur snabbt partiklarna rör sig i genomsnitt, och **värme** är energi som överförs från högre till lägre temperatur.
 
-Ta bokens exempel: när man gnuggar händerna stiger temperaturen, eftersom friktionen gör att partiklarna i huden rör sig snabbare (mekaniskt arbete omvandlas till termisk energi). Därefter avger händerna **värme** till luften – partiklarna i händerna rör sig långsammare och partiklarna i luften snabbare.
+Ta bokens exempel: när man gnuggar händerna stiger temperaturen, eftersom friktionen gör att partiklarna i huden rör sig snabbare (energin i rörelsen när du gnuggar byter form – partiklarna i huden får mer rörelseenergi). Därefter avger händerna **värme** till luften – partiklarna i händerna rör sig långsammare och partiklarna i luften snabbare.
 
 </div>
 
