@@ -19,7 +19,7 @@ Skriv innan du börjar:
 
 ## Material
 
-- Kokplatta (eller gasbrännare med trefot och nät)
+- Gasbrännare, tändare, trefot och nät
 - 2 lika stora bägare (250 ml)
 - Termometer eller temperaturgivare
 - Våg
@@ -33,9 +33,10 @@ Skriv innan du börjar:
 
 | Risk | Vad kan hända? | Så undviker vi det |
 |---|---|---|
-| Het kokplatta och heta bägare | Brännskador. | Rör inte plattan. Flytta bara bägare med grytlapp eller degeltång, och låt dem svalna innan du diskar. |
-| Varm olja | Varm olja ger värre brännskador än vatten och kan stänka. Blir oljan för varm kan den börja ryka och till slut ta eld. | Värm oljan **högst till 80 °C**. Lämna aldrig oljan utan uppsikt. Häll **aldrig vatten i varm olja**. |
-| Brand i olja | Oljan kan ta eld om den blir mycket varm. | Stäng av plattan och kväv lågan med ett lock eller en brandfilt. **Aldrig vatten!** Säg till läraren direkt. |
+| Gaslåga | Brännskador. Hår eller kläder kan fatta eld. | Sätt upp långt hår och ta av löst hängande kläder. Ha inget brännbart nära lågan. Kontrollera att slangen är hel och sitter fast. Stäng av gasen när du är klar. |
+| Het trefot, nät och bägare | Brännskador. | Rör inte trefoten eller nätet. Flytta bara bägare med grytlapp eller degeltång, och låt dem svalna innan du diskar. |
+| Varm olja | Varm olja ger värre brännskador än vatten och kan stänka. Blir oljan för varm kan den börja ryka och till slut ta eld. Olja som stänker eller rinner ner i lågan kan börja brinna. | Värm oljan **högst till 80 °C**. Fyll bägaren högst till hälften och rör försiktigt. Lämna aldrig oljan utan uppsikt. Häll **aldrig vatten i varm olja**. |
+| Brand i olja | Oljan kan ta eld om den blir mycket varm. | Stäng av gasen och kväv lågan med ett lock eller en brandfilt. **Aldrig vatten!** Säg till läraren direkt. |
 | Kokande vatten | Skållning av vatten eller ånga. | Håll ansiktet borta från bägaren. Låt inte vattnet koka över. |
 | Glas som spricker | Skärsår och spill av varm vätska. | Använd bara hela bägare utan sprickor. Ställ inte en het bägare på ett kallt, blött underlag. |
 | Spill av olja | Halt golv. | Torka upp spill direkt. |
@@ -46,7 +47,7 @@ Skriv innan du börjar:
 
 1. Fyll en bägare halvfull med isbitar och fyll på med kallt vatten så att isen nästan täcks.
 2. Rör om och mät temperaturen. Skriv in den vid tiden 0.
-3. Sätt bägaren på kokplattan och starta tidtagaruret.
+3. Tänd brännaren och ställ in en lagom stor blå låga. Sätt bägaren på nätet och starta tidtagaruret.
 4. Rör om hela tiden och läs av temperaturen **var 30:e sekund**. Håll termometern i vattnet, inte mot botten.
 5. Skriv upp när all is har smält.
 6. Fortsätt tills vattnet har kokat i någon minut. Skriv upp när vattnet börjar koka.
@@ -59,8 +60,8 @@ Skriv innan du börjar:
 
 1. Väg upp **100 g vatten** i den ena bägaren och **100 g olja** i den andra. (100 g olja är lite mer än 100 ml, eftersom olja har lägre densitet.)
 2. Mät starttemperaturen i båda.
-3. Ställ bägaren med vatten på kokplattan och starta tidtagaruret. Rör om och läs av temperaturen **var 30:e sekund** i 4 minuter.
-4. Låt kokplattan svalna till samma läge, eller använd en likadan kokplatta med samma inställning. Gör sedan likadant med oljan.
+3. Ställ in en blå låga och **ändra inte lågan** under försöket. Ställ bägaren med vatten på nätet och starta tidtagaruret. Rör om och läs av temperaturen **var 30:e sekund** i 4 minuter.
+4. Gör sedan likadant med oljan, med **samma låga** och en ny, sval trefot och nät – eller värm vattnet och oljan samtidigt på två brännare med lika stora lågor.
 5. **Avbryt direkt om oljan når 80 °C.**
 
 | Tid (min) | 0 | 0,5 | 1 | 1,5 | 2 | 2,5 | 3 | 3,5 | 4 |
@@ -76,7 +77,7 @@ Rita ett diagram för varje del med **tid** på x-axeln och **temperatur** på y
 
 1. Hur ändrades temperaturen medan isen smälte? Hur ändrades den när all is hade smält?
 2. Vad hände med temperaturen när vattnet kokade?
-3. Kokplattan tillförde energi hela tiden. Vart tog energin vägen när temperaturen stod still? (Tänk på hur partiklarna sitter ihop i is och i vatten.)
+3. Brännaren tillförde energi hela tiden. Vart tog energin vägen när temperaturen stod still? (Tänk på hur partiklarna sitter ihop i is och i vatten.)
 4. Vilken vätska fick störst temperaturökning i del B? Hur många gånger större ungefär?
 5. Förklara skillnaden med hjälp av begreppet **specifik värmekapacitet**.
 6. Var försöket rättvist? Vad kan ha påverkat resultatet, och hur skulle du kunna göra försöket bättre?
