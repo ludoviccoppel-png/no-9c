@@ -3,33 +3,35 @@ title: Värmekapacitet
 ---
 <div class="bok-rad"><div class="bok"><img src="../img/bok_titano_fysik.svg" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 24–29</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp/read?position=epubcfi(%2F6%2F4%5Bitemref_1%5D!%2F4%2F188%5Btext_005f%5D~14.25556)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik, sid. 25</span></a></div>
 
-**Kinetisk energi** = rörelseenergi, den energi som lagras i ämnen genom att partiklarna rör sig fortare.
+På sidan [Värme och temperatur](01-varme-och-temperatur.html) såg vi att energi kan finnas **lagrad i ett föremål** eller vara **på väg mellan föremål** – det som är på väg kallar vi **värme**. När ett föremål tar upp värme stiger dess temperatur. Men hur mycket temperaturen stiger beror på vilket ämne det är.
 
-Om samma mängd vatten och järn mottar lika mycket energi (värme) så kommer järnets temperaturökning att vara ungefär **9 gånger större** än vattnets.
+Om samma mängd vatten och järn tar upp lika mycket energi (värme) så kommer järnets temperaturökning att vara ungefär **9 gånger större** än vattnets.
 
-Man säger att olika ämnen har olika kapacitet att lagra inre energi (den energi som är kopplad till temperatur, bland annat rörelseenergi). Den förmåga kallas **specifik värmekapacitet** och är olika för olika ämnen.
+Olika ämnen behöver alltså olika mycket energi för att temperaturen ska stiga. Den egenskapen kallas **specifik värmekapacitet**:
 
-## Hur lagras energin i ett ämne?
+> **Specifik värmekapacitet** är hur mycket energi som behövs för att höja temperaturen hos **1 kg** av ett ämne med **1 °C**.
 
-När du värmer något ger du partiklarna energi. Energin kan lagras på **två sätt**:
+## Vart tar energin vägen i ämnet?
+
+När ett ämne tar upp värme får partiklarna mer energi. Den energin kan lagras på **två sätt**:
 
 1. **Som rörelseenergi.** Partiklarna rör sig och vibrerar snabbare. Det är *bara den här delen* som syns som en högre temperatur – temperaturen är ju ett mått på hur snabbt partiklarna rör sig.
-2. **Som energi i krafterna mellan partiklarna.** Partiklarna hålls ihop av bindningar, ungefär som om de satt fast med små fjädrar. En del av energin går åt till att töja ut ”fjädrarna” och till att få molekylerna att snurra och vrida sig. Den energin lagras i ämnet, men den höjer inte temperaturen.
+2. **I krafterna mellan partiklarna.** Partiklarna hålls ihop, ungefär som om de satt fast med små fjädrar. En del av energin går åt till att töja ut ”fjädrarna” och till att få molekylerna att snurra och vrida sig. Den energin lagras i ämnet, men den höjer inte temperaturen.
 
-Energin du tillför delas alltså upp. Ju mer som går till det andra sättet, desto långsammare stiger temperaturen – och desto högre värmekapacitet har ämnet.
+Energin som tas upp delas alltså upp. Ju mer som går till det andra sättet, desto långsammare stiger temperaturen – och desto högre värmekapacitet har ämnet.
 
 <img src="../img/fys_varmekapacitet.svg" alt="Järnatomer vibrerar snabbare och blir varma fort, vattenmolekyler snurrar och töjer sina bindningar och blir varma långsamt" style="max-width:640px;width:100%" loading="lazy">
 
 ### Varför har vatten så hög värmekapacitet?
 
-- **Vattenmolekylerna drar hårt i varandra.** Krafterna mellan vattenmolekylerna är ovanligt starka. Mycket av energin går åt till att töja ut ”fjädrarna” mellan molekylerna och till att få molekylerna att snurra – i stället för att öka farten.
+- **Vattenmolekylerna drar hårt i varandra.** Krafterna mellan vattenmolekylerna är ovanligt starka. Mycket av energin går åt till att töja ut ”fjädrarna” mellan molekylerna och till att få molekylerna att snurra – i stället för att öka farten. Därför behöver vatten ungefär dubbelt så mycket energi som matolja för att temperaturen ska stiga lika mycket.
 - **Det finns många partiklar i ett kilo vatten.** En vattenmolekyl är lätt, så 1 kg vatten innehåller ungefär tre gånger så många partiklar som 1 kg järn. Energin måste delas på fler partiklar, och då ökar var och en sin fart mindre.
 
-I **järn** sitter atomerna i ett fast mönster. Nästan all energi går direkt till att få atomerna att vibrera snabbare – därför blir järnet varmt fort.
+I **järn** sitter atomerna i ett fast mönster. Nästan all energi går direkt till att få atomerna att vibrera snabbare – därför stiger järnets temperatur fort.
 
 ### Energin kommer tillbaka
 
-Energin som lagrats försvinner inte. När ämnet svalnar lämnas samma mängd energi tillbaka som värme till omgivningen. Därför kan ett ämne med hög värmekapacitet **värma** länge:
+Energin som lagrats finns kvar i ämnet. När ämnet svalnar ger det ifrån sig samma mängd energi som värme till omgivningen. Därför kan ett ämne med hög värmekapacitet **värma** länge:
 
 - En **värmeflaska** med varmt vatten håller dig varm hela kvällen.
 - **Fyllningen i en pizza** (som innehåller mycket vatten) bränner i munnen, fast kanten redan har svalnat.
@@ -48,9 +50,9 @@ Energin som behövs för att värma **1 kg** av ett ämne **1 grad**:
 | järn | ca 450 J |
 | koppar | ca 390 J |
 
-Ju större siffra, desto mer energi kan ämnet lagra – och desto långsammare ändras temperaturen.
+Ju större siffra, desto mer energi behövs för att höja temperaturen – och desto långsammare ändras temperaturen. Ämnet kan också ge ifrån sig mer värme när det svalnar.
 
-**Vatten har en hög specifik värmekapacitet.** Det krävs mycket värme för att höja vattnets temperatur. Å andra sidan kan vatten avge mycket energi när det svalnar.
+**Vatten har en hög specifik värmekapacitet.** Det krävs mycket värme för att höja vattnets temperatur. Å andra sidan ger vatten ifrån sig mycket värme när det svalnar.
 
 Det gör att vattnets temperatur förändras långsamt. Vatten i sjö och hav värms upp långsammare än land, och det svalnar långsammare än land.
 
@@ -61,8 +63,9 @@ Det gör att vattnets temperatur förändras långsamt. Vatten i sjö och hav v�
 
 ## Testa dig själv
 
-<details><summary>1) Vad menas med specifik värmekapacitet?</summary>Hur mycket energi ett ämne kan lagra när temperaturen ändras. Ett ämne med hög värmekapacitet behöver mycket energi för att bli varmare.</details>
-<details><summary>2) Vad händer om lika mycket vatten och järn får lika mycket värme?</summary>Järnet blir ungefär 9 gånger varmare (får 9 gånger större temperaturökning), eftersom vatten har mycket högre värmekapacitet.</details>
+<details><summary>1) Vad menas med specifik värmekapacitet?</summary>Hur mycket energi som behövs för att höja temperaturen hos 1 kg av ett ämne med 1 °C. Ett ämne med hög värmekapacitet behöver mycket energi för att temperaturen ska stiga.</details>
+<details><summary>2) Vad händer om lika mycket vatten och järn får lika mycket värme?</summary>Järnets temperatur stiger ungefär 9 gånger mer än vattnets, eftersom vatten har mycket högre värmekapacitet.</details>
 <details><summary>3) Varför är det ofta svalare vid havet en varm sommardag, och mildare vid havet en kall höstkväll?</summary>Vatten har hög värmekapacitet och ändrar temperatur långsamt. Havet värms upp långsammare än land på sommaren och svalnar långsammare på hösten – det jämnar ut temperaturen nära kusten.</details>
-<details><summary>4) Var lagras energin när du värmer vatten?</summary>Dels som rörelseenergi – molekylerna rör sig snabbare (det höjer temperaturen). Dels i krafterna mellan molekylerna – energi går åt till att töja ”fjädrarna” mellan molekylerna och få dem att snurra. Den delen höjer inte temperaturen.</details>
-<details><summary>5) Varför bränner fyllningen i en pizza mer än kanten?</summary>Fyllningen innehåller mycket vatten, som har hög värmekapacitet. Den har lagrat mycket energi och ger ifrån sig den till munnen.</details>
+<details><summary>4) Var lagras energin när vatten tar upp värme?</summary>Dels som rörelseenergi – molekylerna rör sig snabbare (det höjer temperaturen). Dels i krafterna mellan molekylerna – energi går åt till att töja ”fjädrarna” mellan molekylerna och få dem att snurra. Den delen höjer inte temperaturen.</details>
+<details><summary>5) Varför bränner fyllningen i en pizza mer än kanten?</summary>Fyllningen innehåller mycket vatten, som har hög värmekapacitet. Den har lagrat mycket energi och ger ifrån sig mycket värme till munnen.</details>
+<details><summary>6) Vatten och matolja får lika mycket värme. Vilken vätska får störst temperaturökning, och varför?</summary>Matoljan. Vatten behöver ungefär dubbelt så mycket energi för att temperaturen ska stiga lika mycket, eftersom en stor del av energin i vatten går till att molekylerna snurrar och drar i varandra – inte till att de rör sig snabbare.</details>
