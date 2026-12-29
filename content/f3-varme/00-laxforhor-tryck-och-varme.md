@@ -28,7 +28,7 @@ Samma frågor som i läxförhöret. Försök svara själv först, klicka sedan p
 
 ### Värme
 
-<details><summary>11) Vad är värme, och vad är temperatur ett mått på?</summary>Värme är energi som går från något varmt till något kallare. Temperatur är ett mått på hur snabbt partiklarna i ett ämne rör sig.</details>
+<details><summary>11) Vad är värme, och vad är temperatur ett mått på?</summary>Värme är rörelse hos molekylerna (partiklarna) – ju snabbare de rör sig, desto varmare är ämnet. Temperatur är ett mått på hur snabbt molekylerna rör sig.</details>
 <details><summary>12) Beskriv hur partiklarna rör sig i fast form, vätskeform och gasform.</summary>Fast form: partiklarna sitter tätt på fasta platser och vibrerar. Vätskeform: partiklarna sitter tätt men kan glida förbi varandra. Gasform: partiklarna är långt ifrån varandra och rör sig snabbt och fritt åt alla håll.</details>
 <details><summary>13) Vad är den absoluta nollpunkten?</summary>Den lägsta temperatur som finns, ca <b>−273 °C</b> (0 K). Där har partiklarna så lite rörelse som det överhuvudtaget går.</details>
 <details><summary>14) Redogör för de tre olika sätt som värme sprids på. Ge ett exempel på varje.</summary><b>Ledning:</b> värmen går från partikel till partikel i ett material, t.ex. ett stekpannehandtag som blir varmt. <b>Strömning:</b> varm vätska eller gas stiger och tar med sig värmen, t.ex. luft som cirkulerar från ett element. <b>Strålning:</b> värme sprids som strålning, även genom tomrum, t.ex. solens värme eller värmen från en brasa.</details>
