@@ -29,6 +29,12 @@ Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket (förenklat)
 
 **Värme är överföring av energi från ett område till ett annat område med lägre temperatur.**
 
+**Temperatur** säger hur snabbt partiklarna i ett föremål rör sig i genomsnitt. Ju snabbare de rör sig, desto högre temperatur. Temperaturen mäts med en termometer.
+
+**Värme** är något som händer *mellan* två föremål med olika temperatur. När ett varmt och ett kallt föremål rör vid varandra krockar de snabba partiklarna i det varma föremålet med de långsammare partiklarna i det kalla. Vid krockarna lämnar de snabba partiklarna över en del av sin energi. De varma partiklarna saktar då in och de kalla får fart – det varma föremålet svalnar och det kalla blir varmare.
+
+Värme går alltid **från högre till lägre temperatur**, aldrig tvärtom. Överföringen fortsätter tills båda föremålen har **samma temperatur**. Då slutar värmen att flytta sig, och man säger att föremålen är i **termisk jämvikt**.
+
 <div markdown="1" style="border:1px solid #f0c36d;border-left:5px solid #d97706;background:#fffaf0;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
 
 📖 **Obs – i boken:** I boken står att *värme är rörelse hos molekylerna*. Mer exakt: **temperatur** är ett mått på hur snabbt partiklarna rör sig i genomsnitt, och **värme** är energi som överförs från högre till lägre temperatur.
