@@ -11,7 +11,7 @@ Partiklarna är i ständig rörelse. De kan flytta på sig och vibrera runt en m
 
 Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket innebär att de är helt stilla och då är även temperaturen så låg som den kan bli. Denna absolut lägsta temperatur som något kan ha kallas för **den absoluta nollpunkten** och ligger på ungefär **−273,15 °C**.
 
-![Partiklarna i fast form, vätskeform och gasform](img/fys_tillstand.svg)
+![Partiklarna i fast form, vätskeform och gasform](img/fys_tillstand_anim.svg)
 
 <div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
 
