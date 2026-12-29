@@ -1,5 +1,5 @@
 ---
-title: "Laboration: is, vatten och olja"
+title: Laboration – is, vatten och olja
 ---
 > **ANVÄND SKYDDSGLASÖGON!** Varm olja och varmt vatten kan ge brännskador. Läs riskanalysen innan du börjar.
 
