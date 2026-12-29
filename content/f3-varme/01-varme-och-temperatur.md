@@ -113,7 +113,7 @@ Strålning behöver inget ämne att färdas i. Därför kan den gå genom tomrum
 
 - **Ledning – knuffar som skickas vidare:** barnen står tätt i ett led. De ivriga i ena änden knuffar på grannen, som knuffar på nästa … Rörelsen sprids, men **inget barn byter plats**. Står barnen tätt och håller i varandra (metall) går knuffarna fort. Står de glest (luft, ull, frigolit) når knuffarna knappt fram – det är en isolator.
 - **Strömning – barnen springer själva dit:** barnen i den livliga delen springer över till den lugna delen och **tar med sig sin energi**. Lugna barn fyller platsen de lämnade – det blir en rundgång. Det går bara där barnen kan röra sig fritt: i vätskor och gaser.
-- **Strålning – bollar som kastas:** ett barn kastar bollar till barn långt bort. Den som fångar en boll blir livligare. **Det behövs inga barn emellan** – bollen flyger genom tomrummet, som solens strålning genom rymden. Mörka, matta kläder fångar många bollar (absorberar), blanka ytor får dem att studsa tillbaka (reflekterar).
+- **Strålning – bollar som kastas:** ett livligt barn kastar bollar till barn långt bort. Varje boll bär med sig lite energi. Den som fångar en boll **får den energin** och börjar röra sig snabbare – barnet blir livligare, alltså stiger temperaturen. Den som kastar ger samtidigt bort energi. **Det behövs inga barn emellan** – bollen flyger genom tomrummet, som solens strålning genom rymden. Mörka, matta kläder fångar många bollar (absorberar), blanka ytor får dem att studsa tillbaka (reflekterar).
 
 </div>
 
