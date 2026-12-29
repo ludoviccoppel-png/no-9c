@@ -21,7 +21,7 @@ Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket (förenklat)
 - **Vätskeform:** barnen har släppt taget men trängs tätt. De kan glida förbi varandra.
 - **Gasform:** barnen springer fritt över hela skolgården, långt ifrån varandra.
 
-**Temperaturen** är hur fort barnen rör sig i genomsnitt. Ju varmare, desto livligare. Vid **den absoluta nollpunkten** skulle alla barn stå helt stilla – lugnare än så går inte.
+**Temperaturen** är hur fort barnen rör sig i genomsnitt. Ju högre temperatur, desto livligare. Vid **den absoluta nollpunkten** skulle alla barn stå helt stilla – lugnare än så går inte.
 
 </div>
 
