@@ -100,6 +100,12 @@ Strålning är ljuspartiklar (**fotoner**) från solen, lampor eller någon anna
 
 </div>
 
+## Alla tre sätten på en gång
+
+När du kokar vatten i en kastrull sprids värmen på alla tre sätten samtidigt: värmen **leds** genom kastrullens botten och ut i handtaget, vattnet **strömmar** runt när det varma vattnet stiger och det kalla sjunker, och lågan och den heta kastrullen sänder ut **strålning** åt sidorna.
+
+![Ledning, strömning och strålning när man kokar vatten i en kastrull](../img/fys_kastrull_spridning.svg)
+
 ## Testa dig själv
 
 Svara först själv. Klicka sedan på frågan för att se svaret.
