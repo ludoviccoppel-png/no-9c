@@ -27,6 +27,16 @@ Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket (förenklat)
 
 ## Värme och temperatur
 
+<div markdown="1" style="border:1px solid #b9dfc6;border-left:5px solid #2e9e5b;background:#f3fbf6;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+⚡ **Kort om energi (innan vi går vidare):**
+I fysiken är **energi** det som gör att saker kan förändras – till exempel få fart, lyfta, lysa eller bli varmare. Energi mäts i **joule (J)**.
+
+- Energi som finns i ett föremål (t.ex. termisk energi i vattnet i ett badkar).
+- Energi som är på väg mellan föremål på grund av en temperaturskillnad – det kallar vi **värme**.
+
+</div>
+
 **Värme är överföring av energi från ett område till ett annat område med lägre temperatur.**
 
 **Temperatur** säger hur snabbt partiklarna i ett föremål rör sig i genomsnitt. Ju snabbare de rör sig, desto högre temperatur. Temperaturen mäts med en termometer.
