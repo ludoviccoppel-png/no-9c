@@ -10,9 +10,15 @@ I den här laborationen undersöker du två saker:
 
 Läs först [Värme och temperatur](01-varme-och-temperatur.html) och [Värmekapacitet](02-varmekapacitet.html).
 
+<div markdown="1" style="border:1px solid #b9dfc6;border-left:5px solid #2e9e5b;background:#f3fbf6;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+📝 **Det här lämnar du in:** två grafer som du ritar **för hand**, **enskilt** – en för del A och en för del B. Ni gör mätningarna i grupp, men varje elev ritar sina egna grafer. Hur graferna ska se ut står under [Resultat](#resultat).
+
+</div>
+
 ## Hypotes
 
-Skriv innan du börjar:
+Tänk efter och diskutera i gruppen innan ni börjar (lämnas inte in):
 
 1. Hur tror du att temperaturen ändras medan isen smälter? Stiger den hela tiden?
 2. Vilken av vätskorna tror du får störst temperaturökning – vatten eller olja? Varför?
@@ -71,9 +77,26 @@ Skriv innan du börjar:
 
 ## Resultat
 
-Rita ett diagram för varje del med **tid** på x-axeln och **temperatur** på y-axeln. I del B ritar du vattnet och oljan i samma diagram, med olika färger.
+Rita **två grafer för hand** på rutat papper. Varje elev ritar sina egna.
 
-## Analys
+**Graf 1 – is i vatten (del A)**
+- **Tid (min)** på x-axeln och **temperatur (°C)** på y-axeln. Låt y-axeln gå från 0 till 100 °C.
+- Sätt ut en punkt för varje mätning och dra en linje mellan punkterna.
+- Markera med en pil när **all is har smält** och när **vattnet började koka**.
+
+**Graf 2 – vatten och olja (del B)**
+- Samma axlar: **tid (min)** och **temperatur (°C)**.
+- Rita vattnet och oljan i **samma graf** med **olika färger**, och skriv vilken färg som är vilken vätska.
+
+**Båda graferna ska ha:**
+- en rubrik
+- namn på axlarna med enhet, till exempel ”Temperatur (°C)”
+- en jämn skala på båda axlarna
+- ditt namn
+
+## Diskutera i gruppen
+
+De här frågorna lämnas inte in, men tänk igenom dem – de hjälper dig att förstå graferna.
 
 1. Hur ändrades temperaturen medan isen smälte? Hur ändrades den när all is hade smält?
 2. Vad hände med temperaturen när vattnet kokade?
