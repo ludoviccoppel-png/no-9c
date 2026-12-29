@@ -31,8 +31,9 @@ Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket (förenklat)
 
 ⚡ **Kort om energi (innan vi går vidare):**
 I fysiken är **energi** det som gör att saker kan förändras – till exempel få fart, lyfta, lysa eller bli varmare. Energi mäts i **joule (J)**.
+Energi kan antingen finnas lagrad i ett föremål eller vara på väg mellan föremål:
 
-- Energi som finns i ett föremål (t.ex. termisk energi i vattnet i ett badkar).
+- Energi som finns i ett föremål (till exempel termisk energi i vattnet i ett badkar).
 - Energi som är på väg mellan föremål på grund av en temperaturskillnad – det kallar vi **värme**.
 
 Energi kan **tas upp**, **ges ifrån** eller **byta form** – till exempel från elektrisk energi i en spisplatta till värme som går in i kastrullen.
