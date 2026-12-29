@@ -32,7 +32,7 @@ Kall gas → partiklarna rör sig långsammare → lägre tryck i en sluten beh�
 'En låda väger 300 N och står på en yta på 0,5 m². Hur stort är trycket?',
 'En elev med massan 60 kg står på båda fötterna. Skorna har tillsammans arean 0,04 m². Hur stort är trycket i kPa?',
 'Samma elev tar på sig snöskor med arean 0,3 m². Hur stort blir trycket nu?',
-'Hur stort är trycket på 8 meters djup?',
+'Hur stort är trycket på 8 meters djup? (Lufttrycket vid havsytan är ca 100 kPa.)',
 'Räkna om: 2 500 Pa = ____ kPa &nbsp;&nbsp; 1 013 hPa = ____ Pa'],1))}
 <h3>B. Förklara</h3>
 {''.join(f'<div class="q">{i}. {t}{L(n)}</div>' for i,(t,n) in enumerate([

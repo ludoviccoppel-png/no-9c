@@ -2,7 +2,7 @@ from playwright.sync_api import sync_playwright
 T=["Vad beror tryck på? Skriv formeln för tryck.","Vilken enhet har tryck? Hur många pascal är 1 hPa och 1 kPa?",
 "En låda med tyngden 200 N står på en yta på 0,5 m². Hur stort är trycket? Visa hur du räknar.",
 "Varför sjunker du mindre ner i snön med skidor än med vanliga kängor?",
-"Vad avgör hur stort trycket är i en vätska? Hur stort är trycket på 5 meters djup?",
+"Vad avgör hur stort trycket är i en vätska? Hur stort är trycket på 5 meters djup? (Lufttrycket vid havsytan är ca 100 kPa.)",
 "Förklara hur ett vattentorn kan ge tryck i kranarna i husen.",
 "Förklara Arkimedes princip. När flyter ett föremål och när sjunker det?",
 "Hur stort är normalt lufttryck vid havsytan? Hur ändras lufttrycket när du klättrar upp på ett högt berg, och varför?",
