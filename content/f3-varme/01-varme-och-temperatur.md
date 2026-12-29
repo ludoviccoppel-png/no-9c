@@ -105,7 +105,7 @@ Allt som är varmt sänder ut **strålning** – solen, en brasa, ett element, e
 
 Det mesta av den strålningen är **infraröd strålning**, även kallad värmestrålning. Den kan vi inte se, men vi känner den som värme på huden, till exempel när vi sitter nära en brasa. Riktigt heta föremål, som solen eller glödtråden i en lampa, sänder dessutom ut synligt ljus.
 
-Strålning behöver inget ämne att färdas i. Därför kan den gå genom tomrum – det är så solens värme når jorden genom rymden. När strålningen träffar ett föremål tas energin upp och föremålet blir varmare. Mörka, matta ytor tar upp mycket strålning, medan blanka ytor reflekterar den.
+Strålning behöver inget ämne att färdas i. Därför kan den gå genom tomrum – det är så solens värme når jorden genom rymden. När strålningen träffar ett föremål tas energin upp och föremålets temperatur stiger. Mörka, matta ytor tar upp mycket strålning, medan blanka ytor reflekterar den.
 
 <div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
 
@@ -128,7 +128,7 @@ När du kokar vatten i en kastrull sprids värmen på alla tre sätten samtidigt
 Svara först själv. Klicka sedan på frågan för att se svaret.
 
 <details><summary>1) Vad är värme?</summary>Värme är energi som överförs från ett område med högre temperatur till ett område med lägre temperatur.</details>
-<details><summary>2) Redogör för de tre olika sätt värme sprids på.</summary><b>Ledning:</b> partiklarna krockar med och knuffar på varandra, så att energin förs vidare genom materialet, t.ex. i en stekpanna. <b>Strömning:</b> varm vätska eller gas har lägre densitet och stiger, kall sjunker, t.ex. luften runt ett element. <b>Strålning:</b> varma föremål sänder ut strålning (mest osynlig infraröd strålning), t.ex. solen, en brasa eller ett element. När strålningen träffar ett föremål tas energin upp och föremålet blir varmare – det fungerar även genom tomrum.</details>
+<details><summary>2) Redogör för de tre olika sätt värme sprids på.</summary><b>Ledning:</b> partiklarna krockar med och knuffar på varandra, så att energin förs vidare genom materialet, t.ex. i en stekpanna. <b>Strömning:</b> varm vätska eller gas har lägre densitet och stiger, kall sjunker, t.ex. luften runt ett element. <b>Strålning:</b> varma föremål sänder ut strålning (mest osynlig infraröd strålning), t.ex. solen, en brasa eller ett element. När strålningen träffar ett föremål tas energin upp och föremålets temperatur stiger – det fungerar även genom tomrum.</details>
 <details><summary>3) Vilka material leder värme bäst?</summary>Metaller, till exempel koppar, aluminium och järn.</details>
 <details><summary>4) Ge exempel på materia som leder värme dåligt.</summary>Trä, luft, plast, ull och frigolit. Därför isolerar kläder med luft emellan, som fleece, bra.</details>
 <details><summary>5) Varför känns en järnstav kallare än en trästav vid samma temperatur?</summary>Järn leder värme mycket bättre än trä. Värmen leds snabbt bort från handen till järnet, så handen kyls och det känns kallt. Trä leder bort värmen dåligt.</details>
