@@ -44,6 +44,15 @@ I en ugn på 200 °C har både luften och bakplåten temperaturen 200 °C. Änd�
 - **Luften** har få partiklar som ligger långt ifrån varandra, och den leder värme dåligt. Det är bara ett fåtal luftpartiklar som krockar med handen, så det går över lite energi per sekund.
 - **Plåten** består av tätt packade metallatomer, och metall leder värme mycket bra. När du tar i plåten krockar väldigt många partiklar med huden samtidigt, och det går över mycket energi på kort tid – huden hinner inte leda bort värmen, och dess temperatur stiger så mycket att du bränner dig.
 
+**Samma sak i bastun:** I en bastu på 80 °C kan man sitta en stund utan problem. Men vatten på 80 °C ger svåra brännskador på några sekunder – fast temperaturen är densamma.
+
+- Vatten är ungefär **800 gånger tätare** än luft. Mot huden finns därför enormt många fler partiklar som lämnar över energi.
+- Vatten **leder värme** ungefär 25 gånger bättre än luft.
+- Vatten har **hög värmekapacitet**. Vattnet närmast huden svalnar knappt när det lämnar över energi. Luften närmast huden svalnar däremot snabbt och bildar ett tunt, svalare lager runt kroppen.
+- I bastun **avdunstar svetten**, och det kyler huden. Under vatten fungerar inte det.
+
+Kastar man vatten på bastuaggregatet känns det plötsligt mycket hetare, fast lufttemperaturen knappt ändras. Det beror på att vattenångan blir till vattendroppar på huden och då lämnar över mycket energi på kort tid.
+
 Temperaturen säger alltså hur snabbt partiklarna rör sig – inte hur mycket energi som kan gå över till dig. Det beror också på hur mycket ämne det finns och hur bra det leder värme. (Jämför med badkaret och tändstickan på sidan [Värme och temperatur](01-varme-och-temperatur.html).)
 
 ### Hur mycket energi behövs?
@@ -79,3 +88,4 @@ Det gör att vattnets temperatur förändras långsamt. Vatten i sjö och hav v�
 <details><summary>5) Varför bränner fyllningen i en pizza mer än kanten?</summary>Fyllningen innehåller mycket vatten, som har hög värmekapacitet. Den har lagrat mycket energi och ger ifrån sig mycket värme till munnen.</details>
 <details><summary>6) Vatten och matolja får lika mycket värme. Vilken vätska får störst temperaturökning, och varför?</summary>Matoljan. Vatten behöver ungefär dubbelt så mycket energi för att temperaturen ska stiga lika mycket, eftersom en stor del av energin i vatten går till att molekylerna snurrar och drar i varandra – inte till att de rör sig snabbare.</details>
 <details><summary>7) Varför kan du sticka in handen i en ugn på 200 °C utan att bränna dig, men inte ta i bakplåten?</summary>Luften och plåten har samma temperatur. Men luften har få partiklar och leder värme dåligt, så lite energi går över till handen. Plåten har tätt packade atomer och metall leder värme bra, så mycket energi går över till huden på kort tid och hudens temperatur stiger så mycket att du bränner dig.</details>
+<details><summary>8) Varför kan man sitta i en bastu på 80 °C, men bränner sig svårt i vatten på 80 °C?</summary>Temperaturen är densamma, men vatten är ungefär 800 gånger tätare än luft och leder värme mycket bättre. Många fler partiklar lämnar över energi till huden, så mycket energi går över på kort tid. Vatten har också hög värmekapacitet, så vattnet närmast huden svalnar knappt. I bastun kyls huden dessutom av svetten som avdunstar.</details>
