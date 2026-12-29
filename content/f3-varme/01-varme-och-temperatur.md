@@ -7,7 +7,7 @@ title: Värme och temperatur
 
 Allt omkring oss – luft, vatten, din hand, en stekpanna – är uppbyggt av mycket små **partiklar**. Partiklar är ett samlingsnamn för de minsta byggstenarna i ett ämne: **atomer** och **molekyler** (flera atomer som sitter ihop). De är så små att man inte kan se dem, inte ens i ett vanligt mikroskop. Att beskriva ämnen som uppbyggda av partiklar kallas **partikelmodellen**.
 
-Partiklarna är i ständig rörelse. De kan flytta på sig och vibrera runt en medelposition. Summan av partiklarnas rörelseenergi kallas för **termisk energi** eller **värmeenergi**. Ju varmare ett ämne är, desto mer rör sig partiklarna som bygger upp det. **Temperatur** är ett mått på hur snabbt partiklarna vibrerar och rör sig.
+Partiklarna är i ständig rörelse. De kan flytta på sig och vibrera runt en medelposition. Summan av partiklarnas rörelseenergi kallas för **termisk energi** eller **värmeenergi**. Ju högre temperatur ett ämne har, desto mer rör sig partiklarna som bygger upp det. **Temperatur** är ett mått på hur snabbt partiklarna vibrerar och rör sig.
 
 Rörelseenergin hos partiklarna kan ju bara bli som minst 0, vilket (förenklat) innebär att de är helt stilla och då är även temperaturen så låg som den kan bli. Denna absolut lägsta temperatur som något kan ha kallas för **den absoluta nollpunkten** och ligger på ungefär **−273,15 °C**.
 
