@@ -32,7 +32,7 @@ Kall gas → partiklarna rör sig långsammare → lägre tryck i en sluten beh�
 'En låda väger 300 N och står på en yta på 0,5 m². Hur stort är trycket?',
 'En elev med massan 60 kg står på båda fötterna. Skorna har tillsammans arean 0,04 m². Hur stort är trycket i kPa?',
 'Samma elev tar på sig snöskor med arean 0,3 m². Hur stort blir trycket nu?',
-'Hur stort är vattentrycket (utöver lufttrycket) på 8 meters djup?',
+'Hur stort är trycket på 8 meters djup?',
 'Räkna om: 2 500 Pa = ____ kPa &nbsp;&nbsp; 1 013 hPa = ____ Pa'],1))}
 <h3>B. Förklara</h3>
 {''.join(f'<div class="q">{i}. {t}{L(n)}</div>' for i,(t,n) in enumerate([
@@ -75,7 +75,7 @@ Kall gas → partiklarna rör sig långsammare → lägre tryck i en sluten beh�
 ('Beskriv hur partiklarna rör sig när is smälter och sedan kokar.',3)],11))}
 
 <h2 class="pb">Facit</h2><div class="fac">
-<b>A.</b><ol><li>p = 300 / 0,5 = 600 Pa</li><li>F = 600 N; p = 600 / 0,04 = 15 000 Pa = 15 kPa</li><li>p = 600 / 0,3 = 2 000 Pa (2 kPa)</li><li>8 · 10 = 80 kPa</li><li>2,5 kPa; 101 300 Pa</li></ol>
+<b>A.</b><ol><li>p = 300 / 0,5 = 600 Pa</li><li>F = 600 N; p = 600 / 0,04 = 15 000 Pa = 15 kPa</li><li>p = 600 / 0,3 = 2 000 Pa (2 kPa)</li><li>Vattnet: 8 · 10 = 80 kPa. Plus lufttrycket ca 100 kPa = ca 180 kPa</li><li>2,5 kPa; 101 300 Pa</li></ol>
 <b>B.</b><ol start="6"><li>Eggen har mycket liten yta, så samma kraft ger stort tryck.</li><li>Trycket i vattnet ökar med djupet, så det är störst längst ner.</li><li>Båten är ihålig och tränger undan mycket vatten – lyftkraften blir lika stor som båtens tyngd. Kulan tränger undan lite vatten, så lyftkraften är mindre än tyngden.</li><li>Lufttrycket utanför sjunker men trycket inne i örat är kvar, så trumhinnan buktar ut.</li><li>Du suger ut luft så att det blir undertryck i sugröret. Lufttrycket på ytan trycker upp drickan.</li></ol>
 <b>C.</b> 1–C, 2–E, 3–F, 4–A, 5–B, 6–D<br>
 <b>D.</b> 1 F (de vibrerar på plats), 2 F (värme går från handen till snöbollen), 3 R, 4 R, 5 F (strålning), 6 R<br>

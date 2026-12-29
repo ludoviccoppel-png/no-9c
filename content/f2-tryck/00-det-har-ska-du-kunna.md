@@ -28,7 +28,7 @@ title: Det här ska du kunna
 
 - tryck med **p = F / A**, t.ex. 200 N på 0,5 m² → 400 Pa
 - tyngd från massa (massa i kg · 10 = tyngd i N) och sedan trycket mot underlaget
-- vattentrycket på ett visst djup, t.ex. 5 m → ca 50 kPa
+- trycket på ett visst djup, t.ex. 5 m → vattnet ger ca 50 kPa, plus lufttrycket ca 100 kPa = ca 150 kPa
 - om mellan Pa, hPa och kPa
 
 ## Träna
