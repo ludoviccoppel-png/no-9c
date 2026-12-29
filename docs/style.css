@@ -283,3 +283,8 @@ li.chk-done > .chk-item { color: #5f6b73; }
 
 /* publicering: göm innehållet tills listan över dolda sidor är läst (max 1,5 s) */
 html.pub-wait main,html.pub-wait nav.side,html.pub-wait .cards{visibility:hidden}
+
+/* kodblock (t.ex. MakeCode-program) */
+main pre{background:#1e2430;color:#e8edf3;border-radius:10px;padding:.9rem 1.1rem;overflow-x:auto;font-size:.88rem;line-height:1.45}
+main pre code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:none;color:inherit;padding:0}
+main :not(pre)>code{background:#eef1f5;border-radius:4px;padding:.05rem .35rem;font-size:.92em}

@@ -55,6 +55,7 @@ SECTIONS = {
     't1-teknik':     ('Design och teknikutveckling', '#2f6f6a', 'tek7'),
     't2-hallfasthet': ('Hållfasthet', '#8a5a2b', 'tek7'),
     't3-internet':   ('Internet och digital teknik', '#2a6f97', 'tek7'),
+    't4-styrning':   ('Styrning och reglering', '#6a4c93', 'tek7'),
 }
 SUBJ = {'kemi': ('9C Kemi', '9C – Kemi', 'index.html'),
         'bio':  ('9C Biologi', '9C – Biologi', 'biologi.html'),
@@ -241,7 +242,7 @@ def _md(text):
     text = fix_lists(text)
     text = re.sub(r'<details>', '<details markdown="1">', text)
     text = text.replace('](img/', '](../img/')
-    out = markdown.markdown(text, extensions=['tables', 'md_in_html', 'sane_lists', 'attr_list', 'toc'],
+    out = markdown.markdown(text, extensions=['tables', 'fenced_code', 'md_in_html', 'sane_lists', 'attr_list', 'toc'],
                            extension_configs={'toc': {'slugify': slugify_unicode, 'toc_depth': '2-3'}})
     # öppna externa länkar i ny flik
     out = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', out)
