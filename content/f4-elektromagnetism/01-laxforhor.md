@@ -1,5 +1,5 @@
 ---
-title: Läxförhör – elektricitet och elektromagnetism
+title: Läxförhör – elektricitet och magnetism
 ---
 Försök svara själv först. Klicka sedan på frågan för att se svaret.
 
@@ -11,7 +11,6 @@ Försök svara själv först. Klicka sedan på frågan för att se svaret.
 <details><summary>6) Serie- och parallellkoppling av lampor och batterier.</summary>Seriekopplade lampor: en enda väg för strömmen – skruvas en lampa ur slocknar alla. Parallellkopplade lampor: flera vägar – de andra lyser vidare. Seriekopplade batterier ger högre spänning. Parallellkopplade batterier ger samma spänning som ett batteri, men håller längre.</details>
 <details><summary>7) Kortslutning, säkring, jordfelsbrytare.</summary>Kortslutning uppstår när det blir låg resistans mellan batteriets två poler. Det kan till exempel hända när kablarna kommer i kontakt. Hög strömstyrka leder till värme, vilket kan orsaka brand.<br>För att undvika att strömstyrkan blir för hög i en kabel i hemmet används säkringar som slår av elen när strömstyrkan blir för hög.<br>Jordning av apparater betyder att man kopplar apparaten till marken (jorden) med en särskild ledning (skyddsjordsledning). Om en apparat går sönder och metallhöljet blir strömförande ger jordningen strömmen en säker väg direkt ner i marken i stället för genom din kropp. Då slår säkringen av strömmen.<br>Jordfelsbrytare upptäcker om det går ström genom skyddsjordsledningen och stänger av elen snabbare än en säkring.</details>
 <details><summary>8) Magneter, magnetfält, influens, fältlinjer från nord- till sydpol.</summary>En magnet kan dra till sig magnetiska föremål som järn. Det uppstår en magnetisk kraft. En magnet har alltid en syd- och en nordpol. Motsatta poler attraherar varandra medan likadana poler (t.ex. nord–nord) repellerar varandra.<br>En magnet omger sig av ett osynligt magnetfält som påverkar järnföremål utan att magneten behöver röra vid dem. Ett järnföremål blir själv en magnet i magnetfältet (influens). Fältet ritas med fältlinjer som går från nordänden till sydänden. Fältet är starkast där fältlinjerna är tätast.</details>
-<details><summary>9) Ström i en ledare ger upphov till ett magnetfält – elektromagneter och tumregeln för en spole.</summary>När ström går i en ledare skapas ett magnetfält – ledaren blir en magnet. Genom att linda flera varv till en spole skapas en större elektromagnet. Styrkan beror på antalet varv och strömstyrkan. Fördelen med en elektromagnet är att den kan slås på och av och att man kan styra styrkan.<br>När man håller höger hand över spolen så att fingrarna pekar i strömmens riktning pekar tummen mot spolens nordände.</details>
 
 ## Träna med AI-läxförhör
 

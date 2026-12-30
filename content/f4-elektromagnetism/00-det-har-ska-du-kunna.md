@@ -10,7 +10,6 @@ title: Det här ska du kunna
 - skillnaden mellan serie- och parallellkoppling av lampor och batterier
 - vad kortslutning, säkring, jordning och jordfelsbrytare är
 - hur magneter fungerar: poler, magnetfält, fältlinjer och influens
-- att ström i en ledare ger ett magnetfält, och vad en elektromagnet är
 
 ## Du ska kunna
 
@@ -18,10 +17,10 @@ title: Det här ska du kunna
 - rita kopplingsscheman med rätt symboler
 - veta att en amperemeter kopplas i serie och en voltmeter parallellt
 - räkna med Ohms lag: U = R · I (C–A)
-- rita fältlinjer runt en magnet och använda tumregeln för en spole (C–A)
+- rita fältlinjer runt en magnet
 
 ## Träna
 
-- [Läxförhör – elektricitet och elektromagnetism](01-laxforhor.html) med svar
+- [Läxförhör – elektricitet och magnetism](01-laxforhor.html) med svar
 
 <!--CHECKLIST-->

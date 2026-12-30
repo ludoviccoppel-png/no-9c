@@ -43,9 +43,9 @@ Bocka av punkterna i listorna när du kan dem.
 - Jag kan förklara varför metall känns kallare än trä, och hur kläder isolerar.
 - Jag kan förklara vad värmekapacitet är och varför havet ändrar temperatur långsamt.
 
-## Elektricitet och elektromagnetism
+## Elektricitet och magnetism
 
-**Material:** [Det här ska du kunna](../f4-elektromagnetism/00-det-har-ska-du-kunna.html) · [Läxförhör](../f4-elektromagnetism/01-laxforhor.html) · [Laddning, ström och magneter](../f4-elektromagnetism/02-elektricitet-och-magnetism.html) · [Elektriska kretsar](../f4-elektromagnetism/03-elektriska-kretsar.html) · [Elektromagnetism](../f4-elektromagnetism/04-elektromagnetism.html) · [Elsäkerhet](../f4-elektromagnetism/05-elsakerhet.html)
+**Material:** [Det här ska du kunna](../f4-elektromagnetism/00-det-har-ska-du-kunna.html) · [Läxförhör](../f4-elektromagnetism/01-laxforhor.html) · [Laddning, ström och magneter](../f4-elektromagnetism/02-elektricitet-och-magnetism.html) · [Elektriska kretsar](../f4-elektromagnetism/03-elektriska-kretsar.html) · [Elsäkerhet](../f4-elektromagnetism/05-elsakerhet.html)
 
 - Jag kan förklara elektrisk laddning och att lika laddningar repellerar och olika attraherar.
 - Jag kan förklara statisk elektricitet, till exempel ballongen och åskan.
@@ -56,7 +56,6 @@ Bocka av punkterna i listorna när du kan dem.
 - Jag kan räkna med Ohms lag, U = R · I.
 - Jag kan förklara kortslutning, säkring, jordning och jordfelsbrytare.
 - Jag kan förklara magneter, magnetfält och fältlinjer.
-- Jag kan förklara elektromagneten, elmotorn, induktion och transformatorn.
 
 ## Inför provet
 
