@@ -11,9 +11,6 @@ title: Det här ska du kunna
 - vad kortslutning, säkring, jordning och jordfelsbrytare är
 - hur magneter fungerar: poler, magnetfält, fältlinjer och influens
 - att ström i en ledare ger ett magnetfält, och vad en elektromagnet är
-- hur en elmotor fungerar
-- vad induktion är, hur en generator fungerar och skillnaden mellan växelström och likström
-- hur en transformator fungerar och varför kraftledningar har hög spänning
 
 ## Du ska kunna
 

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="sv"><head><meta charset="utf-8">
+<html lang="sv" data-subj="fys"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elektromagnetism, motor och generator – NO</title>
+<title>Elektromagnetism – 7B – Fysik</title>
 <link rel="stylesheet" href="../style.css?v=07dbb033">
 <link rel="icon" href="../img/favicon.svg">
-<script>var a=['fys','fys9'],s=a[0];try{var t=localStorage.getItem('no9c-subj');if(a.indexOf(t)>=0)s=t}catch(e){};document.documentElement.setAttribute('data-subj',s)</script>
+<script>try{localStorage.setItem('no9c-subj','fys')}catch(e){}</script>
 <script src="../assets/lasupp.js?v=3e4f336a" defer></script>
 <script>document.documentElement.classList.add('pub-wait');setTimeout(function(){document.documentElement.classList.remove('pub-wait')},1500)</script>
 <script src="../assets/pub.js?v=3e4f336a" defer></script>
@@ -297,13 +297,21 @@
 <li><a href="../f3-varme/02b-kryssfragor-varmekapacitet.html">Kryssfrågor – värmekapacitet</a></li>
 <li><a href="../f3-varme/03-laboration-is-vatten-olja.html">Laboration – is, vatten och olja</a></li>
 </ul></details>
-<details class="sec d-f4-elektromagnetism s-fys s-fys9" open style="--c:#6b3fb5"><summary>Elektromagnetism</summary><ul>
+<details class="sec d-f4-elektromagnetism s-fys" open style="--c:#6b3fb5"><summary>Elektromagnetism</summary><ul>
 <li><a href="../f4-elektromagnetism/00-det-har-ska-du-kunna.html">Det här ska du kunna</a></li>
 <li><a href="../f4-elektromagnetism/01-laxforhor.html">Läxförhör – elektricitet och elektromagnetism</a></li>
 <li><a href="../f4-elektromagnetism/02-elektricitet-och-magnetism.html">Laddning, ström och magneter</a></li>
 <li><a href="../f4-elektromagnetism/03-elektriska-kretsar.html">Elektriska kretsar och kopplingsscheman</a></li>
-<li><a class="cur" href="../f4-elektromagnetism/04-elektromagnetism.html">Elektromagnetism, motor och generator</a></li>
+<li><a class="cur" href="../f4-elektromagnetism/04-elektromagnetism.html">Elektromagnetism</a></li>
 <li><a href="../f4-elektromagnetism/05-elsakerhet.html">Elsäkerhet i hemmet</a></li>
+</ul></details>
+<details class="sec d-f5-elektromagnetism s-fys8 s-fys9" style="--c:#6b3fb5"><summary>Elektromagnetism</summary><ul>
+<li><a href="../f5-elektromagnetism/00-det-har-ska-du-kunna.html">Det här ska du kunna</a></li>
+<li><a href="../f5-elektromagnetism/01-laxforhor.html">Läxförhör – elektricitet och elektromagnetism</a></li>
+<li><a href="../f5-elektromagnetism/02-elektricitet-och-magnetism.html">Laddning, ström och magneter</a></li>
+<li><a href="../f5-elektromagnetism/03-elektriska-kretsar.html">Elektriska kretsar och kopplingsscheman</a></li>
+<li><a href="../f5-elektromagnetism/04-elektromagnetism.html">Elektromagnetism, motor och generator</a></li>
+<li><a href="../f5-elektromagnetism/05-elsakerhet.html">Elsäkerhet i hemmet</a></li>
 </ul></details>
 <details class="sec d-p2-atomfysik s-fys9" style="--c:#b8452e"><summary>Atomfysik</summary><ul>
 <li><a href="../p2-atomfysik/00-det-har-ska-du-kunna.html">Det här ska du kunna</a></li>
@@ -352,7 +360,7 @@
 <li><a href="../t4-styrning/01-trafikljus.html">Styrning av trafikljus</a></li>
 </ul></details>
 </nav>
-<main><div class="crumb"><a href="index.html">Elektromagnetism</a></div><h1>Elektromagnetism, motor och generator</h1>
+<main><div class="crumb"><a href="index.html">Elektromagnetism</a></div><h1>Elektromagnetism</h1>
 <div class="bok-rad"><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik – Inläsningstjänst</span></a><a class="bok bok-form" href="https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_sv.html" target="_blank" rel="noopener"><span style="font-size:1.6rem">🧲</span><span><b>Simulering: Faradays lag</b><br>PhET</span></a></div>
 
 <h2 id="ström-i-en-ledare-gör-ledaren-till-en-magnet">Ström i en ledare gör ledaren till en magnet</h2>
@@ -365,29 +373,6 @@
 <p><strong>Film från lektionen:</strong></p>
 <div class="video-wide"><button type="button" class="yt-facade" data-src="https://www.youtube-nocookie.com/embed/oYBeLI7vpQk?autoplay=1" data-title="Film från lektionen – elektromagnetism" onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.title=this.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;this.replaceWith(f)"><span class="yt-play">▶</span><span class="yt-t">Film från lektionen – elektromagnetism</span><span class="yt-n">Filmen laddas från YouTube när du klickar.</span></button></div>
 
-<h2 id="elmotorn">Elmotorn</h2>
-<p>Eftersom ledaren blir en magnet påverkas den av en kraft om den befinner sig i ett annat magnetfält – samma effekt som när två magneter närmar sig varandra.</p>
-<p>Om en elektromagnet ligger i ett magnetfält rättar den in sig så att dess sydsida ligger mot magnetfältets nordsida. Byter man strömriktningen vänder sig elektromagneten så att dess nya sydsida pekar mot nordsidan. Genom att byta strömriktningen vid varje halvt varv kan man konstruera en <strong>elmotor</strong> som får elektromagneten att rotera i magnetfältet. Den anordning som byter strömriktningen vid varje halvt varv kallas <strong>kommutator</strong>.</p>
-<p><strong>Film från lektionen – elmotorn:</strong></p>
-<div class="video-wide"><button type="button" class="yt-facade" data-src="https://www.youtube-nocookie.com/embed/iEv3Z2ee6oU?autoplay=1" data-title="Film från lektionen – elmotorn" onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.title=this.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;this.replaceWith(f)"><span class="yt-play">▶</span><span class="yt-t">Film från lektionen – elmotorn</span><span class="yt-n">Filmen laddas från YouTube när du klickar.</span></button></div>
-
-<h2 id="induktion-en-magnet-som-rör-sig-genererar-spänning">Induktion – en magnet som rör sig genererar spänning</h2>
-<p>Ett <strong>varierande magnetfält</strong> genererar spänning. Detta kallas <strong>induktion</strong>. När en magnet rör sig i eller nära en spole induceras en spänning i spolen. Elektronerna får en drivkraft – en längtan – att röra på sig. Kopplar man spolen till en ledare går en ström av elektroner i spolen och ledaren. Induktion uppstår också när en ledare rör sig i ett magnetfält.</p>
-<p>Det använder man i <strong>generatorer</strong> för att omvandla rörelseenergi till elektrisk energi. En roterande magnet i en spole genererar spänning som kan driva en ström genom olika elektriska apparater. Roterar man elmotorns elektromagnet i stället induceras en ström i dess spole – då används elmotorn som generator.</p>
-<p>Eftersom magneten rör sig fram och tillbaka (eller roterar) byter elektronerna i spolen riktning hela tiden. Vi får <strong>växelström</strong> – en ström som byter riktning. <strong>Likström</strong> går alltid åt samma håll, till exempel från ett batteri. Strömmen från vanliga eluttag är växelström med spänningen <strong>230 V</strong>.</p>
-<h2 id="transformatorn">Transformatorn</h2>
-<p>230 V är för hög spänning för många elektriska apparater. Då använder man en <strong>transformator</strong>.</p>
-<p>En transformator har en spole som skapar ett magnetfält i en järnkärna. Ett magnetfält som inte ändras kan inte inducera spänning. Men om växelström går genom spolen byter elektromagneten nord och syd hela tiden, och det blir ett varierande magnetfält. Då induceras en spänning i en andra spole.</p>
-<ul>
-<li>Lika många varv på båda spolarna ger (i teorin) samma spänning ut som in.</li>
-<li>Olika antal varv gör att man kan <strong>höja eller sänka</strong> spänningen.</li>
-<li>Höjs spänningen minskar strömmen, och sänks spänningen ökar strömmen.</li>
-</ul>
-<p><strong>Film från lektionen – induktion mellan två spolar:</strong></p>
-<div class="video-short"><button type="button" class="yt-facade" data-src="https://www.youtube-nocookie.com/embed/Ix-gD0w9YA0?autoplay=1" data-title="Film från lektionen – induktion och galvanometer" onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.title=this.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;this.replaceWith(f)"><span class="yt-play">▶</span><span class="yt-t">Film från lektionen – induktion och galvanometer</span><span class="yt-n">Filmen laddas från YouTube när du klickar.</span></button></div>
-
-<p>Varierande magnetfält inducerar spänning i första spolen, som driver en växelström i den andra spolen genom sladdarna. Där skapas ett växlande magnetfält som får visaren på galvanometern att pendla. En <strong>galvanometer</strong> mäter små elektriska strömmar med hjälp av en spole och en permanent magnet längst ned på visaren.</p>
-<p>Kraftledningar använder mycket hög spänning (t.ex. 400 kV). Då blir strömmen liten och ledningarna värmer inte uteluften i onödan. Nära bostadsområden sänks spänningen till 230 V med transformatorer.</p>
 <h2 id="testa-dig-själv">Testa dig själv</h2>
 <details>
 <summary>1) Vad händer med en kompass som står nära en ledare när strömmen slås på?</summary>
@@ -396,16 +381,8 @@
 <details>
 <summary>2) Ge två fördelar med en elektromagnet jämfört med en permanent magnet.</summary>
 <p>Den kan slås på och av, och man kan styra hur stark den är med strömstyrkan och antalet varv.</p>
-</details>
-<details>
-<summary>3) Vad är induktion?</summary>
-<p>Att ett varierande magnetfält ger en spänning, t.ex. när en magnet rör sig i en spole.</p>
-</details>
-<details>
-<summary>4) Varför har kraftledningar så hög spänning?</summary>
-<p>Med hög spänning blir strömmen liten. Då blir värmeförlusterna i ledningarna små.</p>
 </details><div class="pn"><a class="prev" href="03-elektriska-kretsar.html">← Elektriska kretsar och kopplingsscheman</a><a class="next" href="05-elsakerhet.html">Elsäkerhet i hemmet →</a></div><a class="edit-btn" hidden href="https://github.com/ludoviccoppel-png/no-9c/edit/main/content/f4-elektromagnetism/04-elektromagnetism.md" target="_blank" rel="noopener">✏️ Redigera sidan</a>
 </main></div>
 <script>(function(){try{var q=location.search;if(/[?&]redigera=av/.test(q))localStorage.removeItem("no9c-edit");else if(/[?&]redigera\b/.test(q))localStorage.setItem("no9c-edit","1");if(localStorage.getItem("no9c-edit")==="1")document.querySelectorAll(".edit-btn,.gdoc-link").forEach(function(e){e.hidden=false})}catch(e){}})()</script>
-<footer>Egen sammanställning, läsåret 2026/27. Läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.<br><b>Bilder och animeringar är genererade med AI om inget annat anges.</b> Inga cookies – <a href="../om-webbplatsen.html">om webbplatsen och vad som sparas</a>.</footer>
+<footer>Egen sammanställning för 7B, läsåret 2026/27. Läroboksmaterial, nationella prov och förlagens arbetsblad publiceras inte här.<br><b>Bilder och animeringar är genererade med AI om inget annat anges.</b> Inga cookies – <a href="../om-webbplatsen.html">om webbplatsen och vad som sparas</a>.</footer>
 </body></html>
