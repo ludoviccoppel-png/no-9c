@@ -252,10 +252,38 @@ Du kan räkna ut alla strömmar i apparna med tre formler:
 
 Alla lampor har resistansen 10 Ω och batteriet 9 V, om inget annat står. Räkna först – kontrollera sedan i apparna.
 
+**Uppgift 1**
+
+<img src="../img/fys_utm1.svg" alt="Två lampor på 10 Ω i serie med ett 9 V-batteri" style="max-width:300px">
+
 <details><summary>1) Två lampor i serie (steg 1 i Undersök 2). Hur stor är den sammanlagda resistansen och strömmen?</summary>R = 10 + 10 = 20 Ω. I = U / R = 9 / 20 = <b>0,45 A</b>.</details>
+**Uppgift 2**
+
+<img src="../img/fys_utm2.svg" alt="Två lampor på 10 Ω parallellt med ett 9 V-batteri" style="max-width:300px">
+
 <details><summary>2) Två lampor parallellt. Hur stor är den sammanlagda resistansen?</summary>1/R = 1/10 + 1/10 = 2/10, så R = 10 / 2 = <b>5 Ω</b> – hälften av en lampas resistans.</details>
+**Uppgift 3**
+
+<img src="../img/fys_utm3.svg" alt="Lampa 1 och 2 i serie, lampa 3 parallellt, 9 V" style="max-width:360px">
+
 <details><summary>3) Undersök 1, steg 2: lampa 1 och 2 i serie, och lampa 3 parallellt med dem. Räkna ut strömmen i varje gren och från batteriet.</summary>Övre grenen: R = 10 + 10 = 20 Ω, I = 9 / 20 = 0,45 A. Undre grenen: I = 9 / 10 = 0,90 A. Från batteriet: 0,45 + 0,90 = <b>1,35 A</b>.<br>Eller med formeln: 1/R = 1/20 + 1/10 = 3/20, R = 20/3 ≈ 6,67 Ω, och I = 9 / 6,67 ≈ 1,35 A.</details>
+**Uppgift 4**
+
+<img src="../img/fys_utm4.svg" alt="Lampa a i serie med de parallellkopplade lamporna b och c, 9 V" style="max-width:380px">
+
 <details><summary>4) Undersök 2, steg 2: lampa a i serie med de parallellkopplade lamporna b och c. Hur stor blir strömmen, och vilken spänning får varje lampa?</summary>b och c parallellt: 5 Ω. I serie med a: R = 10 + 5 = 15 Ω. I = 9 / 15 = <b>0,60 A</b>. Spänningen över a: U = 10 · 0,60 = 6 V. Över b och c: U = 5 · 0,60 = 3 V. Strömmen genom b och c: 3 / 10 = 0,30 A var.</details>
+**Uppgift 5**
+
+<img src="../img/fys_utm5.svg" alt="Tre lampor på 10 Ω parallellt med ett 9 V-batteri" style="max-width:320px">
+
 <details><summary>5) Tre lampor parallellt med batteriet. Hur stor blir den sammanlagda resistansen och strömmen från batteriet?</summary>1/R = 1/10 + 1/10 + 1/10 = 3/10, R ≈ 3,3 Ω. I = 9 / 3,33 = <b>2,7 A</b> (0,90 A genom varje lampa).</details>
+**Uppgift 6**
+
+<img src="../img/fys_utm6.svg" alt="Motstånd på 30 Ω och 60 Ω seriekopplade och parallellkopplade med 9 V" style="max-width:620px">
+
 <details><summary>6) Ett motstånd på 30 Ω och ett på 60 Ω kopplas till ett 9 V-batteri. Räkna ut strömmen från batteriet när de är seriekopplade och när de är parallellkopplade.</summary>Serie: R = 30 + 60 = 90 Ω, I = 9 / 90 = <b>0,10 A</b>.<br>Parallellt: 1/R = 1/30 + 1/60 = 2/60 + 1/60 = 3/60, R = 20 Ω, I = 9 / 20 = <b>0,45 A</b>. (Eller: 9/30 = 0,30 A och 9/60 = 0,15 A, tillsammans 0,45 A.)</details>
+**Uppgift 7**
+
+<img src="../img/fys_utm7.svg" alt="Två lampor på 10 Ω i serie, okänd spänning, amperemetern visar 0,50 A" style="max-width:340px">
+
 <details><summary>7) Vilken spänning måste batteriet ha för att det ska gå 0,50 A genom två seriekopplade lampor på 10 Ω?</summary>R = 20 Ω. U = R · I = 20 · 0,50 = <b>10 V</b>.</details>
