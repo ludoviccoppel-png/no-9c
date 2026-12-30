@@ -22,10 +22,26 @@ Ett **motstånd** (resistor) ritas som en rektangel. Vi använder den också fö
 - **Parallellkoppling:** batteriet pressar fram ström i alla ledningarna. Alla lamporna lyser starkt. Om man skruvar ur en lampa fortsätter de andra att lysa – deras kretsar är inte brutna.
 - **Seriekoppling:** om en lampa skruvas ur slocknar de andra också. Hela kretsen är bruten.
 
+
+### Så kopplar du på riktigt
+
+<img src="../img/fys_verklig_serie.svg" alt="Två lampor i serie: batteriets plus till första lampan, vidare till andra lampan och tillbaka till minus" style="max-width:640px">
+
+<img src="../img/fys_verklig_parallell.svg" alt="Två lampor parallellt: båda lampornas ena sida kopplas till plus och andra sida till minus" style="max-width:640px">
+
+I seriekopplingen lyser lamporna svagare än i parallellkopplingen.
+
 ## Serie- och parallellkoppling av batterier
 
 - **Seriekopplade batterier** ger högre spänning: två batterier på 1,5 V ger 3 V.
 - **Parallellkopplade batterier** ger samma spänning som ett batteri, men håller längre.
+
+
+### Så kopplar du på riktigt
+
+<img src="../img/fys_verklig_batterier_serie.svg" alt="Två batterier i serie med en lampa: minuspolen på det första kopplas till pluspolen på det andra" style="max-width:640px">
+
+<img src="../img/fys_verklig_batterier_parallell.svg" alt="Två batterier parallellt med en lampa: plus till plus och minus till minus" style="max-width:640px">
 
 ## Mätning av spänning och ström
 
