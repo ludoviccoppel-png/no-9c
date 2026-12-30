@@ -62,35 +62,35 @@ I seriekopplingen lyser lamporna svagare än i parallellkopplingen.
 
 ## Resonera om kretsar
 
-Alla lampor är likadana. Fundera själv först – rita gärna strömmens väg med en penna. Klicka sedan på pilen för att se förklaringen.
+Alla lampor är likadana. Fundera själv först – rita gärna strömmens väg med en penna. Klicka sedan på pilen för att se förklaringen och en animering av strömmen – ju snabbare prickarna rör sig, desto större ström.
 
 **Uppgift 1**
 
 <img src="../img/fys_krets_u1.svg" alt="Lampa A är seriekopplad med tre parallellkopplade lampor B, C och D" style="max-width:400px">
 
-<details><summary>Vilken lampa lyser starkast? Vad händer med lampa A om man skruvar ur lampa D?</summary>Lampa A lyser starkast. All ström går genom A och delar sig sedan mellan B, C och D, som lyser lika starkt men svagare. Skruvar man ur D blir det en väg färre för elektronerna, så resistansen ökar och strömmen blir mindre. <b>Lampa A lyser svagare.</b> B och C får lite mer var av strömmen och lyser lite starkare än förut.</details>
+<details><summary>Vilken lampa lyser starkast? Vad händer med lampa A om man skruvar ur lampa D?</summary><img src="../img/fys_krets_u1_anim.svg" alt="Animering: strömmen genom lampa A delar sig mellan B, C och D" style="max-width:400px;display:block;margin:.4rem 0 .6rem">Lampa A lyser starkast. All ström går genom A och delar sig sedan mellan B, C och D, som lyser lika starkt men svagare. Skruvar man ur D blir det en väg färre för elektronerna, så resistansen ökar och strömmen blir mindre. <b>Lampa A lyser svagare.</b> B och C får lite mer var av strömmen och lyser lite starkare än förut.</details>
 
 **Uppgift 2**
 
 <img src="../img/fys_krets_u2.svg" alt="Lampa A och B seriekopplade i en gren, lampa C ensam i en annan gren" style="max-width:400px">
 
-<details><summary>Vilken eller vilka lampor lyser starkast? Vad händer med A och B om lampa C går sönder?</summary>Lampa C lyser starkast. Den har hela batteriets spänning för sig själv. A och B delar på spänningen, får mindre ström och lyser svagare – men lika starkt som varandra. Grenarna är parallellkopplade, så om C går sönder <b>påverkas inte A och B</b> – de lyser precis som förut.</details>
+<details><summary>Vilken eller vilka lampor lyser starkast? Vad händer med A och B om lampa C går sönder?</summary><img src="../img/fys_krets_u2_anim.svg" alt="Animering: mer ström genom lampa C än genom A och B" style="max-width:400px;display:block;margin:.4rem 0 .6rem">Lampa C lyser starkast. Den har hela batteriets spänning för sig själv. A och B delar på spänningen, får mindre ström och lyser svagare – men lika starkt som varandra. Grenarna är parallellkopplade, så om C går sönder <b>påverkas inte A och B</b> – de lyser precis som förut.</details>
 
 **Uppgift 3**
 
 <img src="../img/fys_krets_u3.svg" alt="Lampa A och B parallellkopplade, strömbrytare S i lampa B:s gren" style="max-width:400px">
 
-<details><summary>Strömbrytaren S är öppen. Vilka lampor lyser? Vad händer när man stänger S?</summary>När S är öppen lyser bara A – B:s gren är bruten. När S stängs tänds B, och A <b>lyser lika starkt som förut</b>, eftersom båda lamporna har batteriets hela spänning. Men det går dubbelt så mycket ström från batteriet, så batteriet tar slut fortare.</details>
+<details><summary>Strömbrytaren S är öppen. Vilka lampor lyser? Vad händer när man stänger S?</summary><img src="../img/fys_krets_u3_anim.svg" alt="Animering: strömbrytaren stängd, lika stor ström genom A och B" style="max-width:400px;display:block;margin:.4rem 0 .6rem">När S är öppen lyser bara A – B:s gren är bruten. När S stängs tänds B, och A <b>lyser lika starkt som förut</b>, eftersom båda lamporna har batteriets hela spänning. Men det går dubbelt så mycket ström från batteriet, så batteriet tar slut fortare.</details>
 
 **Uppgift 4**
 
 <img src="../img/fys_krets_u4.svg" alt="Strömbrytare S i huvudledningen, lampa A och B parallellkopplade" style="max-width:400px">
 
-<details><summary>Vad händer med lamporna när strömbrytaren S öppnas? Varför?</summary>Båda lamporna slocknar. S sitter i ledningen som all ström måste gå genom – innan strömmen delar sig till A och B. När S öppnas finns ingen sluten krets kvar. (Jämför med uppgift 3, där strömbrytaren bara satt i den ena grenen.)</details>
+<details><summary>Vad händer med lamporna när strömbrytaren S öppnas? Varför?</summary><img src="../img/fys_krets_u4_anim.svg" alt="Animering: all ström går genom strömbrytaren" style="max-width:400px;display:block;margin:.4rem 0 .6rem">Båda lamporna slocknar. S sitter i ledningen som all ström måste gå genom – innan strömmen delar sig till A och B. När S öppnas finns ingen sluten krets kvar. (Jämför med uppgift 3, där strömbrytaren bara satt i den ena grenen.)</details>
 
 **Uppgift 5**
 
 <img src="../img/fys_krets_u5.svg" alt="Lampa A och B seriekopplade, en extra ledning kopplad förbi lampa B" style="max-width:400px">
 
-<details><summary>En extra ledning kopplas förbi lampa B, som på bilden. Vad händer med lampa A och lampa B? Vad kallas det?</summary>Elektronerna tar den lättaste vägen – genom ledningen, som nästan inte har någon resistans. <b>Lampa B slocknar</b>, eftersom nästan ingen ström går genom den. Resistansen i kretsen blir mindre, så strömmen ökar och <b>lampa A lyser starkare</b>. Det kallas att B är <b>kortsluten</b>. Kortsluter man hela batteriet blir strömmen så stor att ledningarna blir heta.</details>
+<details><summary>En extra ledning kopplas förbi lampa B, som på bilden. Vad händer med lampa A och lampa B? Vad kallas det?</summary><img src="../img/fys_krets_u5_anim.svg" alt="Animering: strömmen tar vägen förbi lampa B" style="max-width:400px;display:block;margin:.4rem 0 .6rem">Elektronerna tar den lättaste vägen – genom ledningen, som nästan inte har någon resistans. <b>Lampa B slocknar</b>, eftersom nästan ingen ström går genom den. Resistansen i kretsen blir mindre, så strömmen ökar och <b>lampa A lyser starkare</b>. Det kallas att B är <b>kortsluten</b>. Kortsluter man hela batteriet blir strömmen så stor att ledningarna blir heta.</details>
 
