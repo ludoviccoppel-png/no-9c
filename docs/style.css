@@ -157,6 +157,7 @@ table.vp td:first-child { font-weight: 700; text-align: center; width: 3rem; }
 table.vp tr.vp-now td, table.vp tr.vp-next td { outline: 3px solid #e0b43a; outline-offset: -3px; }
 table.vp tr.vp-now td:first-child::after { content: " ← nu"; color: #b8860b; font-size: .8rem; display: block; }
 table.vp .red { color: #c0392b; }
+table.vp .red a, table.vp a.red, table.vp .red a.site { color: #c0392b; text-decoration-color: #c0392b; }
 table.vp a.site { font-weight: 600; }
 .onenote-only { border-bottom: 1px dashed #8a97a8; cursor: help; }
 .vp-title { font-weight: 700; margin: .3rem 0 .4rem; }
