@@ -21,7 +21,7 @@ Undersök kretsen här nedanför, eller bygg samma kretsar själv i PhET-simuler
 </div>
 <div class="kk-bar kk-bar2">
   <label>Batteriets spänning: <input type="range" id="kk-v" min="1.5" max="12" step="1.5" value="9"> <b id="kk-vt">9,0 V</b></label>
-  <label><input type="checkbox" id="kk-vm"> Mät spänning (klicka på en lampa eller batteriet)</label>
+  <label><input type="checkbox" id="kk-vm"> Visa spänningen över lamporna och batteriet (voltmeter)</label>
 </div>
 <svg id="kk-svg" viewBox="0 0 640 400" role="img" aria-label="Interaktiv krets med batteri, lampor och amperemätare"></svg>
 <div id="kk-info" aria-live="polite"></div>
@@ -91,11 +91,14 @@ function draw(){
     s+=lamp('L1',200,200,c.I1)+lamp('L2',360,200,c.I1)+lamp('L3',300,330,c.I3);
     if(steg===3){ s+=meter(480,200,c.I1,false,'övre grenen')+meter(560,265,c.I3,true,'undre grenen'); }
   }
+  if(steg===1){ s+=vlab(300,262,'L1'); } else { s+=vlab(200,262,'L1')+vlab(360,262,'L2')+vlab(300,392-4,'L3'); }
+  s+=vlab(380,24,'bat');
   svg.innerHTML=s;
   svg.querySelectorAll('.lamp').forEach(function(g){g.addEventListener('click',function(){klick(g.getAttribute('data-id'));});});
   svg.querySelector('.bat').addEventListener('click',function(){klick('bat');});
   visa();
 }
+function vlab(x,y,id){return vm?'<g><rect x="'+(x-34)+'" y="'+(y-12)+'" width="68" height="22" rx="5" fill="#1d2733"/><text x="'+x+'" y="'+(y+4)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">'+f(spanning(id))+' V</text></g>':'';}
 function spanning(id){
   var c=calc();
   if(id==='bat') return V;
@@ -108,12 +111,9 @@ function spanning(id){
   return c.I1*R;
 }
 function visa(){
-  if(vm && sel){ info.textContent='Voltmetern över '+(sel==='bat'?'batteriet':sel.replace('L','lampa '))+': '+f(spanning(sel))+' V'; }
-  else if(vm){ info.textContent='Klicka på en lampa eller på batteriet för att mäta spänningen över den.'; }
-  else { var c=calc(); info.textContent='Strömmen från batteriet: '+f(c.I)+' A'; }
+  var c=calc(); info.textContent='Strömmen från batteriet: '+f(c.I)+' A';
 }
 function klick(id){
-  if(vm){ sel=id; visa(); return; }
   if(id==='bat') return;
   ut[id]=!ut[id]; draw();
 }
@@ -121,7 +121,7 @@ document.querySelectorAll('#kk [data-steg]').forEach(function(b){b.addEventListe
   document.querySelectorAll('#kk [data-steg]').forEach(function(x){x.classList.remove('on')}); b.classList.add('on');
   steg=+b.getAttribute('data-steg'); ut={L1:false,L2:false,L3:false}; sel=null; draw();});});
 document.getElementById('kk-v').addEventListener('input',function(e){V=+e.target.value;document.getElementById('kk-vt').textContent=f(V,1)+' V';draw();});
-document.getElementById('kk-vm').addEventListener('change',function(e){vm=e.target.checked;sel=null;visa();});
+document.getElementById('kk-vm').addEventListener('change',function(e){vm=e.target.checked;draw();});
 draw();
 })();
 </script>
@@ -133,7 +133,7 @@ draw();
 <details><summary>2) Varför lyser ena lampan (lampa 3) starkare än de två andra?</summary>Lampa 3 sitter ensam i sin gren och har hela batteriets spänning över sig. Lampa 1 och 2 är seriekopplade – de delar på spänningen (4,5 V var) och resistansen i deras gren är dubbelt så stor. Då går det bara hälften så mycket ström genom dem.</details>
 <details><summary>3) Varför lyser de två andra lika starkt?</summary>De är seriekopplade, så samma ström går genom båda (0,45 A). De är likadana och har samma resistans, så de får lika stor spänning och lyser lika starkt.</details>
 <details><summary>4) Hur fördelas strömmen från batteriet?</summary>Strömmen från batteriet (1,35 A) delar sig i de två grenarna: 0,45 A i den övre grenen med två lampor och 0,90 A i den undre grenen med en lampa. 0,45 + 0,90 = 1,35 A – strömmen som går ut i grenarna är lika stor som strömmen från batteriet. Grenen med minst resistans får mest ström.</details>
-<details><summary>5) Mät spänningen över lampa 1, lampa 3 och batteriet. Vad ser du?</summary>Över lampa 3 är spänningen 9 V – samma som batteriets. Över lampa 1 är den 4,5 V, eftersom lampa 1 och 2 delar på spänningen. 4,5 + 4,5 = 9 V.</details>
+<details><summary>5) Slå på voltmetern och läs av spänningen över lampa 1, lampa 3 och batteriet. Vad ser du?</summary>Över lampa 3 är spänningen 9 V – samma som batteriets. Över lampa 1 är den 4,5 V, eftersom lampa 1 och 2 delar på spänningen. 4,5 + 4,5 = 9 V.</details>
 <details><summary>6) Skruva ur lampa 3. Vad händer med lampa 1 och 2? Skruva sedan ur lampa 1 – vad händer då?</summary>När lampa 3 skruvas ur lyser lampa 1 och 2 precis som förut – grenarna är parallellkopplade. Strömmen från batteriet minskar till 0,45 A. När lampa 1 skruvas ur slocknar både lampa 1 och 2, eftersom de sitter i serie i samma gren. Lampa 3 lyser som förut.</details>
 
 ## Undersök 2 – en lampa i serie med två parallellkopplade
@@ -150,7 +150,7 @@ Nu sitter lampa a i serie med två parallellkopplade lampor b och c – samma ko
 </div>
 <div class="kk-bar kk-bar2">
   <label>Batteriets spänning: <input type="range" class="kv" min="1.5" max="12" step="1.5" value="9"> <b class="kvt">9,0 V</b></label>
-  <label><input type="checkbox" class="kvm"> Mät spänning (klicka på en lampa eller batteriet)</label>
+  <label><input type="checkbox" class="kvm"> Visa spänningen över lamporna och batteriet (voltmeter)</label>
 </div>
 <svg class="ksvg" viewBox="0 0 640 400" role="img" aria-label="Interaktiv krets där lampa a är seriekopplad med två parallellkopplade lampor b och c"></svg>
 <div class="kinfo" aria-live="polite" style="min-height:1.6em;font-weight:600;margin:.5rem .2rem 0"></div>
@@ -200,11 +200,13 @@ function draw(){
   s+=lamp('a',560,200,c.I)+lamp('b',240,200,c.Ib);
   if(steg>1) s+=lamp('c',240,330,c.Ic);
   if(steg===3){ s+=meter(420,265,c.Ib,true,'gren b')+meter(330,330,c.Ic,false,'gren c'); }
+  s+=vlab(600,250,'a')+vlab(150,250,'b')+(steg>1?vlab(150,375,'c'):'')+vlab(355,24,'bat');
   svg.innerHTML=s;
   svg.querySelectorAll('.lamp').forEach(function(g){g.style.cursor='pointer';g.addEventListener('click',function(){klick(g.getAttribute('data-id'));});});
   svg.querySelector('.bat').addEventListener('click',function(){klick('bat');});
   visa();
 }
+function vlab(x,y,id){return vm?'<g><rect x="'+(x-34)+'" y="'+(y-12)+'" width="68" height="22" rx="5" fill="#1d2733"/><text x="'+x+'" y="'+(y+4)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">'+f(spanning(id))+' V</text></g>':'';}
 function spanning(id){
   var c=calc();
   if(id==='bat') return V;
@@ -214,16 +216,14 @@ function spanning(id){
   return id==='b'?c.Ib*R:c.Ic*R;
 }
 function visa(){
-  if(vm&&sel) info.textContent='Voltmetern över '+(sel==='bat'?'batteriet':'lampa '+sel)+': '+f(spanning(sel))+' V';
-  else if(vm) info.textContent='Klicka på en lampa eller på batteriet för att mäta spänningen över den.';
-  else info.textContent='Strömmen från batteriet: '+f(calc().I)+' A';
+  info.textContent='Strömmen från batteriet: '+f(calc().I)+' A';
 }
-function klick(id){ if(vm){sel=id;visa();return;} if(id==='bat')return; ut[id]=!ut[id]; draw(); }
+function klick(id){ if(id==='bat')return; ut[id]=!ut[id]; draw(); }
 root.querySelectorAll('[data-steg]').forEach(function(b){b.addEventListener('click',function(){
   root.querySelectorAll('[data-steg]').forEach(function(x){x.classList.remove('on')}); b.classList.add('on');
   steg=+b.getAttribute('data-steg'); ut={a:false,b:false,c:false}; sel=null; draw();});});
 root.querySelector('.kv').addEventListener('input',function(e){V=+e.target.value;root.querySelector('.kvt').textContent=f(V,1)+' V';draw();});
-root.querySelector('.kvm').addEventListener('change',function(e){vm=e.target.checked;sel=null;visa();});
+root.querySelector('.kvm').addEventListener('change',function(e){vm=e.target.checked;draw();});
 draw();
 })();
 </script>
