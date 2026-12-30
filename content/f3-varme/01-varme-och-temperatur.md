@@ -79,57 +79,61 @@ I vardagen säger vi ofta att något ”har mycket värme” när det är varmt.
 
 <img src="../img/fys_varme_snoboll.svg" alt="Värme går från handen till snöbollen" style="max-width:420px;width:100%" loading="lazy">
 
-## Värme sprids på tre sätt
-
-<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/hur-sprids-varme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur sprids värme?</b><br>Begreppa</span></a></div>
-
-När det är varmt på en plats sprider sig värmen. Naturen vill gärna göra så att det blir samma temperatur överallt. Värme sprids på tre olika sätt.
-
-![Värme sprids genom ledning, strömning och strålning](img/fys_varmespridning_anim.svg)
-
-### 1. Ledning
-
-Ledning kan ske i fasta material, vätskor och gaser. **Metaller** är överlägset bäst på att sprida värme genom ledning. Om du värmer något i ena änden kommer värmen ledas vidare till den andra änden, till exempel som på stekpannans handtag. Partiklarna (järnatomer) kommer ha högre rörelse i den varma delen. De kommer att knuffa på de andra järnatomerna så att de till slut också rör sig lika mycket. Värmen sprids sakta till hela föremålet. Att värmen, i olika föremål, sprids olika bra beror främst på hur föremålets atomer är bundna till varandra. Till viss del beror det också på föremålets densitet. **Metaller** har dessutom **fria elektroner** som kan röra sig genom hela metallen och snabbt föra energin vidare. Det är därför metaller leder värme så mycket bättre än trä och plast.
-
-**Trä och luft är dåliga värmeledare.** Genom att ha ett lager luft mellan kläder (som fleece) så förhindrar man att värme överförs från kroppen till den kalla luften.
-
-När man tar i ett metalliskt föremål känns det kallt. Det beror på att värme leds bort från handen till det kallare föremålet.
-
-### 2. Strömning
-
-Strömning sker i **vätskor och gaser**. Enkelt förklarat blandas det varma materialet med det kalla. Det som driver strömningen är att varm vätska eller gas har **lägre densitet** – partiklarna rör sig mer och tar större plats – och därför **stiger**, medan kallare vätska eller gas **sjunker**. Då uppstår en rundgång. Om det är varmt vatten i den ena änden av badkaret och kallt i andra kommer vattnet till slut att ha blandat sig och då få samma temperatur. Samma sak gäller gaser, till exempel värmer elementet luften, som sprids i rummet på grund av strömning.
-
-### 3. Strålning
-
-Allt som är varmt sänder ut **strålning** – solen, en brasa, ett element, en spisplatta och även din egen kropp. Ju högre temperatur något har, desto mer strålar det.
-
-Det mesta av den strålningen är **infraröd strålning**, även kallad värmestrålning. Den kan vi inte se, men vi känner den som värme på huden, till exempel när vi sitter nära en brasa. Riktigt heta föremål, som solen eller glödtråden i en lampa, sänder dessutom ut synligt ljus.
-
-Strålning behöver inget ämne att färdas i. Därför kan den gå genom tomrum – det är så solens värme når jorden genom rymden. När strålningen träffar ett föremål tas energin upp och föremålets temperatur stiger. Mörka, matta ytor tar upp mycket strålning, medan blanka ytor reflekterar den.
-
-<div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
-
-🏃 **Samma skolgård – tre sätt att sprida rörelsen:**
-
-- **Ledning – knuffar som skickas vidare:** barnen står tätt i ett led. De ivriga i ena änden knuffar på grannen, som knuffar på nästa … Rörelsen sprids, men **inget barn byter plats**. Står barnen tätt och håller i varandra (metall) går knuffarna fort. Står de glest (luft, ull, frigolit) når knuffarna knappt fram – det är en isolator.
-- **Strömning – barnen springer själva dit:** barnen i den livliga delen springer över till den lugna delen och **tar med sig sin energi**. Lugna barn fyller platsen de lämnade – det blir en rundgång. Det går bara där barnen kan röra sig fritt: i vätskor och gaser.
-- **Strålning – bollar som kastas:** ett livligt barn kastar bollar till barn långt bort. Varje boll bär med sig lite energi. Den som fångar en boll **får den energin** och börjar röra sig snabbare – barnet blir livligare, alltså stiger temperaturen. Den som kastar ger samtidigt bort energi. **Det behövs inga barn emellan** – bollen flyger genom tomrummet, som solens strålning genom rymden. Mörka, matta kläder fångar många bollar (absorberar), blanka ytor får dem att studsa tillbaka (reflekterar).
-
-</div>
-
-## Alla tre sätten på en gång
-
-När du kokar vatten i en kastrull sprids värmen på alla tre sätten samtidigt: värmen **leds** genom kastrullens botten och ut i handtaget, vattnet **strömmar** runt när det varma vattnet stiger och det kalla sjunker, och lågan sänder ut **strålning** – både uppåt mot kastrullen, som den värmer, och åt sidorna. (Lågan värmer också kastrullen genom att de heta gaserna strömmar upp mot botten.) Den heta kastrullen strålar i sin tur ut värme åt sidorna.
-
-![Ledning, strömning och strålning när man kokar vatten i en kastrull](../img/fys_kastrull_spridning.svg)
-
 ## Testa dig själv
 
 Svara först själv. Klicka sedan på frågan för att se svaret.
 
 <details><summary>1) Vad är värme?</summary>Värme är energi som överförs från ett område med högre temperatur till ett område med lägre temperatur.</details>
-<details><summary>2) Redogör för de tre olika sätt värme sprids på.</summary><b>Ledning:</b> partiklarna krockar med och knuffar på varandra, så att energin förs vidare genom materialet, t.ex. i en stekpanna. <b>Strömning:</b> varm vätska eller gas har lägre densitet och stiger, kall sjunker, t.ex. luften runt ett element. <b>Strålning:</b> varma föremål sänder ut strålning (mest osynlig infraröd strålning), t.ex. solen, en brasa eller ett element. När strålningen träffar ett föremål tas energin upp och föremålets temperatur stiger – det fungerar även genom tomrum.</details>
-<details><summary>3) Vilka material leder värme bäst?</summary>Metaller, till exempel koppar, aluminium och järn.</details>
-<details><summary>4) Ge exempel på materia som leder värme dåligt.</summary>Trä, luft, plast, ull och frigolit. Därför isolerar kläder med luft emellan, som fleece, bra.</details>
-<details><summary>5) Varför känns en järnstav kallare än en trästav vid samma temperatur?</summary>Järn leder värme mycket bättre än trä. Värmen leds snabbt bort från handen till järnet, så handen kyls och det känns kallt. Trä leder bort värmen dåligt.</details>
-<details><summary>6) Vad är den absoluta nollpunkten?</summary>Den lägsta temperatur som finns, ca −273 °C. Då har partiklarna ingen rörelseenergi – de står helt stilla.</details>
+<details><summary>2) Vad är den absoluta nollpunkten?</summary>Den lägsta temperatur som finns, ca −273 °C. Då har partiklarna ingen rörelseenergi – de står helt stilla.</details>
+
+<!--KRYSS-->
+## Kryssfrågor
+
+Det kan finnas flera rätta påståenden i varje fråga. Kryssa i alla som stämmer och tryck sedan på **Rätta**.
+
+<div id="kq"></div>
+<p><button type="button" id="kq-ratta" class="kq-btn">Rätta</button> <button type="button" id="kq-om" class="kq-btn kq-btn2">Börja om</button></p>
+<div id="kq-res" aria-live="polite"></div>
+
+<style>
+.kq-q{border:1px solid #d6dbe4;border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem;background:#fff}
+.kq-q h3{margin:.1rem 0 .5rem;font-size:1.02rem}
+.kq-o{display:flex;gap:.55rem;align-items:flex-start;padding:.3rem .45rem;border-radius:8px;cursor:pointer}
+.kq-o:hover{background:#f3f6fa}
+.kq-o input{margin-top:.25rem;width:1.05rem;height:1.05rem;flex:none}
+.kq-o.ratt{background:#e7f6ec}.kq-o.fel{background:#fdecea}.kq-o.miss{outline:2px dashed #2e9e5b}
+.kq-fb{margin:.5rem 0 0;font-size:.95rem}.kq-fb b{margin-right:.3rem}
+.kq-btn{font:600 1rem system-ui,sans-serif;border:0;border-radius:10px;padding:.55rem 1.2rem;background:#d9472b;color:#fff;cursor:pointer}
+.kq-btn2{background:#6b7280}
+#kq-res{font-size:1.1rem;font-weight:700;margin:.6rem 0 1.5rem}
+</style>
+<script>
+(function(){
+var Q=[{"q": "Partiklar och temperatur. Vilka påståenden stämmer?", "o": ["Allt omkring oss är uppbyggt av mycket små partiklar, till exempel atomer och molekyler.", "Partiklarna i ett fast ämne står helt stilla.", "Ju högre temperatur ett ämne har, desto snabbare rör sig partiklarna.", "Temperatur är ett mått på hur snabbt partiklarna rör sig i genomsnitt.", "Partiklarna är så stora att man kan se dem i ett vanligt mikroskop."], "a": [0, 2, 3], "e": "Partiklarna i fast form vibrerar på sina platser – de står inte stilla. Partiklarna är för små för att synas ens i ett vanligt mikroskop."}, {"q": "Fast form, vätskeform och gasform. Vilka påståenden stämmer?", "o": ["I fast form vibrerar partiklarna på sina platser.", "I vätskeform kan partiklarna glida förbi varandra.", "I gasform är partiklarna långt ifrån varandra och rör sig fritt.", "I gasform sitter partiklarna tätare än i fast form.", "Partiklarna i en vätska rör sig inte alls."], "a": [0, 1, 2], "e": "I en gas är partiklarna långt ifrån varandra. I en vätska rör sig partiklarna hela tiden och glider förbi varandra."}, {"q": "Den absoluta nollpunkten. Vilka påståenden stämmer?", "o": ["Den absoluta nollpunkten är ungefär −273 °C.", "Vid den absoluta nollpunkten rör sig partiklarna (förenklat) inte alls.", "Det finns temperaturer som är lägre än den absoluta nollpunkten.", "Vatten fryser vid den absoluta nollpunkten.", "Den absoluta nollpunkten är den lägsta temperatur som finns."], "a": [0, 1, 4], "e": "Lägre än den absoluta nollpunkten går inte. Vatten fryser redan vid 0 °C."}, {"q": "Energi. Vilka påståenden stämmer?", "o": ["Energi är det som gör att saker kan förändras, till exempel få fart, lysa eller bli varmare.", "Energi mäts i joule (J).", "Energi kan finnas lagrad i ett föremål, till exempel termisk energi i vattnet i ett badkar.", "Energi kan byta form, till exempel från elektrisk energi i en spisplatta till värme som går in i en kastrull.", "Energi mäts i grader Celsius (°C)."], "a": [0, 1, 2, 3], "e": "Grader Celsius är enheten för temperatur. Energi mäts i joule."}, {"q": "Temperatur och värme. Vilka påståenden stämmer?", "o": ["Värme är energi som överförs från högre till lägre temperatur.", "Temperatur mäts med en termometer.", "Värme och temperatur betyder samma sak i fysiken.", "Värme kan gå från ett kallt föremål till ett varmare.", "Värme mäts i joule (J)."], "a": [0, 1, 4], "e": "Värme är energi på väg, temperatur är hur snabbt partiklarna rör sig. Värme går alltid från högre till lägre temperatur, aldrig tvärtom."}, {"q": "Ett varmt och ett kallt föremål rör vid varandra. Vilka påståenden stämmer?", "o": ["De snabba partiklarna i det varma föremålet krockar med de långsammare partiklarna i det kalla.", "Vid krockarna lämnar de snabba partiklarna över en del av sin energi.", "Det varma föremålets temperatur stiger.", "Värmen fortsätter att flytta sig tills båda föremålen har samma temperatur.", "När båda har samma temperatur säger man att de är i termisk jämvikt."], "a": [0, 1, 3, 4], "e": "Det varma föremålet svalnar – dess temperatur sjunker – medan det kalla föremålets temperatur stiger."}, {"q": "En kopp kaffe (80 °C) står i ett rum (20 °C). Vilka påståenden stämmer?", "o": ["Värme går från kaffet till luften i rummet.", "Kyla går från luften in i kaffet.", "Kaffet svalnar tills det har samma temperatur som rummet.", "Partiklarna i kaffet rör sig långsammare när kaffet svalnar.", "Kaffet blir till slut kallare än rummet."], "a": [0, 2, 3], "e": "Det finns ingen ”kyla” som flyttar sig – det är värme som går från det varmare till det kallare. Kaffet svalnar bara tills det har samma temperatur som rummet."}, {"q": "Värme i vardagen. Vilka påståenden stämmer?", "o": ["När du gnuggar händerna stiger händernas temperatur.", "När du gnuggar händerna byter energin i rörelsen form, så att partiklarna i huden rör sig snabbare.", "När du håller en snöboll går värme från handen till snöbollen.", "När du håller en snöboll går kyla från snöbollen in i handen.", "Ett badkar med varmt vatten har mer termisk energi än en brinnande tändsticka, trots att tändstickan har högre temperatur."], "a": [0, 1, 2, 4], "e": "Det är värme som går ut från handen – därför fryser du. Badkaret har lägre temperatur men så många fler partiklar att det totalt innehåller mycket mer termisk energi."}];
+var root=document.getElementById('kq');
+Q.forEach(function(q,i){
+  var d=document.createElement('div');d.className='kq-q';
+  var h='<h3>'+(i+1)+'. '+q.q+'</h3>';
+  q.o.forEach(function(o,j){h+='<label class="kq-o"><input type="checkbox" name="q'+i+'" value="'+j+'"><span>'+'ABCDE'[j]+'. '+o+'</span></label>';});
+  d.innerHTML=h+'<div class="kq-fb" hidden></div>';root.appendChild(d);
+});
+function ratta(){
+  var tot=0;
+  Q.forEach(function(q,i){
+    var box=root.children[i],ok=true;
+    box.querySelectorAll('.kq-o').forEach(function(l,j){
+      var c=l.querySelector('input').checked,r=q.a.indexOf(j)>=0;
+      l.classList.remove('ratt','fel','miss');
+      if(c&&r)l.classList.add('ratt'); else if(c&&!r){l.classList.add('fel');ok=false;} else if(!c&&r){l.classList.add('miss');ok=false;}
+    });
+    if(ok)tot++;
+    var fb=box.querySelector('.kq-fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b style="color:#17824a">✓ Rätt!</b>':'<b style="color:#c0392b">✗ Inte helt rätt.</b> Rätt svar: '+q.a.map(function(k){return 'ABCDE'[k]}).join(', ')+'. ')+q.e;
+  });
+  document.getElementById('kq-res').innerHTML='Du hade '+tot+' av '+Q.length+' frågor helt rätt.<br><span style="font-weight:400;font-size:.92rem">Grönt = rätt kryss · rött = fel kryss · streckad grön ram = rätt påstående som du missade.</span>';
+}
+document.getElementById('kq-ratta').onclick=ratta;
+document.getElementById('kq-om').onclick=function(){root.querySelectorAll('input').forEach(function(x){x.checked=false});root.querySelectorAll('.kq-o').forEach(function(l){l.classList.remove('ratt','fel','miss')});root.querySelectorAll('.kq-fb').forEach(function(f){f.hidden=true});document.getElementById('kq-res').textContent='';window.scrollTo(0,root.offsetTop-80);};
+})();
+</script>
+<!--/KRYSS-->

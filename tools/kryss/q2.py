@@ -1,6 +1,7 @@
 TITLE='Kryssfrågor – värmeöverföring'
-INTRO='Testa dig själv på avsnittet "Värme sprids på tre sätt" i [Värme och temperatur](01-varme-och-temperatur.html#värme-sprids-på-tre-sätt) – ledning, strömning och strålning. **Det kan finnas flera rätta påståenden i varje fråga.** Kryssa i alla som stämmer och tryck sedan på **Rätta**.'
-OUT='/home/claude/site/content/f3-varme/01c-kryssfragor-varmeoverforing.md'
+INTRO='Det kan finnas flera rätta påståenden i varje fråga. Kryssa i alla som stämmer och tryck sedan på **Rätta**.'
+OUT='/home/claude/site/content/f3-varme/01c-varmeoverforing.md'
+APPEND=True
 Q=[
 ("Ledning",["Vid ledning krockar partiklarna och för energin vidare utan att själva byta plats.","Ledning kan bara ske i gaser.","Metaller leder värme bra, bland annat för att de har fria elektroner.","Ett stekpannehandtag av metall blir varmt genom ledning.","En metallstång känns kallare än en trästång i samma rum eftersom metallen har lägre temperatur."],"ACD",
  "Ledning sker främst i fasta ämnen men även i vätskor och gaser. Metallen och träet har samma temperatur – metallen känns kallare för att den leder bort värmen från handen snabbare."),

@@ -53,4 +53,12 @@ document.getElementById('kq-om').onclick=function(){root.querySelectorAll('input
 })();
 </script>
 '''.replace('__DATA__',json.dumps(data,ensure_ascii=False))
-open(OUT,'w').write(md)
+if ns.get('APPEND'):
+    body=md.split('<div id="kq">',1)[1]
+    block='<!--KRYSS-->\n## Kryssfrågor\n\n'+INTRO+'\n\n<div id="kq">'+body.rstrip()+'\n<!--/KRYSS-->\n'
+    t=open(OUT).read()
+    if '<!--KRYSS-->' in t: t=t[:t.index('<!--KRYSS-->')]+block+t[t.index('<!--/KRYSS-->')+len('<!--/KRYSS-->\n'):]
+    else: t=t.rstrip()+'\n\n'+block
+    open(OUT,'w').write(t)
+else:
+    open(OUT,'w').write(md)
