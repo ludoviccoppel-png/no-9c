@@ -1,0 +1,137 @@
+---
+title: Undersök – serie- och parallellkoppling
+---
+<div class="bok-rad"><a class="bok bok-form" href="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=sv" target="_blank" rel="noopener"><span style="font-size:1.6rem">🔌</span><span><b>Simulering: Kretsbyggare (likström)</b><br>PhET</span></a></div>
+
+Undersök kretsen här nedanför, eller bygg samma kretsar själv i PhET-simuleringen. Alla lampor är likadana.
+
+## Uppgift
+
+**Steg 1.** Koppla ett batteri och en glödlampa. Lägg till en amperemätare. Hur stor är strömmen?
+
+**Steg 2.** Lägg till en glödlampa som är seriekopplad med den förra, och en som är parallellkopplad med de andra två.
+
+**Steg 3.** Lägg till två amperemätare till – en i varje gren.
+
+<div id="kk" class="kk">
+<div class="kk-bar">
+  <button type="button" data-steg="1" class="on">Steg 1: en lampa</button>
+  <button type="button" data-steg="2">Steg 2: tre lampor</button>
+  <button type="button" data-steg="3">Steg 3: fler amperemätare</button>
+</div>
+<div class="kk-bar kk-bar2">
+  <label>Batteriets spänning: <input type="range" id="kk-v" min="1.5" max="12" step="1.5" value="9"> <b id="kk-vt">9,0 V</b></label>
+  <label><input type="checkbox" id="kk-vm"> Mät spänning (klicka på en lampa eller batteriet)</label>
+</div>
+<svg id="kk-svg" viewBox="0 0 640 400" role="img" aria-label="Interaktiv krets med batteri, lampor och amperemätare"></svg>
+<div id="kk-info" aria-live="polite"></div>
+<p class="kk-tips">Klicka på en lampa för att skruva ur den eller skruva i den igen. Alla lampor är likadana (10 Ω).</p>
+</div>
+<style>
+.kk{border:1px solid #d6dbe4;border-radius:14px;padding:.8rem;background:#f4f8ff;margin:1rem 0}
+.kk-bar{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.5rem}
+.kk-bar button{font:600 .9rem system-ui,sans-serif;border:1.5px solid #3a5ea8;background:#fff;color:#3a5ea8;border-radius:9px;padding:.4rem .8rem;cursor:pointer}
+.kk-bar button.on{background:#3a5ea8;color:#fff}
+.kk-bar2{font-size:.92rem;gap:1.2rem;align-items:center}
+.kk-bar2 input[type=range]{vertical-align:middle;width:140px}
+#kk-svg{width:100%;height:auto;background:#9cc2ff;border-radius:10px;display:block}
+#kk-svg .lamp{cursor:pointer}
+#kk-svg .bat{cursor:pointer}
+#kk-info{min-height:1.6em;font-weight:600;margin:.5rem .2rem 0}
+.kk-tips{font-size:.85rem;color:#5b6878;margin:.3rem .2rem 0}
+</style>
+<script>
+(function(){
+var R=10, V=9, steg=1, ut={L1:false,L2:false,L3:false}, vm=false, sel=null;
+var svg=document.getElementById('kk-svg'), info=document.getElementById('kk-info');
+function f(x,d){return x.toFixed(d===undefined?2:d).replace('.',',');}
+function calc(){
+  var I1=0,I3=0;
+  if(steg===1){ I1=ut.L1?0:V/R; }
+  else{ I1=(ut.L1||ut.L2)?0:V/(2*R); I3=ut.L3?0:V/R; }
+  return {I1:I1,I3:I3,I:I1+I3};
+}
+function W(pts,cls){return '<polyline points="'+pts+'" fill="none" stroke="#b87351" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>';}
+function lamp(id,x,y,I){
+  var out=ut[id], P=I*I*R, k=Math.min(1,Math.sqrt(P/8.1)), s='';
+  s+='<g class="lamp" data-id="'+id+'" tabindex="0">';
+  if(!out && P>0.001){
+    var n=16,len=18+60*k;
+    for(var i=0;i<n;i++){var a=i/n*2*Math.PI;s+='<line x1="'+(x+Math.cos(a)*30)+'" y1="'+(y-18+Math.sin(a)*30)+'" x2="'+(x+Math.cos(a)*(30+len))+'" y2="'+(y-18+Math.sin(a)*(30+len))+'" stroke="#fff25a" stroke-width="2.5" opacity="'+(0.35+0.65*k)+'"/>';}
+  }
+  if(out){ s+='<rect x="'+(x-14)+'" y="'+(y-6)+'" width="28" height="18" rx="3" fill="#888"/><text x="'+x+'" y="'+(y-14)+'" text-anchor="middle" font-size="12" font-weight="700" fill="#7a1f12">urskruvad</text>'; }
+  else{
+    var glow=P>0.001?'rgba(255,245,150,'+(0.35+0.6*k)+')':'#dfe8f5';
+    s+='<path d="M'+(x-22)+','+(y-18)+' a22,24 0 1,1 44,0 c0,10 -8,14 -9,22 h-26 c-1,-8 -9,-12 -9,-22z" fill="'+glow+'" stroke="#333" stroke-width="2"/>';
+    s+='<path d="M'+(x-6)+','+(y+3)+' l0,-22 h12 v8" fill="none" stroke="#e07a5f" stroke-width="3"/>';
+    s+='<rect x="'+(x-13)+'" y="'+(y+4)+'" width="26" height="14" fill="#c9c9c9" stroke="#555"/><rect x="'+(x-9)+'" y="'+(y+18)+'" width="18" height="6" fill="#222"/>';
+  }
+  s+='<text x="'+x+'" y="'+(y+42)+'" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2733">'+id.replace('L','Lampa ')+'</text></g>';
+  return s;
+}
+function meter(x,y,I,vert,lab){
+  var w=vert?44:110,h=vert?110:44, s='<g><rect x="'+(x-w/2)+'" y="'+(y-h/2)+'" width="'+w+'" height="'+h+'" rx="6" fill="#f59a23" stroke="#333" stroke-width="2"/>';
+  s+='<rect x="'+(x-34)+'" y="'+(y-13)+'" width="68" height="26" rx="5" fill="#fff" stroke="#333" transform="'+(vert?'rotate(90 '+x+' '+y+')':'')+'"/>';
+  s+='<text x="'+x+'" y="'+(y+6)+'" text-anchor="middle" font-size="16" font-weight="700" fill="#111" transform="'+(vert?'rotate(90 '+x+' '+y+')':'')+'">'+f(I)+' A</text>';
+  if(lab) s+='<text x="'+(vert?x-30:x)+'" y="'+(vert?y:y-28)+'" text-anchor="'+(vert?'end':'middle')+'" font-size="12" font-weight="700" fill="#1d2733">'+lab+'</text>';
+  return s+'</g>';
+}
+function draw(){
+  var c=calc(), s='';
+  if(steg===1){
+    s+=W('60,60 560,60 560,200 60,200 60,60');
+  } else {
+    s+=W('60,60 560,60 560,200 60,200 60,60')+W('60,200 60,330 560,330 560,200');
+  }
+  // batteri
+  s+='<g class="bat" data-id="bat"><rect x="230" y="40" width="90" height="40" fill="#222" rx="4"/><rect x="320" y="40" width="40" height="40" fill="#f5a623" rx="4"/><text x="275" y="66" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">−</text><text x="340" y="66" text-anchor="middle" font-size="16" fill="#222" font-weight="700">+</text><text x="295" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="#1d2733">'+f(V,1)+' V</text></g>';
+  s+=meter(560,125,c.I,true,steg===3?'från batteriet':'');
+  if(steg===1){ s+=lamp('L1',300,200,c.I1); }
+  else{
+    s+=lamp('L1',200,200,c.I1)+lamp('L2',360,200,c.I1)+lamp('L3',300,330,c.I3);
+    if(steg===3){ s+=meter(480,200,c.I1,false,'övre grenen')+meter(560,265,c.I3,true,'undre grenen'); }
+  }
+  svg.innerHTML=s;
+  svg.querySelectorAll('.lamp').forEach(function(g){g.addEventListener('click',function(){klick(g.getAttribute('data-id'));});});
+  svg.querySelector('.bat').addEventListener('click',function(){klick('bat');});
+  visa();
+}
+function spanning(id){
+  var c=calc();
+  if(id==='bat') return V;
+  if(ut[id]){ // över en urskruvad lampa
+    if(id==='L3') return V;
+    if(steg===1) return V;
+    var other=id==='L1'?'L2':'L1'; return ut[other]?0:V;
+  }
+  if(id==='L3') return c.I3*R;
+  return c.I1*R;
+}
+function visa(){
+  if(vm && sel){ info.textContent='Voltmetern över '+(sel==='bat'?'batteriet':sel.replace('L','lampa '))+': '+f(spanning(sel))+' V'; }
+  else if(vm){ info.textContent='Klicka på en lampa eller på batteriet för att mäta spänningen över den.'; }
+  else { var c=calc(); info.textContent='Strömmen från batteriet: '+f(c.I)+' A'; }
+}
+function klick(id){
+  if(vm){ sel=id; visa(); return; }
+  if(id==='bat') return;
+  ut[id]=!ut[id]; draw();
+}
+document.querySelectorAll('#kk [data-steg]').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#kk [data-steg]').forEach(function(x){x.classList.remove('on')}); b.classList.add('on');
+  steg=+b.getAttribute('data-steg'); ut={L1:false,L2:false,L3:false}; sel=null; draw();});});
+document.getElementById('kk-v').addEventListener('input',function(e){V=+e.target.value;document.getElementById('kk-vt').textContent=f(V,1)+' V';draw();});
+document.getElementById('kk-vm').addEventListener('change',function(e){vm=e.target.checked;sel=null;visa();});
+draw();
+})();
+</script>
+
+
+## Frågor
+
+<details><summary>1) Hur stor är strömmen i steg 1? Vad händer om du ändrar batteriets spänning?</summary>Med 9 V och en lampa på 10 Ω blir strömmen 9 / 10 = 0,90 A. Dubbelt så stor spänning ger dubbelt så stor ström – det är Ohms lag, I = U / R.</details>
+<details><summary>2) Varför lyser ena lampan (lampa 3) starkare än de två andra?</summary>Lampa 3 sitter ensam i sin gren och har hela batteriets spänning över sig. Lampa 1 och 2 är seriekopplade – de delar på spänningen (4,5 V var) och resistansen i deras gren är dubbelt så stor. Då går det bara hälften så mycket ström genom dem.</details>
+<details><summary>3) Varför lyser de två andra lika starkt?</summary>De är seriekopplade, så samma ström går genom båda (0,45 A). De är likadana och har samma resistans, så de får lika stor spänning och lyser lika starkt.</details>
+<details><summary>4) Hur fördelas strömmen från batteriet?</summary>Strömmen från batteriet (1,35 A) delar sig i de två grenarna: 0,45 A i den övre grenen med två lampor och 0,90 A i den undre grenen med en lampa. 0,45 + 0,90 = 1,35 A – strömmen som går ut i grenarna är lika stor som strömmen från batteriet. Grenen med minst resistans får mest ström.</details>
+<details><summary>5) Mät spänningen över lampa 1, lampa 3 och batteriet. Vad ser du?</summary>Över lampa 3 är spänningen 9 V – samma som batteriets. Över lampa 1 är den 4,5 V, eftersom lampa 1 och 2 delar på spänningen. 4,5 + 4,5 = 9 V.</details>
+<details><summary>6) Skruva ur lampa 3. Vad händer med lampa 1 och 2? Skruva sedan ur lampa 1 – vad händer då?</summary>När lampa 3 skruvas ur lyser lampa 1 och 2 precis som förut – grenarna är parallellkopplade. Strömmen från batteriet minskar till 0,45 A. När lampa 1 skruvas ur slocknar både lampa 1 och 2, eftersom de sitter i serie i samma gren. Lampa 3 lyser som förut.</details>
