@@ -1,7 +1,7 @@
 ---
 title: Värme och temperatur
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_fysik.svg" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 24–29</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp/read?position=epubcfi(%2F6%2F4%5Bitemref_1%5D!%2F4%2F188%5Btext_005f%5D~14.25556)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik, sid. 25</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/varme-och-temperatur" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Temperatur och värme</b><br>Begreppa</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/hur-sprids-varme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur sprids värme?</b><br>Begreppa</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_fysik.svg" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 24–29</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp/read?position=epubcfi(%2F6%2F4%5Bitemref_1%5D!%2F4%2F188%5Btext_005f%5D~14.25556)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik, sid. 25</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/varme-och-temperatur" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Temperatur och värme</b><br>Begreppa</span></a></div>
 
 ## Partiklarna är i ständig rörelse
 
@@ -79,12 +79,32 @@ I vardagen säger vi ofta att något ”har mycket värme” när det är varmt.
 
 <img src="../img/fys_varme_snoboll.svg" alt="Värme går från handen till snöbollen" style="max-width:420px;width:100%" loading="lazy">
 
+## Temperaturskalor – hur kallt och hur varmt?
+
+**Kallast:** Lägre än **−273 °C** kan temperaturen inte bli. Det är den absoluta nollpunkten, där partiklarna (förenklat) står helt stilla. **Varmast:** Någon övre gräns vet man inte säkert. I mitten av solen är temperaturen flera miljoner grader.
+
+Det finns flera sätt att ange temperatur:
+
+**Celsiusskalan** används i nästan alla länder. Den bygger på vatten:
+
+- **0 °C** är vattnets **smältpunkt**. I is sitter vattenmolekylerna fast i ett stelt mönster. Blir det varmare än 0 °C får de så mycket energi att de lossnar ur mönstret – isen smälter.
+- **100 °C** är vattnets **kokpunkt**. I flytande vatten har molekylerna fortfarande kontakt med varandra. Vid 100 °C får de så mycket energi att de lossnar helt och blir fria – vattnet kokar och blir gas.
+
+**Kelvinskalan** börjar i stället på den absoluta nollpunkten. Där är temperaturen **0 kelvin (0 K)**. Ett steg på kelvinskalan är lika stort som en grad på celsiusskalan, så man räknar om genom att lägga till 273:
+
+> **kelvin = celsius + 273**
+> Exempel: 22 °C blir 22 + 273 = **295 K** – en skön sommardag.
+
+![Celsius och kelvin](../img/fys_temperaturskalor.svg)
+
 ## Testa dig själv
 
 Svara först själv. Klicka sedan på frågan för att se svaret.
 
 <details><summary>1) Vad är värme?</summary>Värme är energi som överförs från ett område med högre temperatur till ett område med lägre temperatur.</details>
 <details><summary>2) Vad är den absoluta nollpunkten?</summary>Den lägsta temperatur som finns, ca −273 °C. Då har partiklarna ingen rörelseenergi – de står helt stilla.</details>
+<details><summary>3) Vilken temperatur har vattnets smältpunkt och kokpunkt på celsiusskalan? Vad händer med molekylerna då?</summary>Smältpunkten är 0 °C: molekylerna lossnar ur det stela mönstret i isen. Kokpunkten är 100 °C: molekylerna lossnar helt från varandra och vattnet blir gas.</details>
+<details><summary>4) Hur räknar man om från grader Celsius till kelvin? Vad är 22 °C och 100 °C i kelvin?</summary>Man lägger till 273. 22 °C = 295 K och 100 °C = 373 K.</details>
 
 <!--KRYSS-->
 ## Kryssfrågor

@@ -1,13 +1,11 @@
 ---
 title: Värmeöverföring
 ---
-<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_fysik.svg" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 24–29</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp/read?position=epubcfi(%2F6%2F4%5Bitemref_1%5D!%2F4%2F188%5Btext_005f%5D~14.25556)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik, sid. 25</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/varme-och-temperatur" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Temperatur och värme</b><br>Begreppa</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/hur-sprids-varme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur sprids värme?</b><br>Begreppa</span></a></div>
+<div class="bok-rad"><div class="bok"><img src="../img/bok_titano_fysik.svg" alt="Omslag: Titano Fysik" width="48" style="width:48px;max-width:48px;height:auto" loading="lazy"><span><b>Läs i boken:</b><br>Titano Fysik, sid. 24–29</span></div><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp/read?position=epubcfi(%2F6%2F4%5Bitemref_1%5D!%2F4%2F188%5Btext_005f%5D~14.25556)" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik, sid. 25</span></a><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/hur-sprids-varme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur sprids värme?</b><br>Begreppa</span></a></div>
 
 På sidan [Värme och temperatur](01-varme-och-temperatur.html) lärde du dig att värme är energi som överförs från högre till lägre temperatur. Här ser du **hur** värmen förs över.
 
 ## Värme sprids på tre sätt
-
-<div class="bok-rad"><a class="bok bok-form bok-film" href="https://app.begreppa.se/videos/fysik/varme-och-vader/hur-sprids-varme" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎬</span><span><b>Film: Hur sprids värme?</b><br>Begreppa</span></a></div>
 
 När det är varmt på en plats sprider sig värmen. Naturen vill gärna göra så att det blir samma temperatur överallt. Värme sprids på tre olika sätt.
 
