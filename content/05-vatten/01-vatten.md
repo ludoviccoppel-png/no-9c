@@ -1,7 +1,7 @@
 ---
 title: Vatten, vätebindning och partikelmodell
 ---
-<div class="bok-rad"><a class="bok bok-form" href="../pdf/repetition-vatten-och-organisk-kemi.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>Repetitionshäfte</b><br>vatten och organisk kemi – skriv ut</span></a><a class="bok bok-form" href="https://dinkemi.ntaskolutveckling.nu/sinnen/vatten/" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>Vatten</b><br>Din kemi</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/repetition-vatten-och-organisk-kemi.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>Repetitionshäfte</b><br>vatten och organisk kemi</span></a><a class="bok bok-form" href="https://dinkemi.ntaskolutveckling.nu/sinnen/vatten/" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>Vatten</b><br>Din kemi</span></a></div>
 
 ## Elektronegativitet och dipol
 
