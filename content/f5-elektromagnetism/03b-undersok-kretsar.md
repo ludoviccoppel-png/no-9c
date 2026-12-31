@@ -1,7 +1,7 @@
 ---
 title: Undersök – serie- och parallellkoppling
 ---
-<div class="bok-rad"><a class="bok bok-form" href="../pdf/skriv-i-hafte-elektriska-kretsar.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>Skriv-i-häfte</b><br>elektriska kretsar</span></a><a class="bok bok-form" href="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=sv" target="_blank" rel="noopener"><span style="font-size:1.6rem">🔌</span><span><b>Simulering: Kretsbyggare (likström)</b><br>PhET</span></a></div>
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/skriv-i-hafte-undersok-kretsar.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>Skriv-i-häfte</b><br>undersök kretsar</span></a><a class="bok bok-form" href="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=sv" target="_blank" rel="noopener"><span style="font-size:1.6rem">🔌</span><span><b>Simulering: Kretsbyggare (likström)</b><br>PhET</span></a></div>
 
 Undersök kretsen här nedanför, eller bygg samma kretsar själv i PhET-simuleringen. Alla lampor är likadana.
 
