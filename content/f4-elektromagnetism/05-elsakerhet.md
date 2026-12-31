@@ -46,7 +46,9 @@ I vanliga kablar finns två ledare, eftersom kretsen måste vara sluten. I **jor
 
 ## Jordfelsbrytare
 
-En jordfelsbrytare fungerar som en automatsäkring men är mycket snabbare. Den upptäcker om det går ström genom jordledningen och stänger av strömmen blixtsnabbt.
+En jordfelsbrytare fungerar som en automatsäkring men är mycket snabbare. Den jämför strömmen som går **ut** genom fasledningen med strömmen som kommer **tillbaka** genom nollan. Normalt är de lika stora. Om de skiljer sig åt – mer än 30 mA – har ström läckt ut någon annanstans: genom jordledningen, genom ett fuktigt golv eller genom en människa. Då stänger jordfelsbrytaren av strömmen på bråkdelen av en sekund.
+
+Därför skyddar jordfelsbrytaren även när apparaten inte är jordad – den bryr sig inte om *vart* strömmen läcker, bara *att* den läcker.
 
 <img src="../img/fys_jordfelsbrytare.svg" alt="Jordfelsbrytare med testknapp" style="max-width:560px">
 
@@ -56,4 +58,4 @@ En jordfelsbrytare fungerar som en automatsäkring men är mycket snabbare. Den 
 <details><summary>1) Vad är kortslutning och varför är det farligt?</summary>Strömmen tar en väg med mycket låg resistans. Då blir strömmen stor, ledningarna blir varma och det kan börja brinna.</details>
 <details><summary>2) Varför kan ett grenuttag med många apparater vara farligt?</summary>Alla apparaterna är parallellkopplade, så strömmen i ledningen till uttaget blir summan av alla strömmar. Den kan bli så stor att ledningen blir het.</details>
 <details><summary>3) Vad gör en säkring?</summary>Den bryter strömmen när strömstyrkan blir för hög, så att ledningarna inte blir överhettade.</details>
-<details><summary>4) Vad är skillnaden mellan en säkring och en jordfelsbrytare?</summary>Säkringen slår av när strömmen blir för stor. Jordfelsbrytaren slår av mycket snabbare när det går ström i jordledningen, alltså när något har blivit strömförande som inte ska vara det.</details>
+<details><summary>4) Vad är skillnaden mellan en säkring och en jordfelsbrytare?</summary>Säkringen slår av när strömmen blir för stor. Jordfelsbrytaren jämför strömmen ut och tillbaka. Skiljer de sig åt har ström läckt ut någon annanstans – genom jordledningen eller till exempel genom en människa – och då slår den av på bråkdelen av en sekund, även om strömmen är liten.</details>
