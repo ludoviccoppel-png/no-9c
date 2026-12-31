@@ -1,6 +1,8 @@
 ---
 title: Laddning, ström och magneter
 ---
+<div class="bok-rad"><a class="bok bok-form" href="../pdf/ovningshafte-laddning-strom-magneter.pdf" target="_blank" rel="noopener"><span style="font-size:1.6rem">📘</span><span><b>Övningshäfte</b><br>laddning, ström och magneter – skriv ut</span></a></div>
+
 <div class="bok-rad"><a class="bok bok-form" href="https://inlasta.ilteducation.se/books/K9CJAz5fIGMXH6TKF8hgp" target="_blank" rel="noopener"><span style="font-size:1.6rem">🎧</span><span><b>Lyssna på boken</b><br>Titano Fysik – Inläsningstjänst</span></a></div>
 
 ## Laddning och den elektriska kraften
