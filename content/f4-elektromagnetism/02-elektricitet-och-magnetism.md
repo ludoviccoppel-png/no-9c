@@ -115,3 +115,40 @@ En magnet omger sig av ett osynligt **magnetfält** som påverkar järnföremål
 Jorden är en stor magnet. Därför pekar kompassens nordpol mot den geografiska nordpolen – som alltså är jordens magnetiska sydpol.
 
 <img src="../img/fys_jordmagnet.svg" alt="Jorden som en stor magnet med fältlinjer och en kompass" style="max-width:640px">
+
+## Testa dig själv
+
+Försök svara själv först. Klicka sedan på frågan för att se ett förslag på svar.
+
+### Laddning och elektrisk kraft
+
+<details><summary>1) Vilka tre byggstenar består en atom av? Vilka av dem har laddning, och vilken?</summary>Protoner, neutroner och elektroner. Protonerna är positivt laddade och elektronerna negativt laddade. Neutronerna har ingen laddning.</details>
+<details><summary>2) Vad är det som håller ihop elektronerna och protonerna i atomen?</summary>Den elektriska kraften – positiva och negativa laddningar attraherar varandra.</details>
+<details><summary>3) Vad händer mellan två elektroner? Mellan en elektron och en proton?</summary>Två elektroner (lika laddningar) repellerar – stöter bort – varandra. En elektron och en proton (olika laddningar) attraherar varandra.</details>
+<details><summary>4) Vad har gravitationskraften och den elektriska kraften gemensamt? Vad skiljer dem åt?</summary>Båda är avståndskrafter – de verkar utan att sakerna rör vid varandra. Gravitationskraften är alltid attraherande, medan den elektriska kraften kan vara både attraherande och repellerande.</details>
+<details><summary>5) Varför kan en ballong som du gnidit mot håret sitta fast på väggen?</summary>Ballongen ”stjäl” elektroner och blir negativt laddad. Den drar till sig positiva laddningar i väggen, och den elektriska kraften kan bli lika stor som gravitationskraften.</details>
+<details><summary>6) Hur uppstår åska?</summary>Molnen blir laddade med en plussida och en minussida. När skillnaden blir tillräckligt stor strömmar elektronerna till de positiva laddningarna. De möter motstånd, det blir varmt och både ljus (blixt) och ljud (åska) uppstår.</details>
+
+### Spänning, ström och resistans
+
+<details><summary>7) Vad är spänning?</summary>Spänning är elektronernas ”längtan” – drivkraften som gör att elektronerna vill flytta sig från sidan med många elektroner till sidan med för få.</details>
+<details><summary>8) Vad är elektrisk ström, och vad menas med strömstyrka?</summary>Ström är elektroner (laddningar) som rör sig genom en ledare. Strömstyrkan är hur många laddningar som passerar en punkt i ledaren per sekund.</details>
+<details><summary>9) Åt vilket håll rör sig elektronerna i en krets? Åt vilket håll räknar man strömmen?</summary>Elektronerna rör sig från − till +. Strömmen räknas från + till −, alltså åt motsatt håll.</details>
+<details><summary>10) Vad är resistans? Varför blir en kabel varm när det går ström genom den?</summary>Resistans är det motstånd elektronerna möter när de krockar med atomerna i ledaren. Vid krockarna byter den elektriska energin form till termisk energi, och kabeln ger ifrån sig värme.</details>
+<details><summary>11) Ge exempel på en bra ledare och en isolator. Hur påverkar kabelns längd och tjocklek resistansen?</summary>Ledare: koppar, silver (metaller). Isolatorer: plast, glas. En längre kabel har större resistans, en tjockare kabel har mindre resistans.</details>
+<details><summary>12) Vilka enheter har spänning, ström och resistans?</summary>Spänning (U): volt, V. Ström (I): ampere, A. Resistans (R): ohm, Ω.</details>
+
+### Ohms lag och mätning
+
+<details><summary>13) En lampa med resistansen 20 Ω kopplas till 6 V. Hur stor blir strömmen?</summary>I = U / R = 6 / 20 = <b>0,3 A</b>.</details>
+<details><summary>14) Genom ett motstånd går 0,5 A när spänningen är 12 V. Hur stor är resistansen?</summary>R = U / I = 12 / 0,5 = <b>24 Ω</b>.</details>
+<details><summary>15) Vad händer med strömmen om spänningen fördubblas (och resistansen är densamma)?</summary>Strömmen fördubblas också – ström är proportionell mot spänning (Ohms lag).</details>
+<details><summary>16) Hur kopplar man en amperemeter och en voltmeter? Varför?</summary>Amperemetern kopplas i serie, eftersom strömmen måste gå igenom mätaren. Voltmetern kopplas parallellt, eftersom den mäter skillnaden mellan två punkter.</details>
+
+### Magneter
+
+<details><summary>17) Vad händer om man delar en magnet på mitten?</summary>Man får två nya magneter – båda med en nordpol och en sydpol.</details>
+<details><summary>18) Vilka poler attraherar och vilka repellerar varandra?</summary>Olika poler (nord–syd) attraherar varandra. Lika poler (nord–nord eller syd–syd) repellerar varandra.</details>
+<details><summary>19) Vad menas med influens?</summary>Ett järnföremål i ett magnetfält blir självt en magnet, till exempel en spik som kan lyfta gem när den sitter på en magnet.</details>
+<details><summary>20) Varför pekar kompassnålens nordpol mot norr?</summary>Jorden är en stor magnet. Kompassens nordpol dras mot jordens magnetiska sydpol – som ligger nära den geografiska nordpolen.</details>
+
