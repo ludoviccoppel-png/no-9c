@@ -41,6 +41,17 @@ Så länge det inte finns något som kan leda elektronerna mellan sidorna hände
 
 <img src="../img/fys_batteri.svg" alt="Batteri utan och med ledning – spänning och ström" style="max-width:640px">
 
+<div markdown="1" style="border:1px solid #b6d4ef;border-left:5px solid #2e86c1;background:#f4f9fe;border-radius:10px;padding:.7rem 1.1rem;margin:1rem 0">
+
+🔄 **Ström och elektroner går åt olika håll**
+
+- **Elektronerna** rör sig från batteriets **minuspol (−)** till **pluspolen (+)**.
+- **Strömmen** räknas ändå från **plus (+) till minus (−)** – alltså åt motsatt håll.
+
+Det beror på att forskarna bestämde strömmens riktning på 1700-talet, långt innan man visste att det är elektroner som rör sig. Man gissade att det var något positivt som flödade från plus till minus. När elektronen upptäcktes omkring år 1900 visade det sig att den är negativ och rör sig åt andra hållet – men då behöll man den gamla riktningen. I kopplingsscheman och när man pratar om ”strömmens riktning” menar man därför alltid **från + till −**.
+
+</div>
+
 
 ## Resistans
 
